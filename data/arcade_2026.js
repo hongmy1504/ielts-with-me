@@ -1,0 +1,488 @@
+window.IELTS_ARCADE_2026 = {
+  paraphrasePairs: [
+    { a: 'reduce drastically', b: 'curb dramatically', vi: 'cắt giảm mạnh' },
+    { a: 'rapid increase', b: 'exponential surge', vi: 'tăng vọt theo cấp số nhân' },
+    { a: 'solve a problem', b: 'tackle an issue', vi: 'giải quyết vấn đề' },
+    { a: 'important reason', b: 'primary catalyst', vi: 'nguyên nhân chính' },
+    { a: 'rich countries', b: 'affluent nations', vi: 'quốc gia giàu có' },
+    { a: 'poor people', b: 'disadvantaged citizens', vi: 'người có hoàn cảnh khó khăn' },
+    { a: 'old people', b: 'the ageing population', vi: 'dân số già / người lớn tuổi' },
+    { a: 'young people', b: 'adolescents and young adults', vi: 'giới trẻ' },
+    { a: 'good for health', b: 'beneficial to well-being', vi: 'có lợi cho sức khỏe' },
+    { a: 'bad effect', b: 'adverse consequence', vi: 'hệ quả tiêu cực' },
+    { a: 'make laws', b: 'enact strict legislation', vi: 'ban hành luật nghiêm' },
+    { a: 'spend money on', b: 'allocate funds to', vi: 'phân bổ ngân sách cho' },
+    { a: 'get a good job', b: 'secure lucrative employment', vi: 'kiếm được việc lương cao' },
+    { a: 'stop completely', b: 'phase out entirely', vi: 'loại bỏ hoàn toàn' },
+    { a: 'common belief', b: 'widely held notion', vi: 'quan niệm phổ biến' },
+    { a: 'traffic jam', b: 'severe gridlock', vi: 'ùn tắc giao thông nặng' },
+    { a: 'use too much', b: 'over-rely on', vi: 'quá phụ thuộc vào' },
+    { a: 'change a lot', b: 'undergo a radical shift', vi: 'thay đổi mạnh mẽ' },
+    { a: 'save energy', b: 'conserve power', vi: 'tiết kiệm năng lượng' },
+    { a: 'protect nature', b: 'preserve biodiversity', vi: 'bảo tồn đa dạng sinh học' },
+    { a: 'learn online', b: 'pursue remote education', vi: 'học tập từ xa' },
+    { a: 'work from home', b: 'telecommute', vi: 'làm việc từ xa' },
+    { a: 'city life', b: 'urban living', vi: 'đời sống đô thị' },
+    { a: 'gap between rich & poor', b: 'socio-economic disparity', vi: 'bất bình đẳng giàu nghèo' },
+    { a: 'drop sharply', b: 'plummet steeply', vi: 'lao dốc mạnh' },
+    { a: 'stay the same', b: 'remain plateaued', vi: 'duy trì ổn định / đi ngang' },
+    { a: 'slightly higher', b: 'marginally above', vi: 'nhỉnh hơn một chút' },
+    { a: 'almost half', b: 'just under fifty percent', vi: 'gần một nửa' },
+    { a: 'double in size', b: 'grow twofold', vi: 'tăng gấp đôi' },
+    { a: 'biggest share', b: 'lion’s share', vi: 'phần chiếm tỷ trọng lớn nhất' },
+    { a: 'knock down', b: 'demolish', vi: 'phá dỡ (Map)' },
+    { a: 'turn into a park', b: 'repurpose as green space', vi: 'chuyển thành công viên' },
+    { a: 'next to', b: 'adjacent to', vi: 'liền kề với (Map/Listening)' },
+    { a: 'build new roads', b: 'expand transport infrastructure', vi: 'mở rộng hạ tầng giao thông' },
+    { a: 'harm the air', b: 'degrade air quality', vi: 'làm suy giảm chất lượng không khí' },
+    { a: 'waste of time', b: 'counterproductive endeavour', vi: 'việc làm phản tác dụng' },
+    { a: 'encourage people', b: 'incentivise the public', vi: 'tạo động lực cho người dân' },
+    { a: 'strict punishment', b: 'stringent penalties', vi: 'hình phạt nghiêm khắc' },
+    { a: 'commit crime again', b: 'reoffend', vi: 'tái phạm' },
+    { a: 'fake news', b: 'online misinformation', vi: 'thông tin sai lệch trên mạng' },
+    { a: 'buy impulsively', b: 'engage in spontaneous spending', vi: 'mua sắm bốc đồng' },
+    { a: 'run out of', b: 'deplete', vi: 'làm cạn kiệt' },
+    { a: 'easy to access', b: 'readily accessible', vi: 'dễ tiếp cận' },
+    { a: 'short-term gain', b: 'immediate payoff', vi: 'lợi ích ngắn hạn' },
+    { a: 'long-term effect', b: 'lasting ramification', vi: 'hệ lụy lâu dài' }
+  ],
+
+  vietlishSprints: [
+    { q: 'Sửa câu: "Although online learning is flexible, but it reduces interaction."', bad: 'Although ..., but ...', opts: ['Although online learning is flexible, it reduces interaction.', 'Although online learning is flexible, however it reduces interaction.', 'Despite online learning is flexible, it reduces interaction.'], a: 0, why: 'Không bao giờ dùng cả "Although" lẫn "but" trong cùng 1 câu! Bỏ "but" là lên ngay điểm GRA.' },
+    { q: 'Sửa câu: "According to me, AI helps students save time."', bad: 'According to me', opts: ['From my perspective, AI helps students save time.', 'According to my opinion, AI helps students save time.', 'To my mind of thinking, AI helps students save time.'], a: 0, why: 'Không dùng "According to me" cho quan điểm cá nhân! Hãy dùng "From my perspective" hoặc "In my view".' },
+    { q: 'Sửa lỗi từ vựng: "The chart gives many useful informations."', bad: 'many informations', opts: ['The chart provides a wealth of useful information.', 'The chart gives many useful information.', 'The chart shows a lot of informations.'], a: 0, why: '"Information" là danh từ KHÔNG đếm được — không bao giờ thêm "-s" hay dùng với "many"!' },
+    { q: 'Sửa câu Task 1: "The figure increased to 20% in 2020, so the trend is very good."', bad: 'is very good (ý kiến)', opts: ['The figure rose to 20% in 2020, marking a noticeable upward trend.', 'I think the figure increased nicely to 20% in 2020.', 'Obviously, 20% is a great improvement in 2020.'], a: 0, why: 'Task 1 tuyệt đối KHÁCH QUAN — không bình luận "good/nice/bad" hay đưa ý kiến cá nhân!' },
+    { q: 'Sửa câu: "Nowadays, in modern society, smartphones are very popular."', bad: 'Nowadays, in modern society', opts: ['In recent decades, smartphones have become indispensable.', 'Nowadays, in our today modern life, smartphones are popular.', 'In this day and age of modern society, phones are popular.'], a: 0, why: '"Nowadays" + "modern society" bị lặp nghĩa & sáo rỗng (cliché). Câu gọn & học thuật hơn ăn điểm LR ngay!' },
+    { q: 'Sửa lỗi Map Task 1: "The old market was destroyed to build a new park."', bad: 'destroyed (quá cảm tính)', opts: ['The former market was demolished to make way for a park.', 'The old market was broken down to put a park.', 'People killed the old market for a park.'], a: 0, why: 'Với bản đồ (Map), dùng từ chuẩn kỹ thuật: demolished / cleared / converted into / made way for.' },
+    { q: 'Sửa lỗi: "People should do more researches about climate change."', bad: 'more researches', opts: ['Researchers should conduct further research on climate change.', 'People should make more researches about climate change.', 'We should do a research on climate change.'], a: 0, why: '"Research" là danh từ không đếm được. Collocation chuẩn Band 8: "conduct further research".' },
+    { q: 'Sửa câu Speaking Part 1: "Every coin has two sides, on the one hand I like coffee."', bad: 'Every coin has two sides (cliché)', opts: ['Honestly, I’m a big coffee fan, mostly because it wakes me up gently.', 'It is a double-edged sword that I enjoy coffee.', 'As we all know, every coin has two sides regarding coffee.'], a: 0, why: 'Part 1 là trò chuyện tự nhiên — nhồi thành ngữ sáo rỗng làm tụt điểm Fluency & Lexical Naturalness!' },
+    { q: 'Sửa câu: "There are many vehicles go on the road."', bad: 'There are ... go ...', opts: ['An increasing number of vehicles travel on the road.', 'There are many vehicles are going on the road.', 'There have many vehicles going on the road.'], a: 0, why: 'Lỗi kinh điển "There is/are + N + V nguyên mẫu". Rút gọn mệnh đề quan hệ hoặc viết lại câu chủ động.' },
+    { q: 'Sửa lỗi collocation: "The government must make strict laws."', bad: 'make strict laws', opts: ['The government should enforce stringent regulations.', 'The government must do strict laws.', 'The government should build hard laws.'], a: 0, why: 'Collocation chuẩn Band 8: enact / enforce / tighten laws & regulations.' },
+    { q: 'Sửa lỗi số liệu Task 1: "Rent was 4758$ in January."', bad: '4758$', opts: ['Rent stood at $4,758 in January.', 'Rent stood at 4,758 dollars $ in January.', 'Rent was $4.758 in January.'], a: 0, why: 'Trong tiếng Anh, ký hiệu "$" đặt TRƯỚC con số và dùng dấu phẩy ngăn cách hàng nghìn ($4,758).' },
+    { q: 'Sửa lỗi Task 2: "On the contrary, remote work saves commuting time." (đang nêu ý bổ sung)', bad: 'On the contrary (sai chức năng)', opts: ['Moreover, remote work saves considerable commuting time.', 'In the contrary, remote work saves commuting time.', 'By opposite, remote work saves commuting time.'], a: 0, why: '"On the contrary" dùng để bác bỏ câu phủ định trước đó, KHÔNG dùng để thêm ý hay tương phản nhẹ!' },
+    { q: 'Sửa câu: "My boss gave me a lot of good advices."', bad: 'good advices', opts: ['My manager offered me several pieces of practical advice.', 'My boss gave me many good advices.', 'My boss gave me an advice that is very useful.'], a: 0, why: '"Advice" là danh từ không đếm được — dùng "a piece of advice" hoặc "practical advice".' },
+    { q: 'Sửa lỗi Task 1: "It is predicted that incomes would rise in 2027."', bad: 'would rise (sai thì dự báo)', opts: ['Average incomes are projected to rise by 2027.', 'Incomes might probably would rise in 2027.', 'It predicted incomes rises in 2027.'], a: 0, why: 'Dự báo tương lai ở Task 1 dùng: "be projected / forecast / expected to + V" (không dùng "would").' },
+    { q: 'Sửa lỗi: "Despite of the high price, people still buy it."', bad: 'Despite of', opts: ['Despite the steep price, consumers continue to purchase it.', 'In spite the high price, people still buy it.', 'Despite that the price is high, people buy it.'], a: 0, why: '"Despite" KHÔNG có "of"! Chỉ có "in spite of" hoặc "despite + cụm danh từ".' },
+    { q: 'Nâng cấp từ vựng: "Students get many benefits from studying abroad."', bad: 'get many benefits', opts: ['Students reap substantial benefits from overseas study.', 'Students take lots of good things from studying abroad.', 'Students receive very big benefits from abroad.'], a: 0, why: '"Reap substantial benefits" là collocation Band 8.0+ tự nhiên và đắt giá hơn hẳn "get many benefits".' },
+    { q: 'Sửa lỗi câu bị động: "More houses has been built in the village."', bad: 'More houses has', opts: ['Additional houses have been constructed in the village.', 'More houses was built in the village.', 'More houses have build in the village.'], a: 0, why: 'Chủ ngữ số nhiều "houses" bắt buộc đi với "have been constructed".' },
+    { q: 'Sửa lỗi Hedging Task 2: "Social media definitely ruins all teenagers’ mental health."', bad: 'definitely ... all (quá cực đoan)', opts: ['Excessive social media use can adversely affect many teenagers’ well-being.', 'Social media 100% destroys every young person.', 'It is proven that all teens are ruined by apps.'], a: 0, why: 'Viết học thuật Band 8+ tránh khẳng định tuyệt đối "all/definitely" — hãy dùng hedging ("can / tend to / many").' },
+    { q: 'Sửa lỗi: "In conclusion, I think there are pros and cons." (đề "Outweigh?")', bad: 'không nêu lập trường rõ', opts: ['In conclusion, while drawbacks exist, the benefits clearly outweigh the risks.', 'In conclusion, both sides have equal points so it depends.', 'To sum up, maybe it is good and maybe bad.'], a: 0, why: 'Khi đề hỏi "outweigh", bắt buộc phải nghiêng hẳn về 1 phía rõ ràng từ Intro đến Conclusion!' },
+    { q: 'Sửa lỗi Task 1: "China, who started at 2%, rose to 6.4%."', bad: 'China, who...', opts: ['China, which started at 2%, climbed steadily to 6.4%.', 'China, whom started at 2%, climbed to 6.4%.', 'China who rose from 2% to 6.4%.'], a: 0, why: 'Quốc gia (danh từ vật/tổ chức) dùng đại từ quan hệ "which", KHÔNG dùng "who"!' },
+    { q: 'Sửa lỗi Task 1: "The crime rate maintained stable."', bad: 'maintained stable', opts: ['The crime rate remained relatively stable.', 'The crime rate kept stability unchanged.', 'The crime rate stayed stably.'], a: 0, why: '"Maintain" là ngoại động từ (phải có tân ngữ), còn giữ nguyên ổn định dùng "remained stable".' },
+    { q: 'Sửa lỗi: "Because it rained heavily, so the event was cancelled."', bad: 'Because ... so ...', opts: ['Because it rained heavily, the event was cancelled.', 'Because of it rained heavily, the event was cancelled.', 'Due to it rained heavily, the event was cancelled.'], a: 0, why: 'Không dùng song song "Because" và "so" trong cùng một câu — bỏ 1 trong 2!' },
+    { q: 'Sửa lỗi Speaking: "I very like listening to podcasts."', bad: 'I very like', opts: ['I’m really into listening to podcasts.', 'I very much liking podcasts.', 'I am very like podcasts.'], a: 0, why: 'Không đặt "very" trực tiếp trước động từ "like"! Dùng "really like / be really into / love".' },
+    { q: 'Sửa lỗi: "Playing games make me relax."', bad: 'Playing games make', opts: ['Playing games helps me unwind after work.', 'Playing games are making me relax.', 'Play games makes me relaxed.'], a: 0, why: 'Chủ ngữ là V-ing ("Playing games") luôn chia động từ số ít ("helps / makes")!' },
+    { q: 'Sửa lỗi Task 1: "Nearly all Australians own auto insurance." (bảng ghi 1.9%)', bad: 'sai lệch dữ liệu', opts: ['Only 1.9% of Australians held private auto insurance — the top type there.', 'Most Australians prefer paying for auto insurance.', 'Nearly 100% of Australians buy car coverage.'], a: 0, why: 'Trong 3 loại bảo hiểm của Úc, Auto cao nhất (1.9%) nhưng KHÔNG phải "đa số người Úc" — đọc kỹ đơn vị %!' },
+    { q: 'Sửa lỗi từ nối: "Firstly... Secondly... Thirdly... Fourthly... Fifthly..."', bad: 'lạm dụng liệt kê máy móc', opts: ['To begin with... Building on this... Another compelling factor is...', 'First of all... Second of all... Third of all... Last of all...', 'No.1... No.2... No.3...'], a: 0, why: 'Dùng từ nối đa dạng & có liên kết ý giúp tiêu chí Coherence & Cohesion vọt từ 6.0 lên 8.0.' },
+    { q: 'Sửa lỗi: "The equipment are very expensive."', bad: 'equipment are', opts: ['Laboratory equipment is prohibitively expensive.', 'Equipments are very expensive.', 'Those equipments cost too much.'], a: 0, why: '"Equipment" luôn không đếm được và chia động từ số ít ("is")!' },
+    { q: 'Sửa lỗi: "Children spend many times on TikTok."', bad: 'many times', opts: ['Adolescents spend excessive time scrolling through short videos.', 'Children spend much times on TikTok.', 'Kids spend a lot of time on many TikToks.'], a: 0, why: '"Time" (thời gian) không đếm được; "times" nghĩa là "số lần"!' },
+    { q: 'Sửa lỗi Task 1 Overview: "Overall, sales rose from $10m in 2010 to $45m in 2020."', bad: 'đưa số liệu chi tiết vào Overview', opts: ['Overall, sales followed a strong upward trajectory throughout the decade.', 'Overall, sales were $10m, $22m, $35m and $45m.', 'In summary, 2020 reached $45m exact.'], a: 0, why: 'Overview CHỈ nêu xu hướng/đặc điểm nổi bật — giữ số liệu cụ thể cho 2 đoạn Body!' },
+    { q: 'Sửa lỗi: "In my opinion, I believe that education is crucial."', bad: 'In my opinion, I believe (lặp)', opts: ['I firmly believe that equitable education is fundamental to progress.', 'In my personal opinion, I think that education is important.', 'To my own view, I feel education matters.'], a: 0, why: 'Tránh lặp "In my opinion" + "I believe" trong cùng một câu — chọn 1 cách diễn đạt dứt khoát.' }
+  ],
+
+  lightningCases: [
+    { kind: 'Reading · TFNG', text: '“Unlike traditional concrete, Roman marine concrete grows stronger over centuries as seawater reacts with volcanic ash inside the mixture.”', q: 'Statement: Roman marine concrete weakens after prolonged exposure to seawater.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], a: 1, why: 'Trái ngược hoàn toàn: bài nói "grows stronger" (bền hơn), không phải yếu đi!' },
+    { kind: 'Reading · TFNG', text: '“Over 60% of surveyed commuters said they would cycle more often if protected bike lanes connected their homes to transit hubs.”', q: 'Statement: Most people surveyed currently commute to work by bicycle.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], a: 2, why: 'Bẫy điều kiện giả định ("would cycle... if") — bài KHÔNG nói hiện tại họ có đi xe đạp không!' },
+    { kind: 'Reading · YNNG', text: '“While AI tutors can personalize practice drills, they cannot yet replicate the emotional encouragement a skilled teacher offers.”', q: 'Claim: The writer argues that AI tutors will soon replace human teachers entirely.', opts: ['YES', 'NO', 'NOT GIVEN'], a: 1, why: 'Tác giả nói AI "cannot yet replicate..." → trái ngược với "will soon replace entirely".' },
+    { kind: 'Reading · TFNG', text: '“The Svalbard Seed Vault stores over one million seed samples from almost every nation, acting as a backup against regional disasters.”', q: 'Statement: Every country on Earth has stored seeds in the Svalbard Vault.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], a: 1, why: 'Bẫy từ cực đoan: "almost every nation" (gần như mọi quốc gia) ≠ "Every country" (100%).' },
+    { kind: 'Reading · TFNG', text: '“Studies indicate that brief afternoon naps of 20 minutes can sharpen working memory without causing deep sleep inertia.”', q: 'Statement: A 20-minute nap is proven to be more effective than drinking coffee.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], a: 2, why: 'Bẫy so sánh tự suy diễn: bài hoàn toàn KHÔNG nhắc tới cà phê!' },
+    { kind: 'Reading · TFNG', text: '“Although vertical farms cut water usage by up to 95%, their high electricity costs currently limit them mostly to leafy greens and herbs.”', q: 'Statement: Vertical farms are currently used mainly to grow wheat and rice.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], a: 1, why: 'Mâu thuẫn trực tiếp: bài nêu rõ chủ yếu trồng "leafy greens and herbs".' },
+    { kind: 'Reading · YNNG', text: '“Cities that prioritize pedestrian plazas often report higher retail turnover, challenging the old assumption that car bans hurt local shops.”', q: 'Claim: The writer believes banning cars always destroys downtown businesses.', opts: ['YES', 'NO', 'NOT GIVEN'], a: 1, why: 'Bài nêu ví dụ ngược lại ("higher retail turnover, challenging the old assumption").' },
+    { kind: 'Reading · TFNG', text: '“Honeybees perform a figure-eight ‘waggle dance’ whose angle relative to gravity tells hive-mates where to find nectar.”', q: 'Statement: Scientists discovered the waggle dance in the 1920s.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], a: 2, why: 'Bài không hề đề cập năm phát hiện là thập niên 1920!' },
+    { kind: 'Reading · TFNG', text: '“No significant difference in exam scores was observed between students reading printed chapters and those reading identical PDFs.”', q: 'Statement: Students who read PDFs scored much lower than print readers.', opts: ['TRUE', 'FALSE', 'NOT GIVEN'], a: 1, why: '"No significant difference" trái ngược hoàn toàn với "scored much lower".' },
+    { kind: 'Reading · YNNG', text: '“Phasing out single-use plastics requires not just consumer willpower, but coordinated pricing policies and accessible refill stations.”', q: 'Claim: The author feels individual shoppers alone cannot solve plastic waste.', opts: ['YES', 'NO', 'NOT GIVEN'], a: 0, why: 'Khớp hoàn toàn: "not just consumer willpower, but..." → cá nhân đơn lẻ là chưa đủ.' },
+
+    { kind: 'Listening · Distractor', tts: 'So I originally booked the room for the 14th of July, wait — my sister arrives on the 15th, so let’s move the check-in to the 16th instead.', text: 'Nghe (bấm 🔊) để bắt ngày check-in cuối cùng!', q: 'Correct check-in date?', opts: ['14th July', '15th July', '16th July'], a: 2, why: 'Bẫy đổi ý phút chót: 14 (cũ) → 15 (chị tới) → chốt cuối là **16th July**!' },
+    { kind: 'Listening · Distractor', tts: 'The standard annual membership is fifty pounds, though students usually pay thirty-five. Oh, since you’re a postgrad, you actually qualify for the twenty-five pound research rate.', text: 'Nghe kỹ mức phí dành cho học viên cao học!', q: 'How much will the caller pay?', opts: ['£50', '£35', '£25'], a: 2, why: 'Bẫy 3 con số: bỏ £50 và £35 — từ khóa "actually qualify for" chốt **£25**!' },
+    { kind: 'Listening · Distractor', tts: 'My surname is Carter. Oh sorry, people always spell it with a C, it’s actually K-A-R-T-E-R — wait, no, with a double T? No, just one T: K-A-R-T-E-R.', text: 'Bắt chính tả họ của người nói!', q: 'Correct surname spelling?', opts: ['CARTER', 'KARTTER', 'KARTER'], a: 2, why: 'Bẫy tự sửa chính tả: K-A-R-T-E-R (chỉ 1 chữ T, bắt đầu bằng K)!' },
+    { kind: 'Listening · Distractor', tts: 'We thought about holding the workshop in the Main Hall, or perhaps Room 302, but because of the audio setup we ended up securing the Riverside Studio.', text: 'Phòng nào được chốt cuối cùng?', q: 'Final workshop venue?', opts: ['Main Hall', 'Room 302', 'Riverside Studio'], a: 2, why: '"ended up securing" = quyết định cuối cùng là **Riverside Studio**!' },
+    { kind: 'Listening · Distractor', tts: 'Our shuttle bus runs every thirty minutes on weekdays, though on Sundays it drops to once every hour and starts at nine fifteen rather than eight thirty.', text: 'Chủ nhật xe buýt chạy chuyến đầu lúc mấy giờ?', q: 'Sunday first bus time?', opts: ['8:30', '9:15', '9:30'], a: 1, why: 'Nghe rõ "rather than eight thirty" → 8:30 bị loại, chốt **9:15**!' },
+    { kind: 'Listening · Distractor', tts: 'The library used to close at six pm, then during exams it stayed open till ten, and from next Monday our regular closing time will be eight pm.', text: 'Từ thứ Hai tới thư viện đóng cửa lúc mấy giờ?', q: 'New regular closing time?', opts: ['6:00 pm', '8:00 pm', '10:00 pm'], a: 1, why: 'Bẫy thì: used to (6 pm), exam (10 pm), regular from next Monday → **8:00 pm**!' },
+    { kind: 'Listening · Distractor', tts: 'I’d love to join the Friday hike, except I’ve got a dentist appointment. Wait, could we switch it to Saturday afternoon? Oh no, you’re working then — Sunday morning works best!', text: 'Hai người chốt đi leo núi buổi nào?', q: 'Agreed hiking time?', opts: ['Friday', 'Saturday afternoon', 'Sunday morning'], a: 2, why: 'Friday (bận nha sĩ) và Saturday (bận làm) đều bị loại → chốt **Sunday morning**!' },
+    { kind: 'Listening · Distractor', tts: 'Your reference code is B-D-4-8-0-9. Sorry, let me double-check the screen — the last digit is actually a seven, not a nine.', text: 'Mã đặt chỗ chính xác là gì?', q: 'Correct reference code?', opts: ['BD4809', 'BD4807', 'BP4807'], a: 1, why: 'Người nói tự sửa số cuối: "actually a seven, not a nine" → **BD4807**!' },
+    { kind: 'Listening · Distractor', tts: 'Most students assumed the drop in attendance was caused by the rainy weather, yet our survey showed the main factor was actually the clash with mid-term deadlines.', text: 'Nguyên nhân chính khiến sĩ số giảm là gì?', q: 'Main cause identified by survey?', opts: ['Rainy weather', 'Mid-term deadlines clash', 'Ticket price'], a: 1, why: 'Từ nối "yet... actually" bác bỏ suy đoán thời tiết → đáp án **mid-term deadlines clash**!' },
+    { kind: 'Listening · Distractor', tts: 'If you enter via the North Gate, go straight past the fountain, turn left before the café, and the bike shed is directly opposite the tennis courts.', text: 'Chỗ gửi xe đạp nằm ở đâu?', q: 'Where is the bike shed?', opts: ['Inside the café', 'Opposite the tennis courts', 'Next to the North Gate'], a: 1, why: 'Bẫy lộ trình nhiều mốc — chốt vị trí cuối cùng: **directly opposite the tennis courts**!' }
+  ],
+
+  hotTopics2026: [
+    {
+      id: 'ht1', emoji: '🤖', title: 'AI Tạo Sinh & Giáo Dục', tag: 'Hot #1 · 2026', tint: 'tint-lav',
+      ideas: ['Cá nhân hóa tốc độ học cho từng học sinh, đặc biệt ở vùng thiếu giáo viên.', 'Nguy cơ suy giảm tư duy phản biện và đạo văn nếu học sinh lạm dụng AI.', 'Giải pháp: chuyển từ chấm điểm ghi nhớ sang chấm tư duy, vấn đáp & dự án thực tế.'],
+      colls: [
+        { en: 'personalized learning pathway', ipa: '/ˈpɜːsənəlaɪzd ˈlɜːnɪŋ ˈpɑːθweɪ/', vi: 'lộ trình học cá nhân hóa' },
+        { en: 'erode critical thinking', ipa: '/ɪˈrəʊd ˈkrɪtɪkəl ˈθɪŋkɪŋ/', vi: 'bào mòn tư duy phản biện' },
+        { en: 'academic integrity', ipa: '/ˌækəˈdemɪk ɪnˈteɡrəti/', vi: 'liêm chính học thuật' },
+        { en: 'co-pilot rather than replacement', ipa: '/ˈkəʊˌpaɪlət/', vi: 'trợ lý đồng hành thay vì thay thế' }
+      ],
+      thesis: 'While generative AI dramatically accelerates information retrieval, schools must treat it as a supervised study aid rather than a substitute for independent reasoning.',
+      p3q: 'Will AI make traditional exams obsolete?',
+      p3a: 'Not entirely, I’d say. Written take-home essays are definitely vulnerable, so universities are shifting toward live presentations and oral defences — formats that genuinely test whether a student actually understands the material.'
+    },
+    {
+      id: 'ht2', emoji: '🌿', title: 'Tuần Làm Việc 4 Ngày', tag: 'Work · 2026', tint: 'tint-mint',
+      ideas: ['Giảm kiệt sức (burnout), tăng sức khỏe tinh thần và giữ chân nhân sự giỏi.', 'Thách thức với các ngành dịch vụ trực 24/7 như y tế, nhà hàng, bán lẻ.', 'Thử nghiệm thực tế cho thấy năng suất giữ nguyên nếu cắt bớt họp vô bổ.'],
+      colls: [
+        { en: 'mitigate workplace burnout', ipa: '/ˈmɪtɪɡeɪt ˈwɜːkpleɪs ˈbɜːnaʊt/', vi: 'giảm kiệt sức nơi công sở' },
+        { en: 'retain top talent', ipa: '/rɪˈteɪn tɒp ˈtælənt/', vi: 'giữ chân nhân tài' },
+        { en: 'streamline unnecessary meetings', ipa: '/ˈstriːmlaɪn/', vi: 'tinh gọn cuộc họp thừa' },
+        { en: 'shift-based industries', ipa: '/ʃɪft beɪst/', vi: 'các ngành làm theo ca' }
+      ],
+      thesis: 'A compressed four-day workweek is highly viable in knowledge-based sectors, provided firms measure output rather than hours logged at a desk.',
+      p3q: 'Would a four-day week reduce economic growth?',
+      p3a: 'Surprisingly, several pilot schemes suggest the opposite — rested employees tend to make fewer costly mistakes, and extra leisure days actually stimulate spending in local hospitality and tourism.'
+    },
+    {
+      id: 'ht3', emoji: '📱', title: 'Video Ngắn & Tập Trung', tag: 'Psychology · 2026', tint: 'tint-peach',
+      ideas: ['Thuật toán kích thích dopamine nhanh làm người trẻ khó đọc sâu hay học dài.', 'Mặt tích cực: phổ cập kiến thức ngắn gọn, kỹ năng vặt & giải trí xả stress.', 'Cần rèn "vệ sinh số": giới hạn giờ cuộn màn hình và dành thời gian đọc sâu.'],
+      colls: [
+        { en: 'fragmented attention span', ipa: '/fræɡˈmentɪd əˈtenʃən spæn/', vi: 'khả năng tập trung bị phân mảnh' },
+        { en: 'instant gratification', ipa: '/ˈɪnstənt ˌɡrætɪfɪˈkeɪʃən/', vi: 'sự thỏa mãn tức thì' },
+        { en: 'algorithmic scrolling', ipa: '/ˌælɡəˈrɪðmɪk/', vi: 'cuộn màn hình theo thuật toán' },
+        { en: 'digital hygiene', ipa: '/ˈdɪdʒɪtəl ˈhaɪdʒiːn/', vi: 'thói quen dùng thiết bị lành mạnh' }
+      ],
+      thesis: 'Although short-form videos democratize bite-sized learning, their rapid dopamine loops appear to undermine deep reading stamina among younger audiences.',
+      p3q: 'Are short videos always bad for learning?',
+      p3a: 'Not at all — they’re brilliant for sparking curiosity or learning a quick recipe. The trouble starts when bite-sized clips completely replace slow, reflective study.'
+    },
+    {
+      id: 'ht4', emoji: '♻️', title: 'Thời Trang Nhanh & Vi Nhựa', tag: 'Environment · 2026', tint: 'tint-sky',
+      ideas: ['Quần áo giá rẻ làm từ sợi tổng hợp thải hàng tấn vi nhựa ra đại dương.', 'Bất công lao động tại các xưởng may gia công lương thấp.', 'Giải pháp: đánh thuế rác dệt may, minh bạch nguồn gốc & thói quen mua đồ bền.'],
+      colls: [
+        { en: 'microplastic shedding', ipa: '/ˌmaɪkrəʊˈplæstɪk ˈʃedɪŋ/', vi: 'phát tán vi nhựa khi giặt' },
+        { en: 'disposable consumer culture', ipa: '/dɪˈspəʊzəbəl/', vi: 'văn hóa tiêu dùng dùng-một-lần' },
+        { en: 'circular fashion model', ipa: '/ˈsɜːkjʊlə ˈfæʃən/', vi: 'mô hình thời trang tuần hoàn' },
+        { en: 'ethical supply chain', ipa: '/ˈeθɪkəl səˈplaɪ tʃeɪn/', vi: 'chuỗi cung ứng có đạo đức' }
+      ],
+      thesis: 'Curbing fast fashion requires shifting responsibility from guilt-tripped shoppers to corporations via mandatory durability standards and repair incentives.',
+      p3q: 'Should governments tax cheap fast-fashion brands?',
+      p3a: 'I think a modest eco-levy makes sense, as long as the revenue funds recycling hubs and doesn’t unfairly price low-income families out of everyday clothing.'
+    },
+    {
+      id: 'ht5', emoji: '🏙️', title: 'Thành Phố Xanh 15 Phút', tag: 'Urban · 2026', tint: 'tint-mint',
+      ideas: ['Đi bộ/xe đạp 15 phút tới trường, chợ, công viên, trạm y tế → giảm kẹt xe & CO₂.', 'Tăng gắn kết cộng đồng hàng xóm và sức khỏe tim mạch.', 'Phản biện: khó áp dụng cho ngoại ô thưa dân hoặc người già đi lại khó khăn.'],
+      colls: [
+        { en: 'walkable neighbourhood', ipa: '/ˈwɔːkəbəl ˈneɪbəhʊd/', vi: 'khu dân cư dễ đi bộ' },
+        { en: 'pedestrianised zone', ipa: '/pəˈdestriənaɪzd/', vi: 'khu phố đi bộ' },
+        { en: 'carbon footprint', ipa: '/ˈkɑːbən ˈfʊtprɪnt/', vi: 'dấu chân carbon' },
+        { en: 'urban heat island', ipa: '/ˈɜːbən hiːt ˈaɪlənd/', vi: 'hiệu ứng đảo nhiệt đô thị' }
+      ],
+      thesis: 'Designing mixed-use neighbourhoods reduces car dependency and fosters social cohesion, yet requires strong public transit links to remain equitable.',
+      p3q: 'Why do some drivers oppose car-free zones?',
+      p3a: 'Mainly out of fear that deliveries, commutes, or local shop sales will suffer — though many European cities actually saw foot traffic and café revenue climb once streets opened to pedestrians.'
+    },
+    {
+      id: 'ht6', emoji: '👵', title: 'Dân Số Già & Kinh Tế Bạc', tag: 'Society · 2026', tint: 'tint-butter',
+      ideas: ['Áp lực lớn lên quỹ lương hưu, bảo hiểm y tế và lực lượng chăm sóc.', 'Cơ hội: người lớn tuổi giàu kinh nghiệm có thể làm việc linh hoạt / cố vấn.', 'Đẩy mạnh tự động hóa, y tế dự phòng & khuyến khích sinh con bền vững.'],
+      colls: [
+        { en: 'demographic shift', ipa: '/ˌdeməˈɡræfɪk ʃɪft/', vi: 'chuyển dịch cơ cấu dân số' },
+        { en: 'strain on welfare systems', ipa: '/streɪn ɒn ˈwelfeə/', vi: 'áp lực lên hệ thống phúc lợi' },
+        { en: 'silver economy', ipa: '/ˈsɪlvər ɪˈkɒnəmi/', vi: 'nền kinh tế phục vụ người cao tuổi' },
+        { en: 'lifelong employability', ipa: '/ˌlaɪflɒŋ/', vi: 'khả năng làm việc suốt đời' }
+      ],
+      thesis: 'Rather than viewing ageing strictly as a fiscal burden, governments should pair healthcare reform with flexible late-career pathways.',
+      p3q: 'Should the retirement age be raised?',
+      p3a: 'It makes sense for desk-based roles when life expectancy rises, yet raising it blindly for physically demanding jobs like construction or nursing wouldn’t be fair.'
+    },
+    {
+      id: 'ht7', emoji: '💳', title: 'Không Tiền Mặt & Quyền Riêng Tư', tag: 'Tech · 2026', tint: 'tint-sky',
+      ideas: ['Thanh toán quét mã siêu nhanh, giảm chi phí in tiền & minh bạch thuế.', 'Rủi ro: rò rỉ dữ liệu cá nhân, lừa đảo mạng & bỏ rơi người già không dùng app.', 'Nên duy trì song song thanh toán số lẫn tiền mặt dự phòng khi mất điện/mạng.'],
+      colls: [
+        { en: 'seamless transactions', ipa: '/ˈsiːmləs trænˈzækʃənz/', vi: 'giao dịch mượt mà' },
+        { en: 'financial inclusion', ipa: '/faɪˈnænʃəl ɪnˈkluːʒən/', vi: 'tài chính toàn diện' },
+        { en: 'data breach vulnerability', ipa: '/ˈdeɪtə briːtʃ/', vi: 'lỗ hổng rò rỉ dữ liệu' },
+        { en: 'digital divide', ipa: '/ˈdɪdʒɪtəl dɪˈvaɪd/', vi: 'khoảng cách số' }
+      ],
+      thesis: 'Transitioning to cashless transactions boosts convenience and transparency, yet retaining basic cash access remains vital for privacy and vulnerable groups.',
+      p3q: 'Will physical money disappear completely?',
+      p3a: 'Probably not for a long time — whenever internet outages or cyber-attacks strike, cash acts as a remarkably reliable safety net.'
+    },
+    {
+      id: 'ht8', emoji: '🏠', title: 'Giá Nhà & Người Trẻ', tag: 'Economy · 2026', tint: 'tint-peach',
+      ideas: ['Giá thuê/mua nhà tăng nhanh gấp nhiều lần thu nhập khởi điểm.', 'Hệ quả: người trẻ trì hoãn lập gia đình, sinh con và phải sống xa nơi làm.', 'Giải pháp: xây nhà ở xã hội, đánh thuế nhà bỏ hoang & phát triển thành phố vệ tinh.'],
+      colls: [
+        { en: 'housing affordability crisis', ipa: '/əˌfɔːdəˈbɪləti/', vi: 'khủng hoảng khả năng mua nhà' },
+        { en: 'soaring property prices', ipa: '/ˈsɔːrɪŋ ˈprɒpəti/', vi: 'giá bất động sản tăng vọt' },
+        { en: 'subsidised public housing', ipa: '/ˈsʌbsɪdaɪzd/', vi: 'nhà ở công được trợ giá' },
+        { en: 'speculative investment', ipa: '/ˈspekjʊlətɪv/', vi: 'đầu cơ bất động sản' }
+      ],
+      thesis: 'Easing urban housing pressure demands combining affordable public developments with curbs on speculative empty properties.',
+      p3q: 'Is renting better than buying for young adults?',
+      p3a: 'In your twenties, renting offers awesome mobility if a better job pops up overseas — though buying eventually brings long-term stability if prices aren’t wildly out of reach.'
+    },
+    {
+      id: 'ht9', emoji: '🚀', title: 'Thương Mại Hóa Vũ Trụ', tag: 'Science · 2026', tint: 'tint-lav',
+      ideas: ['Vệ tinh hỗ trợ GPS, dự báo bão, internet vùng sâu vùng xa.', 'Chỉ trích: tốn kém khổng lồ trong khi Trái Đất còn đói nghèo & rác vũ trụ.', 'Khả năng cân bằng: hợp tác tư nhân để giảm chi phí, ưu tiên nghiên cứu phục vụ Trái Đất.'],
+      colls: [
+        { en: 'orbital debris', ipa: '/ˈɔːbɪtəl dɪˈbriː/', vi: 'rác thải quỹ đạo' },
+        { en: 'spin-off innovations', ipa: '/ˈspɪn ɒf/', vi: 'công nghệ phái sinh ứng dụng đời sống' },
+        { en: 'astronomical expenditure', ipa: '/ˌæstrəˈnɒmɪkəl/', vi: 'chi phí khổng lồ' },
+        { en: 'private-public partnership', ipa: '/ˈpɑːtnəʃɪp/', vi: 'hợp tác công – tư' }
+      ],
+      thesis: 'Although space investment appears extravagant, satellite networks deliver indispensable climate monitoring and connectivity that directly protect life on Earth.',
+      p3q: 'Should billionaires spend money on space tourism?',
+      p3a: 'Personally, I get why people find it tone-deaf during a cost-of-living crunch — yet private launches have dramatically slashed rocket costs for useful science too.'
+    },
+    {
+      id: 'ht10', emoji: '💚', title: 'Sức Khỏe Tinh Thần Gen Z', tag: 'Health · 2026', tint: 'tint-mint',
+      ideas: ['Áp lực so sánh trên mạng xã hội, học phí & tương lai việc làm bất định.', 'Tích cực: người trẻ cởi mở hơn khi nói về tâm lý, xóa bỏ định kiến.', 'Cần tư vấn tâm lý học đường miễn phí & cân bằng giữa thế giới ảo và thật.'],
+      colls: [
+        { en: 'destigmatise mental health', ipa: '/diːˈstɪɡmətaɪz/', vi: 'xóa bỏ định kiến tâm lý' },
+        { en: 'social comparison trap', ipa: '/kəmˈpærɪsən træp/', vi: 'bẫy so sánh xã hội' },
+        { en: 'emotional resilience', ipa: '/rɪˈzɪliəns/', vi: 'sức bật tinh thần' },
+        { en: 'preventative counselling', ipa: '/ˈkaʊnsəlɪŋ/', vi: 'tư vấn tâm lý dự phòng' }
+      ],
+      thesis: 'Open dialogue around mental health is a healthy milestone, yet real progress requires accessible school counselling alongside healthier digital norms.',
+      p3q: 'Are young people really more stressed than past generations?',
+      p3a: 'Hard to measure neatly — earlier generations faced harsher material scarcity, whereas young adults today juggle constant digital comparison and hyper-competitive job markets.'
+    }
+  ],
+
+  updates2026: [
+    { emoji: '💻', title: 'Thi Máy (CDI) Siêu Nhanh', text: 'Kết quả thường có sau 1–5 ngày · Listening cuối giờ chỉ có **2 phút** rà lại (không phải 10 phút như thi giấy!).' },
+    { emoji: '🔁', title: 'One Skill Retake (OSR)', text: 'Ở các trung tâm hỗ trợ, nếu hụt 1 kỹ năng duy nhất bạn có thể **thi lại đúng 1 kỹ năng đó** trong 60 ngày thay vì thi lại cả 4!' },
+    { emoji: '🗣️', title: 'Nói Tự Nhiên > Văn Mẫu', text: 'Giám khảo 2026 trừ nặng các câu học thuộc lòng & cliché ("every coin has two sides"). Nói mộc mạc, mạch lạc, đúng ngữ cảnh thắng tuyệt đối!' },
+    { emoji: '✍️', title: 'Task 2: Rõ Lập Trường Từ Đầu', text: 'Không "nước đôi" mơ hồ. Dù chọn Agree / Disagree / Partly Agree, giữ **1 quan điểm xuyên suốt** từ Thesis → Body → Conclusion.' },
+    { emoji: '📊', title: 'Task 1: Overview Quyết Định Band 7+', text: 'Không có Overview rõ ràng = kẹt cứng ở Band 5–6. **Tuyệt đối không** đưa số liệu cụ thể hay kết luận cá nhân vào Overview.' },
+    { emoji: '📚', title: 'Academic vs. GT Reading', text: 'GT cần **nhiều câu đúng hơn** Academic ở cùng một Band (ví dụ Band 7.0: Academic ~30/40, còn GT ~34/40).' }
+  ],
+
+  nudges: {
+    morning: [
+      'Chào buổi sáng! Chỉ 2 phút ghép Paraphrase trước khi uống cà phê là não bật mode tiếng Anh liền ☕',
+      'Sáng nay học nhẹ 1 thẻ nhỏ thôi — đều đặn thắng nhồi nhét nhé! 🌤️',
+      '1 câu Listening buổi sáng = cả ngày nghe tiếng Anh mượt hơn! 🎧'
+    ],
+    afternoon: [
+      'Nghỉ trưa chưa? Chơi 1 ván Săn Bẫy Vietlish 60 giây cho tỉnh ngủ nào! ⚡',
+      'Buổi chiều dễ lơ đễnh lắm — quay 1 vòng Speaking 30 giây thôi! 🎰',
+      'Đừng cuộn TikTok vội, lật đúng 5 thẻ từ vựng rồi hẵng nghỉ nhé 😉'
+    ],
+    evening: [
+      'Tối rồi! Chốt 1 nhiệm vụ ngày hôm nay để giữ ngọn lửa Streak cháy rực 🔥',
+      'Chỉ cần 1 Cue Card Part 2 + 10 từ SRS là hôm nay bạn hơn bản thân hôm qua rồi! ✨',
+      'Góc học yên tĩnh đang đợi — làm 1 ván Ghép Paraphrase xả stress nào! 🌙'
+    ],
+    late: [
+      'Khuya rồi đó! Lật nhanh 3 thẻ ôn nhẹ rồi đi ngủ ngon cho não ghi nhớ nhé 😴',
+      'Ôn trước khi ngủ siêu vào đầu: xem lướt 1 chủ đề Hot 2026 rồi ngủ thôi! 🌟'
+    ],
+    streakRisk: [
+      'Ê ê! Ngọn lửa Streak đang chờ bạn cứu — chỉ cần 60 giây chơi game là giữ được ngay! 🔥',
+      'Đừng để đứt chuỗi ngày học nhé, ghé ôn nhanh 1 thẻ thôi là an toàn! 💛'
+    ],
+    celebrate: [
+      'Quá đỉnh! Bạn đang băng băng về đích Band mơ ước rồi đó 🎉',
+      'Não bạn vừa lên cấp +1% tiếng Anh — thưởng bản thân 1 ly nước ngon nào! 🥤',
+      'Siêu mượt luôn! Giữ nhịp này 30 ngày là giám khảo phải ngạc nhiên đó! 🚀'
+    ]
+  },
+
+  cheatSheet: {
+    tabs: [
+      { id: 't1', label: '📊 Task 1', items: [
+        'Tăng: surge, climb, rocket, edge up, rebound',
+        'Giảm: plummet, plunge, decline steadily, dip slightly',
+        'Ổn định / Dao động: plateau, level off, remain stable, hover around, fluctuate',
+        'Tỷ lệ: account for, comprise, make up, a quarter (25%), a third (33%), threefold',
+        'Map: demolish, convert into, make way for, relocate, pedestrianise, adjacent to',
+        'Process: is harvested → is sorted → is transferred → undergoes → culminates in',
+        'QUY TẮC VÀNG: Intro + Overview (NO data!) + Body 1 + Body 2 · KHÔNG Conclusion!'
+      ]},
+      { id: 't2', label: '✍️ Task 2', items: [
+        'Thêm ý tự nhiên: Building on this, · Equally important, · A further driver is...',
+        'Tương phản: Conversely, · Whereas... · While it is true that...,',
+        'Nhân – Quả: Consequently, · thereby + V-ing · stem from · trigger',
+        'Hedging (Band 8): tend to · appear to · arguably · may potentially · many',
+        'Khung Body PEEL: Point → Explain (why/how) → Example (realistic) → Link back',
+        'QUY TẮC VÀNG: 5p lập dàn ý · 30p viết · 5p soát lỗi (mạo từ, -s, thì, dấu phẩy)'
+      ]},
+      { id: 'spk', label: '🎙️ Speaking', items: [
+        'Câu giờ tự nhiên: Let me think for a second... · That’s a fair question...',
+        'Mở rộng Part 1 (2–4 câu): Answer → Reason → Tiny example',
+        'Khung Part 2 (2p): Context → Detail → Turning point/Story → Current feeling',
+        'Part 3: Compare past/now · Acknowledge both sides · Give cautious prediction',
+        'CẤM cliché sáo rỗng: “every coin has two sides”, “broaden my horizon” lặp đi lặp lại!'
+      ]},
+      { id: 'band', label: '🧮 Quy đổi 40q', items: [
+        'Band 8.0: Listening 35 · Academic R 35 · GT R 37',
+        'Band 7.5: Listening 32 · Academic R 33 · GT R 36',
+        'Band 7.0: Listening 30 · Academic R 30 · GT R 34',
+        'Band 6.5: Listening 26 · Academic R 27 · GT R 32',
+        'Band 6.0: Listening 23 · Academic R 23 · GT R 30',
+        'Làm tròn Overall: .25 → .5 · .75 → tăng 1.0 (vd: 6.75 = 7.0!)'
+      ]}
+    ]
+  },
+
+  spinTopics: [
+    { part: 'Part 1', prompt: 'Do you prefer studying with background music or in total silence?', kw: ['total focus', 'instrumental lo-fi', 'distracting lyrics'], color: '#FFD1DC' },
+    { part: 'Part 2', prompt: 'Describe a small daily habit that improved your mood or focus.', kw: ['morning walk', 'cleared my head', 'stuck with it'], color: '#B8E0FF' },
+    { part: 'Part 3', prompt: 'Will AI ever replace human teachers completely?', kw: ['emotional empathy', 'personalized drills', 'co-pilot'], color: '#A8E6CF' },
+    { part: 'Part 1', prompt: 'What app on your phone do you open first every morning?', kw: ['doom-scrolling', 'quick check', 'trying to cut back'], color: '#FFF099' },
+    { part: 'Part 2', prompt: 'Describe a café or quiet corner you love visiting to recharge.', kw: ['cozy lighting', 'hum of chatter', 'unwind'], color: '#E2D4FF' },
+    { part: 'Part 3', prompt: 'Should governments limit teenagers’ daily screen time?', kw: ['parental guidance', 'fragmented attention', 'digital hygiene'], color: '#FFD3B6' },
+    { part: 'Part 1', prompt: 'Are you more of a morning lark or a night owl?', kw: ['peak energy', 'quiet hours', 'sleep schedule'], color: '#B5EAD7' },
+    { part: 'Part 2', prompt: 'Describe a photo you keep on your phone that always makes you smile.', kw: ['candid moment', 'nostalgic', 'reminds me of'], color: '#FFD1DC' },
+    { part: 'Part 3', prompt: 'Is a four-day workweek realistic for every industry?', kw: ['knowledge workers', 'shift-based roles', 'burnout'], color: '#B8E0FF' },
+    { part: 'Part 1', prompt: 'Do you like trying street food when you visit a new city?', kw: ['authentic flavours', 'bustling stalls', 'hit or miss'], color: '#FFF099' },
+    { part: 'Part 2', prompt: 'Describe a skill you picked up online faster than expected.', kw: ['bite-sized tutorials', 'trial and error', 'game-changer'], color: '#A8E6CF' },
+    { part: 'Part 3', prompt: 'Why do so many young people struggle to buy a home nowadays?', kw: ['soaring prices', 'stagnant wages', 'subsidised housing'], color: '#E2D4FF' },
+    { part: 'Part 1', prompt: 'How do you usually celebrate small personal wins?', kw: ['treat myself', 'catch up with friends', 'low-key'], color: '#FFD3B6' },
+    { part: 'Part 2', prompt: 'Describe a time you changed your mind about something important.', kw: ['initial assumption', 'opened my eyes', 'nuanced view'], color: '#B5EAD7' },
+    { part: 'Part 3', prompt: 'Will physical cash completely disappear within 20 years?', kw: ['seamless payments', 'privacy concern', 'backup net'], color: '#FFD1DC' },
+    { part: 'Part 1', prompt: 'Do you enjoy reading long books or short articles more?', kw: ['deep dive', 'commute-friendly', 'attention span'], color: '#B8E0FF' },
+    { part: 'Part 2', prompt: 'Describe an inspiring older person you admire.', kw: ['resilient', 'still curious', 'role model'], color: '#FFF099' },
+    { part: 'Part 3', prompt: 'Should fast-fashion brands pay extra environmental taxes?', kw: ['microplastics', 'accountability', 'durable design'], color: '#A8E6CF' }
+  ],
+
+  preIeltsDeck: [
+    {
+      title: 'Bước 1: 10 cặp âm IPA & Ending Sounds sống còn',
+      sub: 'Nền tảng phát âm Band 1.0 → 4.5 (bấm 🔊 để nghe)',
+      rows: [
+        ['ship /ʃɪp/ ≠ sheep /ʃiːp/', 'ngắn vs. dài — không đọc giống nhau!', 'The sheep is on the ship.'],
+        ['bad /bæd/ ≠ bed /bed/', 'mở rộng miệng cho /æ/', 'A bad pen is on the bed.'],
+        ['think /θɪŋk/ ≠ sink /sɪŋk/', 'lưỡi đặt nhẹ giữa hai hàm răng', 'I think about the sink.'],
+        ['this /ðɪs/ ≠ dis /dɪs/', 'rung cổ họng với /ð/', 'This is my brother.'],
+        ['she /ʃiː/ ≠ see /siː/', 'chu môi nhẹ cho /ʃ/', 'She can see the sea.'],
+        ['Ending -s/-ed', 'bắt buộc bật âm cuối (/t, d, k, s, z/)', 'He worked and liked books.']
+      ]
+    },
+    {
+      title: 'Bước 2: 6 Thì cốt lõi đủ dùng 85% IELTS',
+      sub: 'Không cần học dàn trải — chắc đúng 6 thì này trước!',
+      rows: [
+        ['Present Simple', 'S + V(s/es) · thói quen, sự thật, Process', 'I study English every evening.'],
+        ['Present Continuous', 'S + am/is/are + V-ing · đang xảy ra', 'Cities are growing rapidly.'],
+        ['Past Simple', 'S + V2/ed · quá khứ, Task 1 có năm cũ', 'Sales rose sharply in 2015.'],
+        ['Present Perfect', 'S + have/has + V3 · đã/vẫn còn tới nay', 'AI has changed education.'],
+        ['Future (will / going to)', 'dự đoán tương lai / kế hoạch', 'Renewable energy will expand.'],
+        ['Basic Passive', 'be + V3 · Process & Maps Task 1', 'The old park was converted.']
+      ]
+    },
+    {
+      title: 'Bước 3: Khung câu SVO & nối ý không cụt',
+      sub: 'Chấm dứt dịch từng chữ từ tiếng Việt sang tiếng Anh',
+      rows: [
+        ['SVO chuẩn', 'Chủ ngữ + Động từ + Tân ngữ (+ Nơi + Lúc)', 'Students read books at home every night.'],
+        ['and / but / so', 'Nối 2 mệnh đề đơn gọn gàng', 'It rained, so we stayed indoors.'],
+        ['because + MĐ', 'Nêu lý do (KHÔNG kèm "so"!)', 'I like tea because it calms me.'],
+        ['although + MĐ', 'Nhượng bộ (KHÔNG kèm "but"!)', 'Although it is hard, I will try.'],
+        ['There is / There are', 'Giới thiệu "có cái gì" (không dùng have!)', 'There are two parks near my flat.']
+      ]
+    },
+    {
+      title: 'Bước 4: 40 Từ vựng nền tảng Band 1.0 → 4.5',
+      sub: 'Nhóm gọn 4 chủ đề hay gặp nhất ở Speaking Part 1',
+      rows: [
+        ['Gia đình & Nhà ở', 'parents, sibling, neighbour, flat, hometown, quiet, crowded, convenient', 'I live in a quiet flat in my hometown.'],
+        ['Học tập & Công việc', 'student, subject, teacher, degree, job, office, busy, useful, hard', 'My job is busy but very useful.'],
+        ['Đời sống & Sở thích', 'music, coffee, cook, travel, movie, relax, morning, weekend, healthy', 'On weekends, I relax and cook.'],
+        ['Động từ đa năng', 'help, learn, improve, spend, visit, enjoy, prefer, start, finish, change', 'I prefer to learn step by step.']
+      ]
+    },
+    {
+      title: 'Bước 5: Lộ trình nối liền Band 1.0 → 9.0',
+      sub: 'Học đúng thứ tự để không bao giờ bị nản!',
+      rows: [
+        ['Band 1.0 – 4.0', 'Hoàn thành 5 bước này + song song bộ English for Adults (A1–A2) + 5p Flashcards mỗi ngày.', 'Mục tiêu: đọc hiểu câu ngắn & tự giới thiệu trôi chảy.'],
+        ['Band 4.5 – 6.0', 'Học Vol 0 (Nền tảng) → Vol 1 (Listening) → Vol 2 (Reading) + 1 ván Mini-Game 60s mỗi ngày.', 'Mục tiêu: né bẫy cơ bản & nắm chắc cấu trúc.'],
+        ['Band 6.5 – 7.5', 'Cày Vol 3 (Task 1) → Vol 4 (Task 2 + 53 bài) → Vol 5 (25 Cue Cards) + Quét lỗi Writing Pad.', 'Mục tiêu: Overview nét, Body PEEL & nói tự nhiên.'],
+        ['Band 8.0 – 9.0', 'Ôn Hot 2026 + bấm giờ M40 & M41 + Phiếu tự chấm 40 câu + tự thu âm sửa phát âm.', 'Mục tiêu: phản xạ sắc bén & chính xác tối đa.']
+      ]
+    }
+  ],
+
+  moduleQuickChecks: {
+    M01: {
+      q: 'Thí sinh đạt L 6.5 · R 6.5 · W 6.0 · S 6.0 (trung bình 6.25). Điểm Overall chính thức là bao nhiêu?',
+      opts: ['6.0 (làm tròn xuống)', '6.5 (làm tròn lên .5)', '6.25 (giữ nguyên)'],
+      a: 1,
+      why: 'IELTS làm tròn .25 lên .5 và .75 lên số nguyên tiếp theo (6.25 → 6.5, 6.75 → 7.0).'
+    },
+    M02: {
+      q: 'Yếu tố nào dễ khiến điểm Task Achievement của Writing Task 1 bị kẹt cứng ở Band 5.0?',
+      opts: ['Viết khoảng 185 từ', 'Thiếu Overview tóm tắt xu hướng chính', 'Dùng thì quá khứ đơn cho năm 2010'],
+      a: 1,
+      why: 'Không có Overview rõ ràng là lỗi chí mạng khiến giám khảo không thể chấm quá Band 5–6 ở tiêu chí TA.'
+    },
+    M05: {
+      q: 'Câu nào áp dụng Hedging học thuật đúng chuẩn Band 7.5+ nhất?',
+      opts: ['All students fail without tutors.', 'Students definitely cannot pass alone.', 'Students may struggle without structured guidance.'],
+      a: 2,
+      why: 'Hedging ("may", "tend to", "often") giúp lập luận khách quan, thuyết phục thay vì vơ đũa cả nắm.'
+    },
+    M06: {
+      q: 'Sửa lỗi Vietlish kinh điển: "Although it rained heavily, but we still went out."',
+      opts: ['Giữ nguyên cả "although" và "but"', 'Bỏ "but": "Although it rained heavily, we still went out."', 'Đổi thành "Despite it rained heavily, but..."'],
+      a: 1,
+      why: 'Tiếng Việt nói "Mặc dù… nhưng…" nhưng tiếng Anh tuyệt đối chỉ dùng 1 liên từ (Although HOẶC but).'
+    },
+    M07: {
+      q: 'Audio: "The tour leaves at 9:30—oh sorry, they pushed it back to 10:15." Đáp án đúng là?',
+      opts: ['9:30 (số nghe thấy đầu tiên)', '10:15 (thông tin đã tự sửa)', 'Cả 9:30 và 10:15'],
+      a: 1,
+      why: 'Bẫy Self-Correction (tự đính chính) xuất hiện liên tục trong Part 1–2. Luôn nghe trọn câu sau "sorry/actually"!'
+    },
+    M09: {
+      q: 'Bản đồ: "Go straight past the library, then take the first right; the café is on the corner opposite the lake." Quán café nằm ở đâu?',
+      opts: ['Bên trong thư viện cũ', 'Ở góc đường đối diện hồ, sau khi rẽ phải đầu tiên', 'Ngay bên trái trước khi đến thư viện'],
+      a: 1,
+      why: 'Bám sát chuỗi mốc định hướng: đi qua (past) → rẽ phải (first right) → góc đường đối diện hồ (opposite the lake).'
+    },
+    M13: {
+      q: 'Nguyên tắc vàng khi Scanning trong IELTS Reading để không dính bẫy?',
+      opts: ['Thấy từ giống hệt câu hỏi là khoanh ngay', 'Đối chiếu nghĩa đã được paraphrase (đồng nghĩa)', 'Đọc dịch từng từ từ đầu đến cuối'],
+      a: 1,
+      why: 'Đề thi hầu như luôn paraphrase ý trong bài đọc — khớp nghĩa chứ không khớp mặt chữ!'
+    },
+    M14: {
+      q: 'Bài đọc: "Solar panels cost 20% less than in 2015." — Nhận định: "Solar panels are now cheaper than wind turbines." Đáp án là?',
+      opts: ['TRUE', 'FALSE', 'NOT GIVEN'],
+      a: 2,
+      why: 'Bài không hề so sánh giá solar panels với wind turbines → thiếu thông tin so sánh nên là NOT GIVEN!'
+    },
+    M20: {
+      q: 'Một đoạn Overview Task 1 đạt Band 8.0+ nên làm gì?',
+      opts: ['Liệt kê chi tiết từng con số năm 2010–2020', 'Nêu 2–3 xu hướng lớn nhất, KHÔNG chép số liệu cụ thể', 'Chép lại y hệt đề bài bằng từ khác'],
+      a: 1,
+      why: 'Overview chỉ vẽ "bức tranh toàn cảnh" (tăng/giảm/cao nhất/thấp nhất); số liệu chi tiết để dành cho Body!'
+    },
+    M23: {
+      q: 'Khi tả Process Task 1, khi nào ưu tiên câu Bị động (Passive Voice)?',
+      opts: ['Chu trình tự nhiên (vòng đời ếch, chu trình nước)', 'Quy trình sản xuất công nghiệp (có con người/máy móc tác động)', 'Không bao giờ dùng bị động trong Task 1'],
+      a: 1,
+      why: 'Quy trình nhân tạo (sản xuất gạch, cà phê) nhấn mạnh sản phẩm được xử lý → Passive ("is heated, are sorted").'
+    },
+    M28: {
+      q: 'Thứ tự chuẩn của khung đoạn thân bài PEEL trong Task 2 là gì?',
+      opts: ['Example → Point → Link → Explanation', 'Point → Explanation → Example → Link', 'Link → Explanation → Point → Example'],
+      a: 1,
+      why: 'PEEL: Nêu luận điểm (P) → Giải thích cơ chế (E) → Ví dụ minh họa (E) → Chốt liên kết đề (L).'
+    },
+    M29: {
+      q: 'Câu nào nâng cấp từ "Technology is very good for education" lên chuẩn Band 8.0–8.5?',
+      opts: ['Technology is very nice and helpful for school.', 'Modern tech is super awesome for students.', 'Digital tools significantly enhance learning accessibility.'],
+      a: 2,
+      why: 'Thay "very good" bằng collocation sắc nét "significantly enhance learning accessibility" giúp bật hẳn điểm LR!'
+    },
+    M35: {
+      q: 'Hiểu lầm nào về tiêu chí Pronunciation Band 8.0 cần xóa bỏ ngay?',
+      opts: ['Phải giữ trọng âm câu & ngữ điệu tự nhiên', 'Phải phát âm rõ âm cuối (ending sounds)', 'Bắt buộc phải nói giọng Anh-Anh (British accent)'],
+      a: 2,
+      why: 'IELTS không chấm accent! Rõ âm, đúng trọng âm và ngữ điệu tự nhiên mới là chìa khóa Band 8+.'
+    },
+    M37: {
+      q: 'Lợi ích lớn nhất của Phương pháp Tái chế 6 câu chuyện gốc (Story Recycling) ở Speaking Part 2?',
+      opts: ['Học thuộc lòng nguyên văn 25 bài khác nhau', 'Chỉ chuẩn bị sâu 6 câu chuyện Band 8 rồi xoay trục trả lời 25+ Cue Cards', 'Chỉ dùng được cho đúng 6 chủ đề người thân'],
+      a: 1,
+      why: 'Thuộc sâu 6 câu chuyện giàu từ vựng giúp bạn không bao giờ bí ý trong 1 phút chuẩn bị dù gặp đề lạ!'
+    },
+    M40: {
+      q: 'Đề yêu cầu: "NO MORE THAN TWO WORDS AND/OR A NUMBER". Đáp án nào được tính điểm?',
+      opts: ['twenty five local shops', '25 local shops', 'approximately 25 local shops'],
+      a: 1,
+      why: '"25 local shops" = 2 từ + 1 số (đúng giới hạn!). "twenty five local shops" là 4 từ → 0 điểm dù đúng nghĩa.'
+    }
+  }
+};

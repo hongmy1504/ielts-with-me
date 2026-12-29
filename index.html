@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>IELTS With Me — Học Nhanh · Chơi Vui · Chuẩn 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal floating top chrome -->
+  <header class="floating-topbar">
+    <div class="ft-left">
+      <button id="homeBtn" class="pill-btn home-pill hidden" type="button" title="Về trang chủ">
+        <span aria-hidden="true">←</span> <span>Trang chủ</span>
+      </button>
+    </div>
+
+    <div class="ft-right">
+      <button id="cheatOpenBtn" class="pill-btn cheat-pill" type="button" title="Mở phao cứu sinh 30 giây">
+        <span>⚡</span> <span class="hide-xs">Phao 30s</span>
+      </button>
+      <button id="remindOpenBtn" class="pill-btn remind-pill" type="button" title="Cài nhắc học hàng ngày">
+        <span>⏰</span> <span class="hide-xs">Nhắc học</span>
+      </button>
+      <button id="sfxBtn" class="circle-btn" type="button" title="Bật/tắt âm thanh vui tai" aria-label="Âm thanh">🔔</button>
+      <button id="searchOpenBtn" class="circle-btn" type="button" title="Tìm kiếm nhanh" aria-label="Tìm kiếm">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
+      </button>
+
+      <div class="tts-wrap">
+        <button id="ttsPopBtn" class="pill-btn tts-pill" type="button" title="Chỉnh giọng đọc tiếng Anh">
+          <span id="ttsFlag">🇬🇧</span>
+          <span id="ttsSpeedLbl">1.0×</span>
+        </button>
+        <div id="ttsPopover" class="popover hidden">
+          <div class="pop-title">Giọng đọc TTS</div>
+          <label class="pop-row">
+            <span>Giọng</span>
+            <select id="ttsEngine" aria-label="English accent">
+              <option value="online-uk" selected>🇬🇧 UK (en-GB)</option>
+              <option value="online-us">🇺🇸 US (en-US)</option>
+              <option value="online-au">🇦🇺 AU (en-AU)</option>
+              <option value="device">💻 Thiết bị</option>
+            </select>
+          </label>
+          <label class="pop-row">
+            <span>Tốc độ</span>
+            <select id="ttsRate" aria-label="Playback speed">
+              <option value="0.75">0.75× Chậm</option>
+              <option value="1" selected>1.0× Vừa</option>
+              <option value="1.15">1.15× Nhanh</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <button id="proPillBtn" class="pill-btn pro-pill" type="button" title="Mở khóa gói PRO 65%">
+        <span>👑</span> <span id="proPillText">Nâng cấp</span>
+      </button>
+
+      <button id="overallPill" class="pill-btn star-pill" type="button" title="Streak, XP và Tiến độ">
+        <span>🔥</span> <span id="streakNum">1</span>
+        <span class="pill-sep">·</span>
+        <span>⚡</span> <span id="xpNum">0</span>
+        <span class="pill-sep hide-xs">·</span>
+        <span class="hide-xs">⭐ <span id="progressCount">0/42</span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Reminder In-Tab Banner (shows gently at scheduled time!) -->
+  <div id="reminderBanner" class="reminder-banner hidden">
+    <span id="reminderBannerText">⏰ Tới giờ học 2 phút rồi nè!</span>
+    <div class="rb-actions">
+      <button id="rbPlayBtn" class="cta-pill sm" type="button">Chơi nhanh 60s</button>
+      <button id="rbCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
+    </div>
+  </div>
+
+  <!-- Main view mount -->
+  <main id="appRoot" class="app-root">
+    <div class="loading-cozy">Đang chuẩn bị góc học IELTS thật xinh…</div>
+  </main>
+
+  <!-- Search Modal -->
+  <div id="searchModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Tìm kiếm">
+    <div class="modal-card search-modal-card">
+      <div class="modal-head">
+        <strong>🔍 Tìm nhanh trong toàn bộ kho IELTS</strong>
+        <button id="searchCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <input id="globalSearch" class="search-input" type="search" placeholder="Gõ: AI, TFNG, map, crime, cue card, hedging…" autocomplete="off">
+      <div id="searchResults" class="search-list"></div>
+    </div>
+  </div>
+
+  <!-- Answer Key / Full Doc Modal -->
+  <div id="answerModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Đáp án & Giải thích">
+    <div class="modal-card answer-modal-card">
+      <div class="modal-head">
+        <strong id="answerModalTitle">💡 Đáp án &amp; Giải thích</strong>
+        <button id="answerCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div id="answerModalBody" class="answer-modal-body cozy-md"></div>
+    </div>
+  </div>
+
+  <!-- 30-Second Pocket Cheat-Sheet Modal -->
+  <div id="cheatModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Phao cứu sinh 30 giây">
+    <div class="modal-card answer-modal-card">
+      <div class="modal-head">
+        <strong>⚡ Phao Cứu Sinh 30 Giây (Pocket Cheat-Sheet)</strong>
+        <button id="cheatCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div id="cheatTabs" class="shelf-tabs" style="margin:0 0 12px;justify-content:flex-start"></div>
+      <div id="cheatBody" class="answer-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Interactive 40-Question Mock Auto-Grader Modal -->
+  <div id="graderModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Phiếu tự chấm 40 câu">
+    <div class="modal-card answer-modal-card">
+      <div class="modal-head">
+        <strong id="graderTitle">✅ Phiếu tự chấm &amp; tính Band</strong>
+        <button id="graderCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div id="graderBody" class="answer-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- PRO Upgrade & VietQR Modal -->
+  <div id="proModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Nâng cấp gói PRO">
+    <div class="modal-card pro-modal-card">
+      <div class="modal-head">
+        <strong id="proModalTitle">👑 Mở khóa toàn bộ IELTS With Me PRO</strong>
+        <button id="proCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div id="proModalBody" class="answer-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Smart Study Reminder Modal -->
+  <div id="remindModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Cài nhắc học hàng ngày">
+    <div class="modal-card search-modal-card">
+      <div class="modal-head">
+        <strong>⏰ Nhắc học thông minh mỗi ngày</strong>
+        <button id="remindCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
+      </div>
+      <div id="remindBody"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="data/catalog.js"></script>
+  <script src="data/diagnostic.js"></script>
+  <script src="data/vocab_bank.js"></script>
+  <script src="data/sample_bank.js"></script>
+  <script src="data/arcade_2026.js"></script>
+  <script src="data/mock_keys.js"></script>
+  <script src="data/pro_config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
