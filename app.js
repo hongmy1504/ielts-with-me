@@ -280,73 +280,73 @@
   // METADATA & DATA REFERENCES
   // =========================================================
   const MOD_META = {
-    M01: { short: 'Tổng quan & Điểm', art: 'compass', tint: 'tint-sky', mins: '15p' },
-    M02: { short: 'Tiêu chí Band 5–9', art: 'trophy', tint: 'tint-butter', mins: '20p' },
-    M03: { short: 'Lộ trình & Sổ lỗi', art: 'check', tint: 'tint-mint', mins: '15p' },
-    M04: { short: 'Ngữ pháp ăn điểm', art: 'blocks', tint: 'tint-peach', mins: '25p' },
-    M05: { short: 'Paraphrase & Hedging', art: 'bulb', tint: 'tint-butter', mins: '25p' },
-    M06: { short: '25 bẫy Vietlish', art: 'cloud', tint: 'tint-lav', mins: '20p' },
-    M07: { short: 'Chiến thuật & Bẫy', art: 'headphones', tint: 'tint-sky', mins: '20p' },
-    M08: { short: 'Part 1: Điền chi tiết', art: 'check', tint: 'tint-mint', mins: '25p' },
-    M09: { short: 'Part 2: Bản đồ', art: 'map', tint: 'tint-peach', mins: '25p' },
-    M10: { short: 'Part 3: Thảo luận', art: 'chat', tint: 'tint-butter', mins: '25p' },
-    M11: { short: 'Part 4: Bài giảng', art: 'bulb', tint: 'tint-lav', mins: '25p' },
-    M12: { short: 'Giọng đọc & Mini-Test', art: 'globe', tint: 'tint-sky', mins: '30p' },
-    M13: { short: 'Chiến lược Reading', art: 'lens', tint: 'tint-sky', mins: '20p' },
-    M14: { short: 'T/F/NG & Y/N/NG', art: 'check', tint: 'tint-peach', mins: '25p' },
-    M15: { short: 'Matching Headings', art: 'book', tint: 'tint-butter', mins: '25p' },
-    M16: { short: 'MCQ & Matching', art: 'blocks', tint: 'tint-lav', mins: '25p' },
-    M17: { short: 'Điền từ & Sơ đồ', art: 'gears', tint: 'tint-mint', mins: '25p' },
-    M18: { short: 'Full 3 Passages', art: 'rocket', tint: 'tint-sky', mins: '60p' },
-    M19: { short: 'Reading GT Bổ sung', art: 'letter', tint: 'tint-lav', mins: '40p', gt: true },
-    M20: { short: 'Khung 4 đoạn & Overview', art: 'compass', tint: 'tint-sky', mins: '20p' },
-    M21: { short: 'Biểu đồ Xu hướng', art: 'chart', tint: 'tint-peach', mins: '25p' },
-    M22: { short: 'Biểu đồ Tĩnh & Kết hợp', art: 'pie', tint: 'tint-butter', mins: '25p' },
-    M23: { short: 'Process & Maps', art: 'gears', tint: 'tint-mint', mins: '25p' },
-    M24: { short: 'Thư GT Bổ sung', art: 'letter', tint: 'tint-lav', mins: '30p', gt: true },
-    M25: { short: 'Kho Mẫu 01–13', art: 'chart', tint: 'tint-sky', mins: '13 mẫu' },
-    M26: { short: 'Kho Mẫu 14–25', art: 'pie', tint: 'tint-peach', mins: '12 mẫu' },
-    M27: { short: '5 dạng & Dàn ý 5p', art: 'quill', tint: 'tint-sky', mins: '20p' },
-    M28: { short: 'Đoạn PEEL & Ý tưởng', art: 'cloud', tint: 'tint-butter', mins: '25p' },
-    M29: { short: 'Nâng cấp Band 6→8', art: 'rocket', tint: 'tint-mint', mins: '25p' },
-    M30: { short: 'Từ vựng Chủ đề 01–10', art: 'bulb', tint: 'tint-peach', mins: '150 từ' },
-    M31: { short: 'Từ vựng Chủ đề 11–20', art: 'blocks', tint: 'tint-lav', mins: '150 từ' },
-    M32: { short: 'Bài luận 01–18', art: 'book', tint: 'tint-sky', mins: '18 bài' },
-    M33: { short: 'Bài luận 19–36', art: 'book', tint: 'tint-mint', mins: '18 bài' },
-    M34: { short: 'Bài luận 37–53', art: 'book', tint: 'tint-butter', mins: '17 bài' },
-    M35: { short: 'Phát âm & Nhịp nói', art: 'headphones', tint: 'tint-peach', mins: '20p' },
-    M36: { short: 'Part 1: 30 Chủ đề', art: 'chat', tint: 'tint-sky', mins: '90 Q&A' },
-    M37: { short: 'Part 2: 25 Cue Cards', art: 'mic', tint: 'tint-lav', mins: '25 thẻ' },
-    M38: { short: 'Part 3: 7 dạng câu', art: 'bulb', tint: 'tint-butter', mins: '21 Q&A' },
-    M39: { short: 'Idioms & 2 Full Mocks', art: 'trophy', tint: 'tint-mint', mins: '40 cụm' },
-    M40: { short: 'Full Mock Test 1', art: 'rocket', tint: 'tint-sky', mins: '2h45p' },
-    M41: { short: 'Full Mock Test 2', art: 'trophy', tint: 'tint-peach', mins: '2h45p' },
-    M42: { short: 'GT Mini & Ngày thi', art: 'clock', tint: 'tint-lav', mins: 'Checklist', gt: true }
+    M01: { short: 'Tổng quan & Điểm', en: 'Exam Overview & Scoring', art: 'compass', tint: 'tint-sky', mins: '15p' },
+    M02: { short: 'Tiêu chí Band 5–9', en: 'Band 5–9 Descriptors', art: 'trophy', tint: 'tint-butter', mins: '20p' },
+    M03: { short: 'Lộ trình & Sổ lỗi', en: 'Study Plan & Error Log', art: 'check', tint: 'tint-mint', mins: '15p' },
+    M04: { short: 'Ngữ pháp ăn điểm', en: 'High-Score Grammar', art: 'blocks', tint: 'tint-peach', mins: '25p' },
+    M05: { short: 'Paraphrase & Hedging', en: 'Paraphrasing & Hedging', art: 'bulb', tint: 'tint-butter', mins: '25p' },
+    M06: { short: '25 bẫy Vietlish', en: '25 Vietlish Traps', art: 'cloud', tint: 'tint-lav', mins: '20p' },
+    M07: { short: 'Chiến thuật & Bẫy', en: '6 Distractor Traps', art: 'headphones', tint: 'tint-sky', mins: '20p' },
+    M08: { short: 'Part 1: Điền chi tiết', en: 'Form & Detail Filling', art: 'check', tint: 'tint-mint', mins: '25p' },
+    M09: { short: 'Part 2: Bản đồ', en: 'Maps & Directions', art: 'map', tint: 'tint-peach', mins: '25p' },
+    M10: { short: 'Part 3: Thảo luận', en: 'Academic Discussions', art: 'chat', tint: 'tint-butter', mins: '25p' },
+    M11: { short: 'Part 4: Bài giảng', en: 'Lecture Signposting', art: 'bulb', tint: 'tint-lav', mins: '25p' },
+    M12: { short: 'Giọng đọc & Mini-Test', en: 'Accents & Mini-Test', art: 'globe', tint: 'tint-sky', mins: '30p' },
+    M13: { short: 'Chiến lược Reading', en: 'Reading Strategies', art: 'lens', tint: 'tint-sky', mins: '20p' },
+    M14: { short: 'T/F/NG & Y/N/NG', en: 'True/False/Not Given', art: 'check', tint: 'tint-peach', mins: '25p' },
+    M15: { short: 'Matching Headings', en: 'Matching Headings', art: 'book', tint: 'tint-butter', mins: '25p' },
+    M16: { short: 'MCQ & Matching', en: 'Multiple Choice & Match', art: 'blocks', tint: 'tint-lav', mins: '25p' },
+    M17: { short: 'Điền từ & Sơ đồ', en: 'Summary & Diagrams', art: 'gears', tint: 'tint-mint', mins: '25p' },
+    M18: { short: 'Full 3 Passages', en: 'Full 3-Passage Practice', art: 'rocket', tint: 'tint-sky', mins: '60p' },
+    M19: { short: 'Reading GT Bổ sung', en: 'GT Reading Supplement', art: 'letter', tint: 'tint-lav', mins: '40p', gt: true },
+    M20: { short: 'Khung 4 đoạn & Overview', en: '4-Para Frame & Overview', art: 'compass', tint: 'tint-sky', mins: '20p' },
+    M21: { short: 'Biểu đồ Xu hướng', en: 'Trend Charts (Line/Bar)', art: 'chart', tint: 'tint-peach', mins: '25p' },
+    M22: { short: 'Biểu đồ Tĩnh & Kết hợp', en: 'Static & Mixed Charts', art: 'pie', tint: 'tint-butter', mins: '25p' },
+    M23: { short: 'Process & Maps', en: 'Process & Map Reports', art: 'gears', tint: 'tint-mint', mins: '25p' },
+    M24: { short: 'Thư GT Bổ sung', en: 'GT Letter Supplement', art: 'letter', tint: 'tint-lav', mins: '30p', gt: true },
+    M25: { short: 'Kho Mẫu 01–13', en: 'Task 1 Models 01–13', art: 'chart', tint: 'tint-sky', mins: '13 mẫu' },
+    M26: { short: 'Kho Mẫu 14–25', en: 'Task 1 Models 14–25', art: 'pie', tint: 'tint-peach', mins: '12 mẫu' },
+    M27: { short: '5 dạng & Dàn ý 5p', en: '5 Essay Types & Planning', art: 'quill', tint: 'tint-sky', mins: '20p' },
+    M28: { short: 'Đoạn PEEL & Ý tưởng', en: 'PEEL & Idea Generation', art: 'cloud', tint: 'tint-butter', mins: '25p' },
+    M29: { short: 'Nâng cấp Band 6→8', en: 'Band 6 → 8.5 Upgrade', art: 'rocket', tint: 'tint-mint', mins: '25p' },
+    M30: { short: 'Từ vựng Chủ đề 01–10', en: 'Topic Vocab 01–10', art: 'bulb', tint: 'tint-peach', mins: '150 từ' },
+    M31: { short: 'Từ vựng Chủ đề 11–20', en: 'Topic Vocab 11–20', art: 'blocks', tint: 'tint-lav', mins: '150 từ' },
+    M32: { short: 'Bài luận 01–18', en: 'Model Essays 01–18', art: 'book', tint: 'tint-sky', mins: '18 bài' },
+    M33: { short: 'Bài luận 19–36', en: 'Model Essays 19–36', art: 'book', tint: 'tint-mint', mins: '18 bài' },
+    M34: { short: 'Bài luận 37–53', en: 'Model Essays 37–53', art: 'book', tint: 'tint-butter', mins: '17 bài' },
+    M35: { short: 'Phát âm & Nhịp nói', en: 'Pronunciation & Rhythm', art: 'headphones', tint: 'tint-peach', mins: '20p' },
+    M36: { short: 'Part 1: 30 Chủ đề', en: '30 Topics · 90 Q&As', art: 'chat', tint: 'tint-sky', mins: '90 Q&A' },
+    M37: { short: 'Part 2: 25 Cue Cards', en: 'Story Recycling & 25 Cards', art: 'mic', tint: 'tint-lav', mins: '25 thẻ' },
+    M38: { short: 'Part 3: 7 dạng câu', en: '7 Question Types · 21 Q&As', art: 'bulb', tint: 'tint-butter', mins: '21 Q&A' },
+    M39: { short: 'Idioms & 2 Full Mocks', en: '40 Idioms & 2 Mock Scripts', art: 'trophy', tint: 'tint-mint', mins: '40 cụm' },
+    M40: { short: 'Full Mock Test 1', en: 'Academic Mock Test 1', art: 'rocket', tint: 'tint-sky', mins: '2h45p' },
+    M41: { short: 'Full Mock Test 2', en: 'Academic Mock Test 2', art: 'trophy', tint: 'tint-peach', mins: '2h45p' },
+    M42: { short: 'GT Mini & Ngày thi', en: 'GT Mini & Exam Checklist', art: 'clock', tint: 'tint-lav', mins: 'Checklist', gt: true }
   };
 
   const SHELVES = [
-    { id: 'START', label: 'Start', emoji: '👋', cap: 'Nhanh gọn, vui tai, đủ kiến thức — mở là muốn học ngay!' },
-    { id: 'ARCADE', label: 'Chơi 60s', emoji: '🎮', cls: 'game-pill', cap: '4 mini-game gây nghiện giúp nhớ từ & né bẫy cực nhanh!' },
-    { id: 'HOT', label: 'Hot 2026', emoji: '🔥', cls: 'hot-pill', cap: '10 chủ đề xu hướng mới nhất & luật thi IELTS 2026!' },
-    { id: 'Vol_0', label: 'Nền tảng', emoji: '⭐', cap: 'Làm quen kỳ thi & chặn lỗi Vietlish · 6 bài ngắn' },
-    { id: 'Vol_1', label: 'Listening', emoji: '🎧', cap: 'Bắt trọn bẫy Distractor & Parts 1–4 · 6 bài' },
-    { id: 'Vol_2', label: 'Reading', emoji: '📖', cap: 'Academic + bổ sung GT Reading · 7 bài' },
-    { id: 'Vol_3', label: 'Task 1', emoji: '📊', cap: 'Biểu đồ, Map, Process, Thư GT & 25 bài mẫu · 7 bài' },
-    { id: 'Vol_4', label: 'Task 2', emoji: '✍️', cap: '300 collocations & trọn bộ 53 bài luận · 8 bài' },
-    { id: 'Vol_5', label: 'Speaking', emoji: '🎙️', cap: '90 Q&A Part 1, 25 Cue Cards & Part 3 · 5 bài' },
-    { id: 'Vol_6', label: 'Mocks', emoji: '🏆', cap: '2 đề Full Mock & Checklist ngày thi · 3 bài' }
+    { id: 'START', label: 'Start · Bắt đầu', emoji: '👋', cap: 'Nhanh gọn, vui tai, đủ kiến thức — mở là muốn học ngay!', capEn: 'Fast, lively, and packed with essential Band 1–9 tools.' },
+    { id: 'ARCADE', label: 'Chơi 60s · Play', emoji: '🎮', cls: 'game-pill', cap: '4 mini-game gây nghiện giúp nhớ từ & né bẫy cực nhanh!', capEn: '4 addictive 60-second games to lock in vocab & dodge traps.' },
+    { id: 'HOT', label: 'Hot 2026', emoji: '🔥', cls: 'hot-pill', cap: '10 chủ đề xu hướng mới nhất & luật thi IELTS 2026!', capEn: '10 trending forecast topics & 2026 exam updates.' },
+    { id: 'Vol_0', label: 'Nền tảng · Basics', emoji: '⭐', cap: 'Làm quen kỳ thi & chặn lỗi Vietlish · 6 bài ngắn', capEn: 'Master exam format, scoring & Vietlish traps · 6 modules' },
+    { id: 'Vol_1', label: 'Listening · Nghe', emoji: '🎧', cap: 'Bắt trọn bẫy Distractor & Parts 1–4 · 6 bài', capEn: 'Beat distractors & conquer Parts 1–4 · 6 modules' },
+    { id: 'Vol_2', label: 'Reading · Đọc', emoji: '📖', cap: 'Academic + bổ sung GT Reading · 7 bài', capEn: 'Academic + General Training supplements · 7 modules' },
+    { id: 'Vol_3', label: 'Task 1 · Biểu đồ', emoji: '📊', cap: 'Biểu đồ, Map, Process, Thư GT & 25 bài mẫu · 7 bài', capEn: 'Charts, Maps, Process, GT Letters & 25 models · 7 modules' },
+    { id: 'Vol_4', label: 'Task 2 · Bài luận', emoji: '✍️', cap: '300 collocations & trọn bộ 53 bài luận · 8 bài', capEn: '300 collocations & 53 bilingual essays · 8 modules' },
+    { id: 'Vol_5', label: 'Speaking · Nói', emoji: '🎙️', cap: '90 Q&A Part 1, 25 Cue Cards & Part 3 · 5 bài', capEn: '90 Part 1 Q&As, 25 Cue Cards & Part 3 · 5 modules' },
+    { id: 'Vol_6', label: 'Mocks · Đề thi', emoji: '🏆', cap: '2 đề Full Mock & Checklist ngày thi · 3 bài', capEn: '2 Full Mock Tests & Exam Day Checklist · 3 modules' }
   ];
 
   const TOOLS = [
-    { id: 'preielts', title: 'Mất gốc 1.0→4.5', meta: '5 bước nền tảng', art: 'compass', tint: 'tint-mint', badge: '1→4.5' },
-    { id: 'arcade', title: 'Chơi nhanh 60s', meta: '4 mini-game · +XP', art: 'gamepad', tint: 'tint-lav', badge: 'FUN' },
-    { id: 'hot', title: 'Hot 2026 Hub', meta: '10 chủ đề mới nhất', art: 'rocket', tint: 'tint-peach', badge: 'NEW' },
-    { id: 'vocab', title: 'Thẻ từ SRS', meta: '398 từ · Lặp giãn cách', art: 'bulb', tint: 'tint-butter', badge: 'SRS' },
-    { id: 'speaking', title: 'Luyện Nói', meta: '25 Cue + Thu âm', art: 'mic', tint: 'tint-sky', badge: 'REC' },
-    { id: 'writing', title: 'Kho 78 & Soát lỗi', meta: '25 T1 + 53 T2 + Scan', art: 'quill', tint: 'tint-peach', badge: 'SCAN' },
-    { id: 'listening', title: 'Phòng Nghe', meta: '20 Scripts · Đa giọng', art: 'headphones', tint: 'tint-mint', badge: 'TTS' },
-    { id: 'diagnostic', title: 'Test đầu vào', meta: '10 câu nhanh · 5p', art: 'check', tint: 'tint-mint', badge: 'QUIZ' },
-    { id: 'calc', title: 'Tính Band Điểm', meta: 'Academic & GT', art: 'calc', tint: 'tint-sky', badge: '4–9' }
+    { id: 'preielts', title: 'Mất gốc 1.0→4.5', en: 'Zero to Band 4.5', meta: '5 bước nền tảng', art: 'compass', tint: 'tint-mint', badge: '1→4.5' },
+    { id: 'arcade', title: 'Chơi nhanh 60s', en: '60s Mini-Games', meta: '4 mini-game · +XP', art: 'gamepad', tint: 'tint-lav', badge: 'FUN' },
+    { id: 'hot', title: 'Hot 2026 Hub', en: '10 Trending Topics', meta: '10 chủ đề mới nhất', art: 'rocket', tint: 'tint-peach', badge: 'NEW' },
+    { id: 'vocab', title: 'Thẻ từ SRS', en: 'SRS Flashcards', meta: '398 từ · Lặp giãn cách', art: 'bulb', tint: 'tint-butter', badge: 'SRS' },
+    { id: 'speaking', title: 'Luyện Nói', en: 'Speaking Practice', meta: '25 Cue + Thu âm', art: 'mic', tint: 'tint-sky', badge: 'REC' },
+    { id: 'writing', title: 'Kho 78 & Soát lỗi', en: '78 Models & Scanner', meta: '25 T1 + 53 T2 + Scan', art: 'quill', tint: 'tint-peach', badge: 'SCAN' },
+    { id: 'listening', title: 'Phòng Nghe', en: 'Multi-Voice Audio Lab', meta: '20 Scripts · Đa giọng', art: 'headphones', tint: 'tint-mint', badge: 'TTS' },
+    { id: 'diagnostic', title: 'Test đầu vào', en: '5-Min Placement Quiz', meta: '10 câu nhanh · 5p', art: 'check', tint: 'tint-mint', badge: 'QUIZ' },
+    { id: 'calc', title: 'Tính Band Điểm', en: 'Band Score Calculator', meta: 'Academic & GT', art: 'calc', tint: 'tint-sky', badge: '4–9' }
   ];
 
   const catalog = window.IELTS_CATALOG || { volumes: [], modules: [] };
@@ -482,16 +482,24 @@
     next();
   }
 
-  function getCurrentNudge() {
+  function getCurrentNudgePoolKey() {
     const h = new Date().getHours();
     const allDone = state.daily.game && state.daily.vocab && state.daily.hot;
-    const pool = allDone ? arcade.nudges.celebrate
-      : (h >= 19 && !state.daily.game && !state.daily.vocab) ? (arcade.nudges.streakRisk || arcade.nudges.evening)
-      : (h < 11) ? arcade.nudges.morning
-      : (h < 17) ? arcade.nudges.afternoon
-      : (h < 22) ? arcade.nudges.evening
-      : arcade.nudges.late;
-    const arr = (pool && pool.length) ? pool : ['Hôm nay học nhẹ 2 phút thôi là siêu giỏi rồi! ✨'];
+    return allDone ? 'celebrate'
+      : (h >= 19 && !state.daily.game && !state.daily.vocab) ? ((arcade.nudges && arcade.nudges.streakRisk) ? 'streakRisk' : 'evening')
+      : (h < 11) ? 'morning'
+      : (h < 17) ? 'afternoon'
+      : (h < 22) ? 'evening'
+      : 'late';
+  }
+  function getCurrentNudge() {
+    const key = getCurrentNudgePoolKey();
+    const arr = (arcade.nudges && arcade.nudges[key]) || ['Hôm nay học nhẹ 2 phút thôi là siêu giỏi rồi! ✨'];
+    return arr[state.nudgeIdx % arr.length];
+  }
+  function getCurrentNudgeEn() {
+    const key = getCurrentNudgePoolKey();
+    const arr = (arcade.nudgesEn && arcade.nudgesEn[key]) || ['Just 2 quick minutes today keeps your momentum strong!'];
     return arr[state.nudgeIdx % arr.length];
   }
 
@@ -661,7 +669,7 @@
     const proTxt = document.getElementById('proPillText');
     if (proBtn && proTxt) {
       proBtn.classList.toggle('unlocked', state.isPro);
-      proTxt.textContent = state.isPro ? 'PRO ✓' : 'Nâng cấp';
+      proTxt.textContent = state.isPro ? 'PRO ✓' : 'Nâng cấp · PRO';
     }
   }
   function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
@@ -705,7 +713,7 @@
       const starters = catalog.modules.filter(m => m.volId === 'Vol_0');
       bodyHtml = `
         <section class="shelf-section">
-          <h2 class="shelf-heading">✨ Siêu công cụ &amp; Chơi vui <small>· Chạm là mở ngay</small></h2>
+          <h2 class="shelf-heading">✨ Siêu công cụ &amp; Chơi vui <small>· Super Tools &amp; Quick Play</small></h2>
           <div class="cute-grid">
             ${TOOLS.map(t => `
               <div class="cute-card" data-tool="${t.id}">
@@ -713,6 +721,7 @@
                 <div class="card-art-bubble ${t.tint}">${renderCuteArt(t.art)}</div>
                 <div>
                   <div class="cute-card-title">${esc(t.title)}</div>
+                  <div class="cute-card-en">${esc(t.en || '')}</div>
                   <div class="cute-card-meta">${esc(t.meta)}</div>
                 </div>
               </div>
@@ -721,18 +730,18 @@
         </section>
         ${hotFreeMods.length ? `
           <section class="shelf-section">
-            <h2 class="shelf-heading">🔥 Bài HOT mở miễn phí <small>· Học thử là mê ngay!</small></h2>
+            <h2 class="shelf-heading">🔥 Bài HOT mở miễn phí <small>· Top Free Picks</small></h2>
             <div class="cute-grid">${hotFreeMods.map(renderModCard).join('')}</div>
           </section>
         ` : ''}
         ${likedMods.length ? `
           <section class="shelf-section">
-            <h2 class="shelf-heading">❤️ Bài học bạn yêu thích <small>· ${likedMods.length} thẻ</small></h2>
+            <h2 class="shelf-heading">❤️ Bài học bạn yêu thích <small>· Saved Favorites (${likedMods.length})</small></h2>
             <div class="cute-grid">${likedMods.map(renderModCard).join('')}</div>
           </section>
         ` : ''}
         <section class="shelf-section">
-          <h2 class="shelf-heading">⭐ Bắt đầu từ Nền tảng <small>· 6 bài ngắn</small></h2>
+          <h2 class="shelf-heading">⭐ Bắt đầu từ Nền tảng <small>· Foundation Track (6)</small></h2>
           <div class="cute-grid">${starters.map(renderModCard).join('')}</div>
         </section>
       `;
@@ -753,33 +762,33 @@
           <div class="hero-mascot">${renderCuteArt('pencil')}</div>
           <h1>IELTS With Me</h1>
         </div>
-        <p class="hero-sub">Học siêu nhanh · Chơi siêu vui · Đủ trọn bộ kiến thức &amp; đề 2026 không ngộp chữ!</p>
+        <p class="hero-sub">Học siêu nhanh · Chơi siêu vui · Đủ kiến thức 2026<span class="hero-sub-en">Learn Fast · Play Smart · Complete 2026 IELTS Companion</span></p>
 
         <div class="daily-strip">
           <div class="nudge-card">
             <div class="nudge-avatar">${renderCuteArt('bulb')}</div>
             <div class="nudge-bubble">
               <span class="nudge-lvl">${getLevelTitle()} · 🔥 Streak ${state.streak} ngày</span>
-              <p class="nudge-text">${esc(getCurrentNudge())}</p>
+              <p class="nudge-text">${esc(getCurrentNudge())}<span class="nudge-en">${esc(getCurrentNudgeEn())}</span></p>
               <div class="nudge-actions">
-                <button type="button" class="mini-link" id="nextNudgeBtn">Đổi câu nhắc 💬</button>
-                <button type="button" class="mini-link" id="quickRemindBtn">Đặt giờ nhắc ⏰</button>
+                <button type="button" class="mini-link" id="nextNudgeBtn">Đổi câu nhắc · Next 💬</button>
+                <button type="button" class="mini-link" id="quickRemindBtn">Đặt giờ nhắc · Remind ⏰</button>
               </div>
             </div>
           </div>
           <div class="missions-card">
             <div class="missions-head">
-              <span>🎯 Nhiệm vụ hôm nay (${doneDaily}/3)</span>
-              <span class="xp-tag">Hoàn thành +100 XP</span>
+              <span>🎯 Nhiệm vụ hôm nay · Daily (${doneDaily}/3)</span>
+              <span class="xp-tag">Bonus +100 XP</span>
             </div>
             <button type="button" class="mission-item ${state.daily.game ? 'done' : ''}" data-mgo="arcade">
-              <span>${state.daily.game ? '✅' : '⚡'} Chơi 1 ván Mini-Game 60s</span><span class="m-xp">+25 XP</span>
+              <span>${state.daily.game ? '✅' : '⚡'} Chơi 1 ván Mini-Game · Play 1 Game</span><span class="m-xp">+25 XP</span>
             </button>
             <button type="button" class="mission-item ${state.daily.vocab ? 'done' : ''}" data-mgo="vocab">
-              <span>${state.daily.vocab ? '✅' : '🧠'} Ôn nhanh thẻ từ vựng SRS</span><span class="m-xp">+10 XP</span>
+              <span>${state.daily.vocab ? '✅' : '🧠'} Ôn thẻ từ vựng SRS · Review Vocab</span><span class="m-xp">+10 XP</span>
             </button>
             <button type="button" class="mission-item ${state.daily.hot ? 'done' : ''}" data-mgo="hot">
-              <span>${state.daily.hot ? '✅' : '🔥'} Đọc 1 chủ đề Hot 2026</span><span class="m-xp">+20 XP</span>
+              <span>${state.daily.hot ? '✅' : '🔥'} Đọc 1 chủ đề Hot 2026 · Read Topic</span><span class="m-xp">+20 XP</span>
             </button>
           </div>
         </div>
@@ -791,7 +800,7 @@
             </button>
           `).join('')}
         </div>
-        <div class="shelf-caption">${esc(curShelf.cap)}</div>
+        <div class="shelf-caption">${esc(curShelf.cap)}${curShelf.capEn ? `<span class="en-sub">${esc(curShelf.capEn)}</span>` : ''}</div>
       </section>
       ${bodyHtml}
     `;
@@ -834,6 +843,7 @@
         <div class="card-art-bubble ${meta.tint}">${renderCuteArt(meta.art)}</div>
         <div>
           <div class="cute-card-title">${esc(meta.short)}</div>
+          ${meta.en ? `<div class="cute-card-en">${esc(meta.en)}</div>` : ''}
           <div class="cute-card-meta">${esc(m.id)} · ${esc(meta.mins)}</div>
         </div>
       </div>
@@ -862,14 +872,14 @@
   // =========================================================
   function renderArcadeGridHtml() {
     const games = [
-      { id: 'match', title: 'Ghép Paraphrase 60s', meta: '45 cặp đồng nghĩa · Kỷ lục ' + (state.bestMatch || 0), art: 'bulb', tint: 'tint-sky', badge: '60S' },
-      { id: 'vietlish', title: 'Săn Bẫy Vietlish', meta: '30 câu Band 6 → 8.5', art: 'lens', tint: 'tint-peach', badge: 'SPRINT' },
-      { id: 'lightning', title: 'Thử Thách 30s', meta: 'TFNG & Listening Distractor', art: 'headphones', tint: 'tint-mint', badge: 'TTS' },
-      { id: 'wheel', title: 'Vòng Quay Speaking', meta: '18 đề Hot 2026 + Timer', art: 'gamepad', tint: 'tint-lav', badge: 'SPIN' }
+      { id: 'match', title: 'Ghép Paraphrase 60s', en: 'Speed Paraphrase Match', meta: '45 cặp đồng nghĩa · Best ' + (state.bestMatch || 0), art: 'bulb', tint: 'tint-sky', badge: '60S' },
+      { id: 'vietlish', title: 'Săn Bẫy Vietlish', en: 'Vietlish Trap Sprint', meta: '30 câu Band 6 → 8.5', art: 'lens', tint: 'tint-peach', badge: 'SPRINT' },
+      { id: 'lightning', title: 'Thử Thách 30s', en: '30s TFNG & Audio Traps', meta: 'TFNG & Listening Distractor', art: 'headphones', tint: 'tint-mint', badge: 'TTS' },
+      { id: 'wheel', title: 'Vòng Quay Speaking', en: '2026 Speaking Wheel', meta: '18 đề Hot 2026 + Timer', art: 'gamepad', tint: 'tint-lav', badge: 'SPIN' }
     ];
     return `
       <section class="shelf-section">
-        <h2 class="shelf-heading">🎮 Chơi Nhanh 60 Giây <small>· Giải trí mà vẫn lên Band thật!</small></h2>
+        <h2 class="shelf-heading">🎮 Chơi Nhanh 60 Giây <small>· 60-Second IELTS Arcade</small></h2>
         <div class="cute-grid">
           ${games.map(g => {
             const lk = isGameLocked(g.id);
@@ -882,6 +892,7 @@
               <div class="card-art-bubble ${g.tint}">${renderCuteArt(g.art)}</div>
               <div>
                 <div class="cute-card-title">${esc(g.title)}</div>
+                <div class="cute-card-en">${esc(g.en)}</div>
                 <div class="cute-card-meta">${esc(g.meta)}</div>
               </div>
             </div>`;
@@ -1245,18 +1256,19 @@
   function renderHotGridHtml() {
     return `
       <section class="shelf-section">
-        <h2 class="shelf-heading">🚀 Cập Nhật Thi IELTS 2026 <small>· Nắm gọn trong 30 giây</small></h2>
+        <h2 class="shelf-heading">🚀 Cập Nhật Thi IELTS 2026 <small>· 2026 Exam Updates</small></h2>
         <div class="updates-grid">
           ${(arcade.updates2026 || []).map(u => `
             <div class="update-card">
               <strong>${u.emoji} ${esc(u.title)}</strong>
+              ${u.titleEn ? `<span class="update-en">${esc(u.titleEn)}</span>` : ''}
               <p>${esc(u.text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</p>
             </div>
           `).join('')}
         </div>
       </section>
       <section class="shelf-section">
-        <h2 class="shelf-heading">🔥 10 Chủ Đề Dự Đoán Hot 2026 <small>· Mở thẻ là có ý tưởng + từ vựng + mẫu nói</small></h2>
+        <h2 class="shelf-heading">🔥 10 Chủ Đề Dự Đoán Hot 2026 <small>· Trending Forecast Topics</small></h2>
         <div class="cute-grid">
           ${(arcade.hotTopics2026 || []).map(ht => {
             const lk = isHotLocked(ht.id);
@@ -1266,7 +1278,8 @@
               <div class="card-art-bubble ${ht.tint}">${ht.emoji}</div>
               <div>
                 <div class="cute-card-title">${esc(ht.title)}</div>
-                <div class="cute-card-meta">3 ý · 4 cụm · Thesis · P3</div>
+                ${ht.titleEn ? `<div class="cute-card-en">${esc(ht.titleEn)}</div>` : ''}
+                <div class="cute-card-meta">3 ideas · 4 colls · Thesis · P3</div>
               </div>
             </div>`;
           }).join('')}
@@ -1293,13 +1306,13 @@
                 <div class="step-mini-art ${ht.tint}" style="font-size:28px">${ht.emoji}</div>
                 <div>
                   <h2 class="step-mod-title">${esc(ht.title)}</h2>
-                  <div class="step-mod-sub">Gói ý tưởng &amp; từ vựng Band 8.0+ đọc nhanh 1 phút</div>
+                  <div class="step-mod-sub">${ht.titleEn ? esc(ht.titleEn) + ' · ' : ''}Band 8.0+ Quick Idea Pack</div>
                 </div>
               </div>
             </div>
-            <h3 style="margin:6px 0 8px">💡 3 Ý tưởng sắc bén</h3>
+            <h3 style="margin:6px 0 8px">💡 3 Ý tưởng sắc bén · Key Ideas</h3>
             <ul style="margin-top:0">${ht.ideas.map(i => `<li style="margin:5px 0;font-weight:700">${esc(i)}</li>`).join('')}</ul>
-            <h3 style="margin:14px 0 8px">✨ 4 Collocations ăn điểm (Chạm để nghe)</h3>
+            <h3 style="margin:14px 0 8px">✨ 4 Collocations ăn điểm · Tap to Listen</h3>
             <div style="display:grid;gap:8px">
               ${ht.colls.map((c, idx) => `
                 <button type="button" class="mission-item" data-hc="${idx}">
@@ -1308,9 +1321,9 @@
                 </button>
               `).join('')}
             </div>
-            <h3 style="margin:16px 0 6px">✍️ Task 2 Thesis mẫu</h3>
+            <h3 style="margin:16px 0 6px">✍️ Task 2 Thesis mẫu · Model Thesis</h3>
             <blockquote style="background:var(--sky-soft);border-left:4px solid var(--sky);padding:11px 14px;border-radius:14px;margin:0;font-weight:700">${esc(ht.thesis)}</blockquote>
-            <h3 style="margin:16px 0 6px">🎙️ Speaking Part 3 Q&amp;A</h3>
+            <h3 style="margin:16px 0 6px">🎙️ Speaking Part 3 Q&amp;A · Model Answer</h3>
             <div style="background:var(--mint-soft);border:1.5px solid #B7EED1;padding:12px 15px;border-radius:16px">
               <div style="font-weight:900;margin-bottom:4px">Q: ${esc(ht.p3q)}</div>
               <div style="font-weight:600;margin-bottom:8px">A: "${esc(ht.p3a)}"</div>
@@ -1432,18 +1445,18 @@
         <div class="stepper-toolbar">
           <div class="st-group">
             <div class="jump-wrap">
-              <button class="pill-btn dark" id="jumpBtn" type="button"><span>🧭</span> <span>Bước ${state.stepIdx + 1}/${total} ▾</span></button>
+              <button class="pill-btn dark" id="jumpBtn" type="button"><span>🧭</span> <span>Bước ${state.stepIdx + 1}/${total} · Step ▾</span></button>
               <div id="jumpMenu" class="jump-menu hidden">
                 ${cards.map((c, idx) => `<button type="button" class="jump-item ${idx === state.stepIdx ? 'active' : ''}" data-j="${idx}"><span class="jump-num">${idx + 1}</span><span>${isStepLocked(modId, c) ? '🔒 ' : ''}${esc(c.label)}</span></button>`).join('')}
               </div>
             </div>
-            <button class="pill-btn" id="readAloudBtn" type="button">🔊 Đọc</button>
-            <button class="pill-btn" id="toggleFullBtn" type="button">${state.fullMode ? '🃏 Dạng thẻ' : '📄 Toàn bài'}</button>
+            <button class="pill-btn" id="readAloudBtn" type="button">🔊 Đọc · Read</button>
+            <button class="pill-btn" id="toggleFullBtn" type="button">${state.fullMode ? '🃏 Dạng thẻ · Cards' : '📄 Toàn bài · Full'}</button>
           </div>
           <div class="st-group">
-            ${mockKeys[modId] ? `<button class="pill-btn cheat-pill" id="openGraderBtn" type="button">${partial && partial.mode === 'mock10' ? '✅ Tự chấm (10c)' : '✅ Tự chấm'}</button>` : ''}
-            ${ansMd ? `<button class="pill-btn" id="openAnsBtn" type="button">${partial && partial.mode === 'mock10' ? '🔒 Đáp án' : '💡 Đáp án'}</button>` : ''}
-            <button class="pill-btn ${isDone ? 'dark' : ''}" id="markDoneBtn" type="button">${isDone ? '✓ Đã xong' : '☐ Xong bài'}</button>
+            ${mockKeys[modId] ? `<button class="pill-btn cheat-pill" id="openGraderBtn" type="button">${partial && partial.mode === 'mock10' ? '✅ Tự chấm (10c) · Grade' : '✅ Tự chấm · Grade'}</button>` : ''}
+            ${ansMd ? `<button class="pill-btn" id="openAnsBtn" type="button">${partial && partial.mode === 'mock10' ? '🔒 Đáp án · Key' : '💡 Đáp án · Key'}</button>` : ''}
+            <button class="pill-btn ${isDone ? 'dark' : ''}" id="markDoneBtn" type="button">${isDone ? '✓ Đã xong · Done' : '☐ Xong · Done'}</button>
           </div>
         </div>
         <article class="step-card">
@@ -1451,8 +1464,8 @@
             <div class="step-header-left">
               <div class="step-mini-art ${meta.tint}">${renderCuteArt(meta.art)}</div>
               <div>
-                <span class="step-kicker ${kickerCls}">${esc(modId)} · ${state.fullMode ? 'Toàn bộ bài' : `Bước ${state.stepIdx + 1} / ${total}`}</span>
-                <h2 class="step-mod-title">${esc(meta.short)}</h2>
+                <span class="step-kicker ${kickerCls}">${esc(modId)} · ${state.fullMode ? 'Toàn bài · Full' : `Bước ${state.stepIdx + 1}/${total}`}</span>
+                <h2 class="step-mod-title">${esc(meta.short)}${meta.en ? ` <span class="en-inline">· ${esc(meta.en)}</span>` : ''}</h2>
                 <div class="step-mod-sub">${esc(cur.label)}</div>
               </div>
             </div>
@@ -1475,7 +1488,7 @@
                 ${renderDots(total, state.stepIdx)}
                 <button class="circle-btn" id="nextArrowBtn" type="button" ${isLast ? 'disabled' : ''}>›</button>
               </div>
-              <button class="cta-pill ${isLast ? 'mint' : ''}" id="primaryStepCta" type="button">${isLast ? '🎉 Hoàn thành (+50 XP)' : 'Tiếp theo →'}</button>
+              <button class="cta-pill ${isLast ? 'mint' : ''}" id="primaryStepCta" type="button">${isLast ? '🎉 Hoàn thành · Finish (+50 XP)' : 'Tiếp theo · Next →'}</button>
             </div>
           `}
         </article>
@@ -1516,7 +1529,7 @@
         const ok = picked === qc.a;
         box.innerHTML = `
           <div class="qc-title">
-            <span>⚡ Thử tài nhanh 15 giây · ${esc(modId)}</span>
+            <span>⚡ Thử tài nhanh 15s · Quick Check · ${esc(modId)}</span>
             <span class="xp-tag">${state.doneChecks[modId] ? '✓ Đã nhận XP' : '+10 XP'}</span>
           </div>
           <p class="qc-q">${esc(qc.q)}</p>
@@ -1597,7 +1610,7 @@
     const cur = deck[state.preStep];
     const isLast = state.preStep === total - 1;
     root.innerHTML = `<div class="tool-stage">
-      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('compass')}</div><h2>Lấy gốc Band 1.0 → 4.5</h2><p>Chỉ 5 thẻ siêu gọn để tự tin bước thẳng lên Band 5 → 9!</p></div>
+      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('compass')}</div><h2>Lấy gốc Band 1.0 → 4.5 <span class="en-sub">Zero to Band 4.5 Foundation Deck</span></h2><p>Chỉ 5 thẻ siêu gọn để tự tin bước thẳng lên Band 5 → 9!</p></div>
       <div class="step-card">
         <span class="step-kicker mint">Thẻ ${state.preStep + 1} / ${total}</span>
         <h3 style="font-size:20px;font-weight:900;margin:8px 0 4px">${esc(cur.title)}</h3>
@@ -1650,7 +1663,7 @@
     }
     const q = qs[state.diagStep], picked = state.diagAnswers[state.diagStep], answered = picked !== undefined;
     root.innerHTML = `<div class="tool-stage">
-      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('check')}</div><h2>Test đầu vào nhanh</h2><p>Chạm chọn là biết ngay đáp án!</p></div>
+      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('check')}</div><h2>Test đầu vào nhanh <span class="en-sub">5-Min Placement Quiz</span></h2><p>Chạm chọn là biết ngay đáp án!</p></div>
       <div class="step-card">
         <span class="step-kicker mint">Câu ${state.diagStep + 1} / ${total}</span>
         <h3 style="font-size:20px;margin:10px 0 14px;font-weight:900">${esc(q.q)}</h3>
@@ -1709,7 +1722,7 @@
     root.innerHTML = `<div class="tool-stage">
       <div class="tool-hero">
         <div class="card-art-bubble tint-butter" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('bulb')}</div>
-        <h2>Thẻ từ SRS (Nhớ siêu lâu)</h2>
+        <h2>Thẻ từ SRS <span class="en-sub">Spaced Repetition Flashcards</span></h2>
         <p>Đánh giá mức nhớ sau khi lật thẻ — app tự nhắc ôn đúng lúc!</p>
       </div>
       <div class="filter-pills">
@@ -1795,7 +1808,7 @@
       document.getElementById('stopScBtn').onclick = () => { stopSpeech(); toast('Đã dừng audio'); };
       return;
     }
-    root.innerHTML = `<div class="tool-hero"><div class="card-art-bubble tint-sky" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('headphones')}</div><h2>Phòng Nghe (20 Audio Scripts)</h2><p>Chọn 1 bài nghe · ${state.isPro ? 'Đã mở đủ 20 bài!' : 'Miễn phí 7/20 bài đầu · Đa giọng Nam/Nữ TTS!'}</p></div>
+    root.innerHTML = `<div class="tool-hero"><div class="card-art-bubble tint-sky" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('headphones')}</div><h2>Phòng Nghe (20 Audio Scripts) <span class="en-sub">Multi-Voice Listening Lab</span></h2><p>Chọn 1 bài nghe · ${state.isPro ? 'Đã mở đủ 20 bài!' : 'Miễn phí 7/20 bài đầu · Đa giọng Nam/Nữ TTS!'}</p></div>
       <div class="cute-grid">${scripts.map((s, i) => {
         const lk = isScriptLocked(i);
         return `<div class="cute-card ${lk ? 'locked' : ''}" data-sc="${i}"><span class="card-badge ${lk ? 'pro' : 'tool'}">${lk ? '🔒 PRO' : esc(s.vol)}</span><div class="card-art-bubble ${i % 2 === 0 ? 'tint-sky' : 'tint-mint'}">${renderCuteArt(i % 3 === 0 ? 'headphones' : i % 3 === 1 ? 'map' : 'chat')}</div><div><div class="cute-card-title">${esc(s.title.replace(/—/g, '·'))}</div><div class="cute-card-meta">${lk ? 'Mở khóa PRO' : 'Nghe TTS'}</div></div></div>`;
@@ -1819,7 +1832,7 @@
     const cue = p2[state.spkIdx] || { id: 'CC-01', title: 'Describe a memorable journey', body: '', sample: '' };
     const cueLocked = isCueLocked(state.spkIdx);
     root.innerHTML = `<div class="tool-stage">
-      <div class="tool-hero"><div class="card-art-bubble tint-lav" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('mic')}</div><h2>Luyện Nói Part 2 (25 Cue Cards)</h2><p>${state.isPro ? 'Đã mở đủ 25 thẻ!' : 'Miễn phí 9/25 thẻ đầu · Thu âm offline!'}</p></div>
+      <div class="tool-hero"><div class="card-art-bubble tint-lav" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('mic')}</div><h2>Luyện Nói Part 2 (25 Cue Cards) <span class="en-sub">Speaking Simulator &amp; Voice Recorder</span></h2><p>${state.isPro ? 'Đã mở đủ 25 thẻ!' : 'Miễn phí 9/25 thẻ đầu · Thu âm offline!'}</p></div>
       <div class="step-card">
         ${cueLocked ? `
           <div class="lock-panel">
@@ -1909,7 +1922,7 @@
       document.getElementById('wBackBtn').onclick = () => { state.activeSample = null; renderWriting(); };
       return;
     }
-    const tabs = `<div class="tool-hero"><div class="card-art-bubble tint-peach" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('quill')}</div><h2>Kho 78 Bài Mẫu &amp; Tập Viết</h2><p>Chọn biểu đồ Task 1, bài luận Task 2 hoặc gõ luyện tập có đếm từ!</p></div>
+    const tabs = `<div class="tool-hero"><div class="card-art-bubble tint-peach" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('quill')}</div><h2>Kho 78 Bài Mẫu &amp; Tập Viết <span class="en-sub">Writing Studio &amp; Vietlish Scanner</span></h2><p>Chọn biểu đồ Task 1, bài luận Task 2 hoặc gõ luyện tập có đếm từ!</p></div>
       <div class="shelf-tabs" style="margin-bottom:18px"><button class="shelf-pill ${state.wTab === 't1' ? 'active' : ''}" data-wt="t1">📊 25 Task 1</button><button class="shelf-pill ${state.wTab === 't2' ? 'active' : ''}" data-wt="t2">📝 53 Task 2</button><button class="shelf-pill ${state.wTab === 'pad' ? 'active' : ''}" data-wt="pad">✏️ Tập Viết</button></div>`;
     if (state.wTab === 'pad') {
       root.innerHTML = `${tabs}<div class="tool-stage"><div class="step-card">
@@ -2011,7 +2024,7 @@
   function renderCalc() {
     const root = document.getElementById('appRoot');
     root.innerHTML = `<div class="tool-stage">
-      <div class="tool-hero"><div class="card-art-bubble tint-sky" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('calc')}</div><h2>Tính Band Điểm Chính Thức</h2><p>Kéo thanh trượt xem điểm Overall (.25 → .5, .75 → .0)</p></div>
+      <div class="tool-hero"><div class="card-art-bubble tint-sky" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('calc')}</div><h2>Tính Band Điểm Chính Thức <span class="en-sub">Official IELTS Band Calculator</span></h2><p>Kéo thanh trượt xem điểm Overall (.25 → .5, .75 → .0)</p></div>
       <div class="step-card">
         <div class="filter-pills"><button class="shelf-pill active" id="cAcBtn" type="button">Academic</button><button class="shelf-pill" id="cGtBtn" type="button">General Training</button></div>
         <div class="calc-badge-circle"><strong id="cOv">6.5</strong><span>Overall Band</span></div>
@@ -2129,15 +2142,15 @@
     const plans = proCfg.plans || [];
 
     if (state.isPro) {
-      titleEl.textContent = '👑 Bạn đang ở chế độ PRO (100% nội dung)';
+      titleEl.textContent = '👑 Bạn đang ở chế độ PRO · Full 100% Access';
       bodyEl.innerHTML = `
         <div class="scan-ok" style="text-align:center;margin-bottom:14px">
           🎉 Đã mở khóa trọn bộ 42 Modules, 25 Task 1, 53 Task 2, 398 từ SRS, 25 Cue Cards, 20 Audio Scripts, 10 Hot 2026 &amp; 2 Full Mock Tests!
-          ${state.proCode ? `<div style="margin-top:4px;font-size:12.5px">Mã đã kích hoạt: <strong>${esc(state.proCode)}</strong></div>` : ''}
+          ${state.proCode ? `<div style="margin-top:4px;font-size:12.5px">Mã đã kích hoạt / Code: <strong>${esc(state.proCode)}</strong></div>` : ''}
         </div>
         <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
-          <button type="button" class="pill-btn dark" id="proBackFreeBtn">👀 Xem thử lại chế độ Free 35%</button>
-          <button type="button" class="cta-pill sm" id="proDoneCloseBtn">Tiếp tục học →</button>
+          <button type="button" class="pill-btn dark" id="proBackFreeBtn">👀 Chế độ Free 35% · Preview Free</button>
+          <button type="button" class="cta-pill sm" id="proDoneCloseBtn">Tiếp tục học · Continue →</button>
         </div>
       `;
       document.getElementById('proBackFreeBtn').onclick = () => {
@@ -2150,18 +2163,18 @@
       return;
     }
 
-    titleEl.textContent = '👑 Mở khóa IELTS With Me PRO (65% còn lại)';
+    titleEl.textContent = '👑 Mở khóa IELTS With Me PRO · Unlock Remaining 65%';
     function paint() {
-      const plan = plans.find(p => p.id === state.proPlanId) || plans[plans.length - 1] || { id: 'life', name: 'Gói Trọn Đời', price: 399000, label: '399.000đ' };
+      const plan = plans.find(p => p.id === state.proPlanId) || plans[plans.length - 1] || { id: 'life', name: 'Gói Trọn Đời · Lifetime PRO', price: 399000, label: '399.000đ' };
       const transferContent = `${bank.transferPrefix || 'IELTSPRO'} ${state.proOrderRef}`;
       const qrUrl = `https://img.vietqr.io/image/${encodeURIComponent(bank.bankId || 'VCB')}-${encodeURIComponent(bank.accountNo || '')}-compact2.png?amount=${plan.price}&addInfo=${encodeURIComponent(transferContent)}&accountName=${encodeURIComponent(bank.accountName || '')}`;
       bodyEl.innerHTML = `
         ${contextMsg ? `<div class="pro-ctx">🔒 ${esc(contextMsg)}</div>` : ''}
         <div class="pro-perks">
-          <div class="pro-perk">✅ 27 Modules sâu + 2 Full Mocks</div>
-          <div class="pro-perk">✅ 16 Task 1 &amp; 35 Task 2 còn lại</div>
-          <div class="pro-perk">✅ Đủ 398 từ SRS &amp; 25 Cue Cards</div>
-          <div class="pro-perk">✅ Đủ 10 Hot 2026 &amp; 4 Mini-Games</div>
+          <div class="pro-perk">✅ 27 Modules sâu + 2 Full Mocks<span class="en-sub">27 Deep Modules &amp; 2 Full Mocks</span></div>
+          <div class="pro-perk">✅ 16 Task 1 &amp; 35 Task 2 còn lại<span class="en-sub">All 25 Charts &amp; 53 Essays</span></div>
+          <div class="pro-perk">✅ Đủ 398 từ SRS &amp; 25 Cue Cards<span class="en-sub">Full Vocab Bank &amp; Cue Cards</span></div>
+          <div class="pro-perk">✅ Đủ 10 Hot 2026 &amp; 4 Mini-Games<span class="en-sub">Unlimited 2026 Topics &amp; Arcade</span></div>
         </div>
         <div class="pro-plans">
           ${plans.map(p => `
@@ -2178,20 +2191,20 @@
             <div class="vietqr-fallback" style="display:none">📱 Mã QR cần mạng<br>Chuyển khoản theo thông tin bên cạnh nhé!</div>
           </div>
           <div>
-            <div class="bank-row">Ngân hàng: <strong>${esc(bank.bankName || bank.bankId)}</strong></div>
-            <div class="bank-row">Số TK: <strong>${esc(bank.accountNo)}</strong></div>
-            <div class="bank-row">Chủ TK: <strong>${esc(bank.accountName)}</strong></div>
-            <div class="bank-row">Số tiền: <strong style="color:var(--coral)">${esc(plan.label)}</strong></div>
-            <div class="bank-row">Nội dung CK: <strong style="color:var(--sky-dark)">${esc(transferContent)}</strong></div>
+            <div class="bank-row">Ngân hàng / Bank: <strong>${esc(bank.bankName || bank.bankId)}</strong></div>
+            <div class="bank-row">Số TK / Account: <strong>${esc(bank.accountNo)}</strong></div>
+            <div class="bank-row">Chủ TK / Name: <strong>${esc(bank.accountName)}</strong></div>
+            <div class="bank-row">Số tiền / Amount: <strong style="color:var(--coral)">${esc(plan.label)}</strong></div>
+            <div class="bank-row">Nội dung CK / Memo: <strong style="color:var(--sky-dark)">${esc(transferContent)}</strong></div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
-              <button type="button" class="pill-btn dark" style="height:34px;font-size:12.5px" id="copyBankBtn">📋 Copy thông tin CK</button>
+              <button type="button" class="pill-btn dark" style="height:34px;font-size:12.5px" id="copyBankBtn">📋 Copy thông tin · Copy Info</button>
             </div>
             <div style="font-size:12px;color:var(--muted);font-weight:700;margin-top:6px">${esc(bank.contactNote || '')}</div>
           </div>
         </div>
         <div class="code-box">
-          <input id="proCodeInput" type="text" placeholder="Nhập mã kích hoạt (thử: IELTSPRO2026)">
-          <button type="button" class="cta-pill mint sm" id="proActivateBtn">🔓 Kích hoạt PRO</button>
+          <input id="proCodeInput" type="text" placeholder="Mã kích hoạt / Code (thử: IELTSPRO2026)">
+          <button type="button" class="cta-pill mint sm" id="proActivateBtn">🔓 Kích hoạt · Activate PRO</button>
         </div>
         <div id="proCodeMsg" style="font-size:12.5px;font-weight:800;margin-top:6px;text-align:center"></div>
       `;
@@ -2266,15 +2279,15 @@
   function openReminderModal() {
     const r = state.reminder;
     document.getElementById('remindBody').innerHTML = `
-      <div class="remind-field"><label>Giờ nhắc học hàng ngày</label><input id="remTime" type="time" value="${esc(r.time || '20:30')}"></div>
-      <div class="remind-field"><label>Câu nhắc nhở dễ thương cho chính bạn</label><input id="remNote" type="text" value="${esc(r.note)}"></div>
+      <div class="remind-field"><label>Giờ nhắc học · Daily Time</label><input id="remTime" type="time" value="${esc(r.time || '20:30')}"></div>
+      <div class="remind-field"><label>Câu nhắc nhở · Custom Message</label><input id="remNote" type="text" value="${esc(r.note)}"></div>
       <label style="display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800;margin:10px 0 14px;cursor:pointer">
-        <input id="remOn" type="checkbox" ${r.enabled ? 'checked' : ''}> Bật báo nhẹ khi mình đang mở tab này
+        <input id="remOn" type="checkbox" ${r.enabled ? 'checked' : ''}> Bật báo nhẹ khi mở tab · In-tab alert
       </label>
       <div style="display:grid;gap:8px">
-        <button class="cta-pill" id="remSaveBtn" type="button">💾 Lưu giờ nhắc học</button>
-        <button class="pill-btn dark" id="remIcsBtn" type="button" style="justify-content:center">📅 Tải lịch .ics (Google / iPhone / Outlook)</button>
-        <button class="pill-btn" id="remCopyBtn" type="button" style="justify-content:center">📋 Copy câu nhắc gửi Zalo / Messenger</button>
+        <button class="cta-pill" id="remSaveBtn" type="button">💾 Lưu nhắc học · Save</button>
+        <button class="pill-btn dark" id="remIcsBtn" type="button" style="justify-content:center">📅 Tải lịch .ics · Add to Calendar</button>
+        <button class="pill-btn" id="remCopyBtn" type="button" style="justify-content:center">📋 Copy gửi Zalo · Copy Note</button>
       </div>
     `;
     document.getElementById('remSaveBtn').onclick = () => {

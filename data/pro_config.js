@@ -20,19 +20,19 @@ window.IELTS_PRO_CONFIG = {
   plans: [
     {
       id: '3m',
-      name: 'Gói 3 Tháng',
+      name: 'Gói 3 Tháng · 3-Month Pass',
       price: 199000,
       label: '199.000đ',
-      tag: 'Ôn cấp tốc',
-      desc: 'Mở khóa 100% nội dung trong 90 ngày'
+      tag: 'Ôn cấp tốc · Fast',
+      desc: 'Mở khóa 100% trong 90 ngày · Full access for 90 days'
     },
     {
       id: 'life',
-      name: 'Gói Trọn Đời',
+      name: 'Gói Trọn Đời · Lifetime PRO',
       price: 399000,
       label: '399.000đ',
-      tag: 'Phổ biến ⭐',
-      desc: 'Mở khóa vĩnh viễn + cập nhật 2026'
+      tag: 'Phổ biến ⭐ Best',
+      desc: 'Mở khóa vĩnh viễn + 2026 · Lifetime access + updates'
     }
   ],
 
@@ -51,12 +51,12 @@ window.IELTS_PRO_CONFIG = {
     M37: {
       mode: 'cue3',
       badge: 'THỬ 3 THẺ',
-      desc: 'Bạn vừa xem miễn phí phương pháp Tái chế 6 câu chuyện + 3/25 Cue Cards đầu tiên! Nâng cấp PRO để mở trọn 22 Cue Cards Band 8.0+ còn lại.'
+      desc: 'Bạn vừa xem miễn phí phương pháp Tái chế 6 câu chuyện + 3/25 Cue Cards đầu tiên! Nâng cấp PRO để mở trọn 22 Cue Cards còn lại. · Unlock all 22 remaining Band 8.0+ Cue Cards.'
     },
     M40: {
       mode: 'mock10',
       badge: 'THỬ 10 CÂU',
-      desc: 'Bạn vừa trải nghiệm đề Listening & Phiếu tự chấm 10 câu đầu của Full Mock Test 1! Nâng cấp PRO để mở trọn bộ Reading, Writing, Speaking & Full Mock Test 2.'
+      desc: 'Bạn vừa trải nghiệm đề Listening & Phiếu tự chấm 10 câu đầu của Full Mock Test 1! Nâng cấp PRO để mở trọn bộ Reading, Writing, Speaking & Mock Test 2. · Unlock full 80-question Auto-Grader & Mock Test 2.'
     }
   },
   freeHotIds: ['ht1', 'ht2', 'ht3'],           // 3 / 10 chủ đề Hot 2026

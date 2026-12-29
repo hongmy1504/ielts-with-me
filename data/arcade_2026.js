@@ -106,7 +106,7 @@ window.IELTS_ARCADE_2026 = {
 
   hotTopics2026: [
     {
-      id: 'ht1', emoji: '🤖', title: 'AI Tạo Sinh & Giáo Dục', tag: 'Hot #1 · 2026', tint: 'tint-lav',
+      id: 'ht1', emoji: '🤖', title: 'AI Tạo Sinh & Giáo Dục', titleEn: 'Generative AI & Education', tag: 'Hot #1 · 2026', tint: 'tint-lav',
       ideas: ['Cá nhân hóa tốc độ học cho từng học sinh, đặc biệt ở vùng thiếu giáo viên.', 'Nguy cơ suy giảm tư duy phản biện và đạo văn nếu học sinh lạm dụng AI.', 'Giải pháp: chuyển từ chấm điểm ghi nhớ sang chấm tư duy, vấn đáp & dự án thực tế.'],
       colls: [
         { en: 'personalized learning pathway', ipa: '/ˈpɜːsənəlaɪzd ˈlɜːnɪŋ ˈpɑːθweɪ/', vi: 'lộ trình học cá nhân hóa' },
@@ -119,7 +119,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'Not entirely, I’d say. Written take-home essays are definitely vulnerable, so universities are shifting toward live presentations and oral defences — formats that genuinely test whether a student actually understands the material.'
     },
     {
-      id: 'ht2', emoji: '🌿', title: 'Tuần Làm Việc 4 Ngày', tag: 'Work · 2026', tint: 'tint-mint',
+      id: 'ht2', emoji: '🌿', title: 'Tuần Làm Việc 4 Ngày', titleEn: 'The Four-Day Workweek', tag: 'Work · 2026', tint: 'tint-mint',
       ideas: ['Giảm kiệt sức (burnout), tăng sức khỏe tinh thần và giữ chân nhân sự giỏi.', 'Thách thức với các ngành dịch vụ trực 24/7 như y tế, nhà hàng, bán lẻ.', 'Thử nghiệm thực tế cho thấy năng suất giữ nguyên nếu cắt bớt họp vô bổ.'],
       colls: [
         { en: 'mitigate workplace burnout', ipa: '/ˈmɪtɪɡeɪt ˈwɜːkpleɪs ˈbɜːnaʊt/', vi: 'giảm kiệt sức nơi công sở' },
@@ -132,7 +132,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'Surprisingly, several pilot schemes suggest the opposite — rested employees tend to make fewer costly mistakes, and extra leisure days actually stimulate spending in local hospitality and tourism.'
     },
     {
-      id: 'ht3', emoji: '📱', title: 'Video Ngắn & Tập Trung', tag: 'Psychology · 2026', tint: 'tint-peach',
+      id: 'ht3', emoji: '📱', title: 'Video Ngắn & Tập Trung', titleEn: 'Short Videos & Focus', tag: 'Psychology · 2026', tint: 'tint-peach',
       ideas: ['Thuật toán kích thích dopamine nhanh làm người trẻ khó đọc sâu hay học dài.', 'Mặt tích cực: phổ cập kiến thức ngắn gọn, kỹ năng vặt & giải trí xả stress.', 'Cần rèn "vệ sinh số": giới hạn giờ cuộn màn hình và dành thời gian đọc sâu.'],
       colls: [
         { en: 'fragmented attention span', ipa: '/fræɡˈmentɪd əˈtenʃən spæn/', vi: 'khả năng tập trung bị phân mảnh' },
@@ -145,7 +145,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'Not at all — they’re brilliant for sparking curiosity or learning a quick recipe. The trouble starts when bite-sized clips completely replace slow, reflective study.'
     },
     {
-      id: 'ht4', emoji: '♻️', title: 'Thời Trang Nhanh & Vi Nhựa', tag: 'Environment · 2026', tint: 'tint-sky',
+      id: 'ht4', emoji: '♻️', title: 'Thời Trang Nhanh & Vi Nhựa', titleEn: 'Fast Fashion & Microplastics', tag: 'Environment · 2026', tint: 'tint-sky',
       ideas: ['Quần áo giá rẻ làm từ sợi tổng hợp thải hàng tấn vi nhựa ra đại dương.', 'Bất công lao động tại các xưởng may gia công lương thấp.', 'Giải pháp: đánh thuế rác dệt may, minh bạch nguồn gốc & thói quen mua đồ bền.'],
       colls: [
         { en: 'microplastic shedding', ipa: '/ˌmaɪkrəʊˈplæstɪk ˈʃedɪŋ/', vi: 'phát tán vi nhựa khi giặt' },
@@ -158,7 +158,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'I think a modest eco-levy makes sense, as long as the revenue funds recycling hubs and doesn’t unfairly price low-income families out of everyday clothing.'
     },
     {
-      id: 'ht5', emoji: '🏙️', title: 'Thành Phố Xanh 15 Phút', tag: 'Urban · 2026', tint: 'tint-mint',
+      id: 'ht5', emoji: '🏙️', title: 'Thành Phố Xanh 15 Phút', titleEn: '15-Minute Green Cities', tag: 'Urban · 2026', tint: 'tint-mint',
       ideas: ['Đi bộ/xe đạp 15 phút tới trường, chợ, công viên, trạm y tế → giảm kẹt xe & CO₂.', 'Tăng gắn kết cộng đồng hàng xóm và sức khỏe tim mạch.', 'Phản biện: khó áp dụng cho ngoại ô thưa dân hoặc người già đi lại khó khăn.'],
       colls: [
         { en: 'walkable neighbourhood', ipa: '/ˈwɔːkəbəl ˈneɪbəhʊd/', vi: 'khu dân cư dễ đi bộ' },
@@ -171,7 +171,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'Mainly out of fear that deliveries, commutes, or local shop sales will suffer — though many European cities actually saw foot traffic and café revenue climb once streets opened to pedestrians.'
     },
     {
-      id: 'ht6', emoji: '👵', title: 'Dân Số Già & Kinh Tế Bạc', tag: 'Society · 2026', tint: 'tint-butter',
+      id: 'ht6', emoji: '👵', title: 'Dân Số Già & Kinh Tế Bạc', titleEn: 'Ageing Population & Silver Economy', tag: 'Society · 2026', tint: 'tint-butter',
       ideas: ['Áp lực lớn lên quỹ lương hưu, bảo hiểm y tế và lực lượng chăm sóc.', 'Cơ hội: người lớn tuổi giàu kinh nghiệm có thể làm việc linh hoạt / cố vấn.', 'Đẩy mạnh tự động hóa, y tế dự phòng & khuyến khích sinh con bền vững.'],
       colls: [
         { en: 'demographic shift', ipa: '/ˌdeməˈɡræfɪk ʃɪft/', vi: 'chuyển dịch cơ cấu dân số' },
@@ -184,7 +184,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'It makes sense for desk-based roles when life expectancy rises, yet raising it blindly for physically demanding jobs like construction or nursing wouldn’t be fair.'
     },
     {
-      id: 'ht7', emoji: '💳', title: 'Không Tiền Mặt & Quyền Riêng Tư', tag: 'Tech · 2026', tint: 'tint-sky',
+      id: 'ht7', emoji: '💳', title: 'Không Tiền Mặt & Quyền Riêng Tư', titleEn: 'Cashless Society & Privacy', tag: 'Tech · 2026', tint: 'tint-sky',
       ideas: ['Thanh toán quét mã siêu nhanh, giảm chi phí in tiền & minh bạch thuế.', 'Rủi ro: rò rỉ dữ liệu cá nhân, lừa đảo mạng & bỏ rơi người già không dùng app.', 'Nên duy trì song song thanh toán số lẫn tiền mặt dự phòng khi mất điện/mạng.'],
       colls: [
         { en: 'seamless transactions', ipa: '/ˈsiːmləs trænˈzækʃənz/', vi: 'giao dịch mượt mà' },
@@ -197,7 +197,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'Probably not for a long time — whenever internet outages or cyber-attacks strike, cash acts as a remarkably reliable safety net.'
     },
     {
-      id: 'ht8', emoji: '🏠', title: 'Giá Nhà & Người Trẻ', tag: 'Economy · 2026', tint: 'tint-peach',
+      id: 'ht8', emoji: '🏠', title: 'Giá Nhà & Người Trẻ', titleEn: 'Housing Affordability & Youth', tag: 'Economy · 2026', tint: 'tint-peach',
       ideas: ['Giá thuê/mua nhà tăng nhanh gấp nhiều lần thu nhập khởi điểm.', 'Hệ quả: người trẻ trì hoãn lập gia đình, sinh con và phải sống xa nơi làm.', 'Giải pháp: xây nhà ở xã hội, đánh thuế nhà bỏ hoang & phát triển thành phố vệ tinh.'],
       colls: [
         { en: 'housing affordability crisis', ipa: '/əˌfɔːdəˈbɪləti/', vi: 'khủng hoảng khả năng mua nhà' },
@@ -210,7 +210,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'In your twenties, renting offers awesome mobility if a better job pops up overseas — though buying eventually brings long-term stability if prices aren’t wildly out of reach.'
     },
     {
-      id: 'ht9', emoji: '🚀', title: 'Thương Mại Hóa Vũ Trụ', tag: 'Science · 2026', tint: 'tint-lav',
+      id: 'ht9', emoji: '🚀', title: 'Thương Mại Hóa Vũ Trụ', titleEn: 'Space Commercialisation', tag: 'Science · 2026', tint: 'tint-lav',
       ideas: ['Vệ tinh hỗ trợ GPS, dự báo bão, internet vùng sâu vùng xa.', 'Chỉ trích: tốn kém khổng lồ trong khi Trái Đất còn đói nghèo & rác vũ trụ.', 'Khả năng cân bằng: hợp tác tư nhân để giảm chi phí, ưu tiên nghiên cứu phục vụ Trái Đất.'],
       colls: [
         { en: 'orbital debris', ipa: '/ˈɔːbɪtəl dɪˈbriː/', vi: 'rác thải quỹ đạo' },
@@ -223,7 +223,7 @@ window.IELTS_ARCADE_2026 = {
       p3a: 'Personally, I get why people find it tone-deaf during a cost-of-living crunch — yet private launches have dramatically slashed rocket costs for useful science too.'
     },
     {
-      id: 'ht10', emoji: '💚', title: 'Sức Khỏe Tinh Thần Gen Z', tag: 'Health · 2026', tint: 'tint-mint',
+      id: 'ht10', emoji: '💚', title: 'Sức Khỏe Tinh Thần Gen Z', titleEn: 'Gen Z Mental Health', tag: 'Health · 2026', tint: 'tint-mint',
       ideas: ['Áp lực so sánh trên mạng xã hội, học phí & tương lai việc làm bất định.', 'Tích cực: người trẻ cởi mở hơn khi nói về tâm lý, xóa bỏ định kiến.', 'Cần tư vấn tâm lý học đường miễn phí & cân bằng giữa thế giới ảo và thật.'],
       colls: [
         { en: 'destigmatise mental health', ipa: '/diːˈstɪɡmətaɪz/', vi: 'xóa bỏ định kiến tâm lý' },
@@ -238,12 +238,12 @@ window.IELTS_ARCADE_2026 = {
   ],
 
   updates2026: [
-    { emoji: '💻', title: 'Thi Máy (CDI) Siêu Nhanh', text: 'Kết quả thường có sau 1–5 ngày · Listening cuối giờ chỉ có **2 phút** rà lại (không phải 10 phút như thi giấy!).' },
-    { emoji: '🔁', title: 'One Skill Retake (OSR)', text: 'Ở các trung tâm hỗ trợ, nếu hụt 1 kỹ năng duy nhất bạn có thể **thi lại đúng 1 kỹ năng đó** trong 60 ngày thay vì thi lại cả 4!' },
-    { emoji: '🗣️', title: 'Nói Tự Nhiên > Văn Mẫu', text: 'Giám khảo 2026 trừ nặng các câu học thuộc lòng & cliché ("every coin has two sides"). Nói mộc mạc, mạch lạc, đúng ngữ cảnh thắng tuyệt đối!' },
-    { emoji: '✍️', title: 'Task 2: Rõ Lập Trường Từ Đầu', text: 'Không "nước đôi" mơ hồ. Dù chọn Agree / Disagree / Partly Agree, giữ **1 quan điểm xuyên suốt** từ Thesis → Body → Conclusion.' },
-    { emoji: '📊', title: 'Task 1: Overview Quyết Định Band 7+', text: 'Không có Overview rõ ràng = kẹt cứng ở Band 5–6. **Tuyệt đối không** đưa số liệu cụ thể hay kết luận cá nhân vào Overview.' },
-    { emoji: '📚', title: 'Academic vs. GT Reading', text: 'GT cần **nhiều câu đúng hơn** Academic ở cùng một Band (ví dụ Band 7.0: Academic ~30/40, còn GT ~34/40).' }
+    { emoji: '💻', title: 'Thi Máy (CDI) Siêu Nhanh', titleEn: 'Fast Computer-Delivered IELTS', text: 'Kết quả thường có sau 1–5 ngày · Listening cuối giờ chỉ có **2 phút** rà lại (không phải 10 phút như thi giấy!).' },
+    { emoji: '🔁', title: 'One Skill Retake (OSR)', titleEn: 'One Skill Retake (OSR)', text: 'Ở các trung tâm hỗ trợ, nếu hụt 1 kỹ năng duy nhất bạn có thể **thi lại đúng 1 kỹ năng đó** trong 60 ngày thay vì thi lại cả 4!' },
+    { emoji: '🗣️', title: 'Nói Tự Nhiên > Văn Mẫu', titleEn: 'Natural Speech > Memorised Scripts', text: 'Giám khảo 2026 trừ nặng các câu học thuộc lòng & cliché ("every coin has two sides"). Nói mộc mạc, mạch lạc, đúng ngữ cảnh thắng tuyệt đối!' },
+    { emoji: '✍️', title: 'Task 2: Rõ Lập Trường Từ Đầu', titleEn: 'Task 2: Clear Position Throughout', text: 'Không "nước đôi" mơ hồ. Dù chọn Agree / Disagree / Partly Agree, giữ **1 quan điểm xuyên suốt** từ Thesis → Body → Conclusion.' },
+    { emoji: '📊', title: 'Task 1: Overview Quyết Định Band 7+', titleEn: 'Task 1: Overview Decides Band 7+', text: 'Không có Overview rõ ràng = kẹt cứng ở Band 5–6. **Tuyệt đối không** đưa số liệu cụ thể hay kết luận cá nhân vào Overview.' },
+    { emoji: '📚', title: 'Academic vs. GT Reading', titleEn: 'Academic vs. GT Reading Band Curve', text: 'GT cần **nhiều câu đúng hơn** Academic ở cùng một Band (ví dụ Band 7.0: Academic ~30/40, còn GT ~34/40).' }
   ],
 
   nudges: {
@@ -277,39 +277,70 @@ window.IELTS_ARCADE_2026 = {
     ]
   },
 
+  nudgesEn: {
+    morning: [
+      'Good morning! Just 2 minutes of Paraphrase Match with your coffee switches your brain into English mode.',
+      'One tiny bite-sized card today — steady habits beat cramming every time!',
+      'One quick Listening drill this morning makes English click all day!'
+    ],
+    afternoon: [
+      'Lunch break? Play a 60s Vietlish Trap Sprint to wake up your brain!',
+      'Easy to lose focus this afternoon — spin one 30s Speaking prompt!',
+      'Before scrolling TikTok, flip just 5 vocab cards and you are all set.'
+    ],
+    evening: [
+      'Evening check-in! Tick off 1 daily mission to keep your Streak burning bright.',
+      'Just 1 Part 2 Cue Card + 10 SRS words makes you stronger than yesterday!',
+      'Your cozy study corner is ready — wind down with a quick Paraphrase round!'
+    ],
+    late: [
+      'Getting late! Review 3 quick cards before sleep so your memory locks them in.',
+      'Bedtime boost: skim 1 Hot 2026 topic and head to dreamland!'
+    ],
+    streakRisk: [
+      'Heads up! Your Streak is waiting — a 60-second mini-game keeps it alive!',
+      'Keep your study chain going: flip just 1 quick card to save today.'
+    ],
+    celebrate: [
+      'Amazing! You are cruising straight toward your target Band!',
+      'Your English brain just levelled up — treat yourself to a nice drink!',
+      'Super smooth! Keep this pace for 30 days and examiners will be impressed!'
+    ]
+  },
+
   cheatSheet: {
     tabs: [
-      { id: 't1', label: '📊 Task 1', items: [
-        'Tăng: surge, climb, rocket, edge up, rebound',
-        'Giảm: plummet, plunge, decline steadily, dip slightly',
-        'Ổn định / Dao động: plateau, level off, remain stable, hover around, fluctuate',
-        'Tỷ lệ: account for, comprise, make up, a quarter (25%), a third (33%), threefold',
-        'Map: demolish, convert into, make way for, relocate, pedestrianise, adjacent to',
-        'Process: is harvested → is sorted → is transferred → undergoes → culminates in',
-        'QUY TẮC VÀNG: Intro + Overview (NO data!) + Body 1 + Body 2 · KHÔNG Conclusion!'
+      { id: 't1', label: '📊 Task 1 · Charts', items: [
+        'Rise / Tăng: surge, climb, rocket, edge up, rebound',
+        'Drop / Giảm: plummet, plunge, decline steadily, dip slightly',
+        'Stable & Fluctuate / Ổn định & Dao động: plateau, level off, remain stable, hover around, fluctuate',
+        'Proportion / Tỷ lệ: account for, comprise, make up, a quarter (25%), a third (33%), threefold',
+        'Map / Bản đồ: demolish, convert into, make way for, relocate, pedestrianise, adjacent to',
+        'Process / Quy trình: is harvested → is sorted → is transferred → undergoes → culminates in',
+        'Golden Rule / Quy tắc vàng: Intro + Overview (NO data!) + Body 1 + Body 2 · NO Conclusion!'
       ]},
-      { id: 't2', label: '✍️ Task 2', items: [
-        'Thêm ý tự nhiên: Building on this, · Equally important, · A further driver is...',
-        'Tương phản: Conversely, · Whereas... · While it is true that...,',
-        'Nhân – Quả: Consequently, · thereby + V-ing · stem from · trigger',
+      { id: 't2', label: '✍️ Task 2 · Essays', items: [
+        'Adding ideas / Thêm ý tự nhiên: Building on this, · Equally important, · A further driver is...',
+        'Contrast / Tương phản: Conversely, · Whereas... · While it is true that...,',
+        'Cause & Effect / Nhân – Quả: Consequently, · thereby + V-ing · stem from · trigger',
         'Hedging (Band 8): tend to · appear to · arguably · may potentially · many',
-        'Khung Body PEEL: Point → Explain (why/how) → Example (realistic) → Link back',
-        'QUY TẮC VÀNG: 5p lập dàn ý · 30p viết · 5p soát lỗi (mạo từ, -s, thì, dấu phẩy)'
+        'PEEL Body Frame: Point → Explain (why/how) → Example (realistic) → Link back',
+        'Golden Rule / Quy tắc vàng: 5m plan · 30m write · 5m proofread (articles, -s, tense, commas)'
       ]},
-      { id: 'spk', label: '🎙️ Speaking', items: [
-        'Câu giờ tự nhiên: Let me think for a second... · That’s a fair question...',
-        'Mở rộng Part 1 (2–4 câu): Answer → Reason → Tiny example',
-        'Khung Part 2 (2p): Context → Detail → Turning point/Story → Current feeling',
-        'Part 3: Compare past/now · Acknowledge both sides · Give cautious prediction',
-        'CẤM cliché sáo rỗng: “every coin has two sides”, “broaden my horizon” lặp đi lặp lại!'
+      { id: 'spk', label: '🎙️ Speaking · Nói', items: [
+        'Buy time / Câu giờ tự nhiên: Let me think for a second... · That’s a fair question...',
+        'Part 1 Extension (2–4 sentences): Answer → Reason → Tiny example',
+        'Part 2 Flow (2m): Context → Detail → Turning point/Story → Current feeling',
+        'Part 3 Strategy: Compare past/now · Acknowledge both sides · Give cautious prediction',
+        'Avoid clichés / Cấm cliché: “every coin has two sides”, overused “broaden my horizon”!'
       ]},
-      { id: 'band', label: '🧮 Quy đổi 40q', items: [
+      { id: 'band', label: '🧮 Band 40q · Quy đổi', items: [
         'Band 8.0: Listening 35 · Academic R 35 · GT R 37',
         'Band 7.5: Listening 32 · Academic R 33 · GT R 36',
         'Band 7.0: Listening 30 · Academic R 30 · GT R 34',
         'Band 6.5: Listening 26 · Academic R 27 · GT R 32',
         'Band 6.0: Listening 23 · Academic R 23 · GT R 30',
-        'Làm tròn Overall: .25 → .5 · .75 → tăng 1.0 (vd: 6.75 = 7.0!)'
+        'Rounding / Làm tròn Overall: .25 → .5 · .75 → +1.0 (e.g. 6.75 = 7.0!)'
       ]}
     ]
   },

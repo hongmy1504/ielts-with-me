@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="no-referrer">
-  <title>IELTS With Me — Học Nhanh · Chơi Vui · Chuẩn 2026</title>
+  <title>IELTS With Me — Học Nhanh · Chơi Vui | Fast &amp; Fun IELTS 2026</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,17 +13,17 @@
   <!-- Minimal floating top chrome -->
   <header class="floating-topbar">
     <div class="ft-left">
-      <button id="homeBtn" class="pill-btn home-pill hidden" type="button" title="Về trang chủ">
-        <span aria-hidden="true">←</span> <span>Trang chủ</span>
+      <button id="homeBtn" class="pill-btn home-pill hidden" type="button" title="Về trang chủ · Home">
+        <span aria-hidden="true">←</span> <span>Trang chủ · Home</span>
       </button>
     </div>
 
     <div class="ft-right">
-      <button id="cheatOpenBtn" class="pill-btn cheat-pill" type="button" title="Mở phao cứu sinh 30 giây">
-        <span>⚡</span> <span class="hide-xs">Phao 30s</span>
+      <button id="cheatOpenBtn" class="pill-btn cheat-pill" type="button" title="Phao cứu sinh 30s · 30s Cheat-Sheet">
+        <span>⚡</span> <span class="hide-xs">Phao 30s · Cheat</span>
       </button>
-      <button id="remindOpenBtn" class="pill-btn remind-pill" type="button" title="Cài nhắc học hàng ngày">
-        <span>⏰</span> <span class="hide-xs">Nhắc học</span>
+      <button id="remindOpenBtn" class="pill-btn remind-pill" type="button" title="Nhắc học hàng ngày · Daily Reminder">
+        <span>⏰</span> <span class="hide-xs">Nhắc học · Remind</span>
       </button>
       <button id="sfxBtn" class="circle-btn" type="button" title="Bật/tắt âm thanh vui tai" aria-label="Âm thanh">🔔</button>
       <button id="searchOpenBtn" class="circle-btn" type="button" title="Tìm kiếm nhanh" aria-label="Tìm kiếm">
@@ -36,29 +36,29 @@
           <span id="ttsSpeedLbl">1.0×</span>
         </button>
         <div id="ttsPopover" class="popover hidden">
-          <div class="pop-title">Giọng đọc TTS</div>
+          <div class="pop-title">Giọng đọc · English TTS Voice</div>
           <label class="pop-row">
-            <span>Giọng</span>
+            <span>Giọng / Accent</span>
             <select id="ttsEngine" aria-label="English accent">
               <option value="online-uk" selected>🇬🇧 UK (en-GB)</option>
               <option value="online-us">🇺🇸 US (en-US)</option>
               <option value="online-au">🇦🇺 AU (en-AU)</option>
-              <option value="device">💻 Thiết bị</option>
+              <option value="device">💻 Thiết bị · Device</option>
             </select>
           </label>
           <label class="pop-row">
-            <span>Tốc độ</span>
+            <span>Tốc độ / Speed</span>
             <select id="ttsRate" aria-label="Playback speed">
-              <option value="0.75">0.75× Chậm</option>
-              <option value="1" selected>1.0× Vừa</option>
-              <option value="1.15">1.15× Nhanh</option>
+              <option value="0.75">0.75× Chậm · Slow</option>
+              <option value="1" selected>1.0× Vừa · Normal</option>
+              <option value="1.15">1.15× Nhanh · Fast</option>
             </select>
           </label>
         </div>
       </div>
 
-      <button id="proPillBtn" class="pill-btn pro-pill" type="button" title="Mở khóa gói PRO 65%">
-        <span>👑</span> <span id="proPillText">Nâng cấp</span>
+      <button id="proPillBtn" class="pill-btn pro-pill" type="button" title="Mở khóa gói PRO · Unlock PRO">
+        <span>👑</span> <span id="proPillText">Nâng cấp · PRO</span>
       </button>
 
       <button id="overallPill" class="pill-btn star-pill" type="button" title="Streak, XP và Tiến độ">
@@ -73,26 +73,26 @@
 
   <!-- Reminder In-Tab Banner (shows gently at scheduled time!) -->
   <div id="reminderBanner" class="reminder-banner hidden">
-    <span id="reminderBannerText">⏰ Tới giờ học 2 phút rồi nè!</span>
+    <span id="reminderBannerText">⏰ Tới giờ học 2 phút rồi nè! · Time for your 2-min IELTS boost!</span>
     <div class="rb-actions">
-      <button id="rbPlayBtn" class="cta-pill sm" type="button">Chơi nhanh 60s</button>
+      <button id="rbPlayBtn" class="cta-pill sm" type="button">Chơi 60s · Play</button>
       <button id="rbCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
     </div>
   </div>
 
   <!-- Main view mount -->
   <main id="appRoot" class="app-root">
-    <div class="loading-cozy">Đang chuẩn bị góc học IELTS thật xinh…</div>
+    <div class="loading-cozy">Đang chuẩn bị góc học IELTS thật xinh… · Loading your IELTS corner…</div>
   </main>
 
   <!-- Search Modal -->
   <div id="searchModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Tìm kiếm">
     <div class="modal-card search-modal-card">
       <div class="modal-head">
-        <strong>🔍 Tìm nhanh trong toàn bộ kho IELTS</strong>
+        <strong>🔍 Tìm nhanh · Quick Search</strong>
         <button id="searchCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
       </div>
-      <input id="globalSearch" class="search-input" type="search" placeholder="Gõ: AI, TFNG, map, crime, cue card, hedging…" autocomplete="off">
+      <input id="globalSearch" class="search-input" type="search" placeholder="Gõ / Search: AI, TFNG, map, crime, cue card, hedging…" autocomplete="off">
       <div id="searchResults" class="search-list"></div>
     </div>
   </div>
@@ -101,7 +101,7 @@
   <div id="answerModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Đáp án & Giải thích">
     <div class="modal-card answer-modal-card">
       <div class="modal-head">
-        <strong id="answerModalTitle">💡 Đáp án &amp; Giải thích</strong>
+        <strong id="answerModalTitle">💡 Đáp án &amp; Giải thích · Answer Key</strong>
         <button id="answerCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
       </div>
       <div id="answerModalBody" class="answer-modal-body cozy-md"></div>
@@ -112,7 +112,7 @@
   <div id="cheatModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Phao cứu sinh 30 giây">
     <div class="modal-card answer-modal-card">
       <div class="modal-head">
-        <strong>⚡ Phao Cứu Sinh 30 Giây (Pocket Cheat-Sheet)</strong>
+        <strong>⚡ Phao Cứu Sinh 30s · 30s Pocket Cheat-Sheet</strong>
         <button id="cheatCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
       </div>
       <div id="cheatTabs" class="shelf-tabs" style="margin:0 0 12px;justify-content:flex-start"></div>
@@ -124,7 +124,7 @@
   <div id="graderModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Phiếu tự chấm 40 câu">
     <div class="modal-card answer-modal-card">
       <div class="modal-head">
-        <strong id="graderTitle">✅ Phiếu tự chấm &amp; tính Band</strong>
+        <strong id="graderTitle">✅ Phiếu Tự Chấm &amp; Tính Band · Auto-Grader</strong>
         <button id="graderCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
       </div>
       <div id="graderBody" class="answer-modal-body"></div>
@@ -135,7 +135,7 @@
   <div id="proModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Nâng cấp gói PRO">
     <div class="modal-card pro-modal-card">
       <div class="modal-head">
-        <strong id="proModalTitle">👑 Mở khóa toàn bộ IELTS With Me PRO</strong>
+        <strong id="proModalTitle">👑 Mở khóa IELTS With Me PRO · Unlock Remaining 65%</strong>
         <button id="proCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
       </div>
       <div id="proModalBody" class="answer-modal-body"></div>
@@ -146,7 +146,7 @@
   <div id="remindModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Cài nhắc học hàng ngày">
     <div class="modal-card search-modal-card">
       <div class="modal-head">
-        <strong>⏰ Nhắc học thông minh mỗi ngày</strong>
+        <strong>⏰ Nhắc học thông minh · Daily Study Reminder</strong>
         <button id="remindCloseBtn" class="circle-btn sm" type="button" aria-label="Đóng">✕</button>
       </div>
       <div id="remindBody"></div>
