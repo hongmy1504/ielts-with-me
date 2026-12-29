@@ -21,18 +21,18 @@ window.IELTS_PRO_CONFIG = {
     {
       id: '3m',
       name: 'Gói 3 Tháng · 3-Month Pass',
-      price: 199000,
-      label: '199.000đ',
+      price: 249000,
+      label: '249.000đ',
       tag: 'Ôn cấp tốc · Fast',
       desc: 'Mở khóa 100% trong 90 ngày · Full access for 90 days'
     },
     {
-      id: 'life',
-      name: 'Gói Trọn Đời · Lifetime PRO',
-      price: 399000,
-      label: '399.000đ',
-      tag: 'Phổ biến ⭐ Best',
-      desc: 'Mở khóa vĩnh viễn + 2026 · Lifetime access + updates'
+      id: '1y',
+      name: 'Gói 1 Năm · 1-Year PRO',
+      price: 499000,
+      label: '499.000đ',
+      tag: 'Tiết kiệm ⭐ Best',
+      desc: 'Chỉ ~41k/tháng · Full 12-month access + 2026 updates'
     }
   ],
 

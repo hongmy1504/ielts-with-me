@@ -35,7 +35,7 @@
     bestMatch: saved.bestMatch || 0,
     isPro: !!saved.isPro,
     proCode: saved.proCode || '',
-    proPlanId: saved.proPlanId || 'life',
+    proPlanId: saved.proPlanId || '1y',
     proOrderRef: saved.proOrderRef || ('IELTS' + Math.floor(1000 + Math.random() * 9000)),
     doneChecks: saved.doneChecks || {},
     wheelSpinsToday: (saved.wheelSpinsToday && saved.wheelSpinsToday.date === todayStr()) ? saved.wheelSpinsToday : { date: todayStr(), count: 0 },
@@ -2167,7 +2167,7 @@
 
     titleEl.textContent = '👑 Mở khóa IELTS With Me PRO · Unlock Remaining 65%';
     function paint() {
-      const plan = plans.find(p => p.id === state.proPlanId) || plans[plans.length - 1] || { id: 'life', name: 'Gói Trọn Đời · Lifetime PRO', price: 399000, label: '399.000đ' };
+      const plan = plans.find(p => p.id === state.proPlanId) || plans[plans.length - 1] || { id: '1y', name: 'Gói 1 Năm · 1-Year PRO', price: 499000, label: '499.000đ' };
       const transferContent = `${bank.transferPrefix || 'IELTSPRO'} ${state.proOrderRef}`;
       const qrUrl = `https://img.vietqr.io/image/${encodeURIComponent(bank.bankId || 'VCB')}-${encodeURIComponent(bank.accountNo || '')}-compact2.png?amount=${plan.price}&addInfo=${encodeURIComponent(transferContent)}&accountName=${encodeURIComponent(bank.accountName || '')}`;
       bodyEl.innerHTML = `
