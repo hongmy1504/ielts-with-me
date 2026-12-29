@@ -236,42 +236,78 @@ button, input, select, textarea { font-family: var(--font); }
   margin: 12px auto 6px; max-width: 960px; padding: 2px 4px 4px;
 }
 .shelf-pill {
-  padding: 7px 13px; border-radius: 18px; flex-shrink: 0;
+  --pill-lip: #DFD3BC;
+  padding: 8px 13px; border-radius: 18px; flex-shrink: 0;
   border: 1.5px solid var(--border);
+  border-bottom: 3px solid var(--pill-lip);
   background: var(--card); color: var(--ink);
   font-size: 12.5px; font-weight: 800;
   display: inline-flex; align-items: center; gap: 7px;
-  cursor: pointer; box-shadow: 0 3px 10px rgba(45, 36, 20, 0.05);
-  transition: transform 0.14s ease, background 0.14s ease, color 0.14s ease;
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--pill-lip), 0 6px 14px rgba(45, 36, 20, 0.07);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.14s ease, color 0.14s ease;
 }
 .shelf-pill .pill-emo { font-size: 15px; line-height: 1; }
 .shelf-pill .pill-stack { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.18; text-align: left; }
 .shelf-pill .pill-vi { font-size: 12.5px; font-weight: 900; }
 .shelf-pill .pill-en { font-size: 10px; font-weight: 700; opacity: 0.72; }
-.shelf-pill:hover { transform: translateY(-2px); border-color: var(--border-strong); }
-.shelf-pill.hot-pill { background: var(--coral-soft); border-color: #FFD1C6; color: #C2452B; }
-.shelf-pill.game-pill { background: var(--lavender-soft); border-color: #DDD0FF; color: #5D33C5; }
-.shelf-pill.active {
-  background: var(--charcoal); color: #FFFFFF; border-color: var(--charcoal);
-  box-shadow: 0 6px 16px rgba(37, 40, 54, 0.22);
+.shelf-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 0 var(--pill-lip), 0 10px 18px rgba(45, 36, 20, 0.10);
 }
-.shelf-pill.active .pill-en { opacity: 0.82; color: #E2E8F0; }
+.shelf-pill:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--pill-lip), 0 3px 6px rgba(45, 36, 20, 0.08);
+}
+/* 6 distinct pastel 3D tab themes */
+.shelf-pill.tab-sky   { --pill-lip: #99CBFF; background: #EBF5FF; border-color: #B8DBFF; color: #155FA8; }
+.shelf-pill.tab-lav   { --pill-lip: #C0A4FF; background: #F3EEFF; border-color: #D9C9FF; color: #5B2FD6; }
+.shelf-pill.tab-coral { --pill-lip: #FFA88F; background: #FFF1EB; border-color: #FFD1C6; color: #C2452B; }
+.shelf-pill.tab-mint  { --pill-lip: #83DBA9; background: #EAFBF2; border-color: #B7EED1; color: #157A4B; }
+.shelf-pill.tab-amber { --pill-lip: #E8BD4A; background: #FFF7D6; border-color: #F4DC8A; color: #8A5B00; }
+.shelf-pill.tab-pink  { --pill-lip: #FF9ABA; background: #FFF0F5; border-color: #FFC9DC; color: #B22D60; }
+.shelf-pill.hot-pill  { --pill-lip: #FFA88F; background: #FFF1EB; border-color: #FFD1C6; color: #C2452B; }
+.shelf-pill.game-pill { --pill-lip: #C0A4FF; background: #F3EEFF; border-color: #D9C9FF; color: #5B2FD6; }
+.shelf-pill.active {
+  color: #FFFFFF;
+  background: var(--charcoal); border-color: var(--charcoal);
+  box-shadow: 0 3px 0 var(--pill-lip), 0 8px 18px rgba(37, 40, 54, 0.22);
+}
+.shelf-pill.tab-sky.active   { --pill-lip: #1867B8; background: linear-gradient(180deg, #43A4FF, #2B8CEE); border-color: #2B8CEE; }
+.shelf-pill.tab-lav.active   { --pill-lip: #5B2FD6; background: linear-gradient(180deg, #956EFF, #7C4DFF); border-color: #7C4DFF; }
+.shelf-pill.tab-coral.active { --pill-lip: #C95035; background: linear-gradient(180deg, #FF8A6E, #F27457); border-color: #F27457; }
+.shelf-pill.tab-mint.active  { --pill-lip: #1C935B; background: linear-gradient(180deg, #3BD38C, #2EC27E); border-color: #2EC27E; }
+.shelf-pill.tab-amber.active { --pill-lip: #B8730B; background: linear-gradient(180deg, #F5B53B, #E89B1E); border-color: #E89B1E; }
+.shelf-pill.tab-pink.active  { --pill-lip: #BA3467; background: linear-gradient(180deg, #F472A3, #E9578E); border-color: #E9578E; }
+.shelf-pill.active .pill-en  { opacity: 0.9; color: rgba(255, 255, 255, 0.92); }
 .shelf-caption { text-align: center; font-size: 13px; color: var(--muted); font-weight: 700; margin: 2px 0 18px; }
 
-/* Shelves & Cute Cards */
+/* Shelves & 3D Cute Cards */
 .shelf-section { margin-bottom: 28px; }
 .shelf-heading { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 900; color: var(--ink); margin: 0 0 14px 4px; }
 .shelf-heading small { font-size: 13px; color: var(--muted); font-weight: 700; margin-left: 4px; }
 
-.cute-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+.cute-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
 .cute-card {
-  position: relative; background: var(--card); border: 1.5px solid var(--border);
-  border-radius: 24px; padding: 18px 14px; box-shadow: var(--shadow-soft);
+  position: relative; background: var(--card);
+  border: 1.5px solid #EAE1D0;
+  border-bottom: 3.5px solid #E3D7C3;
+  border-radius: 24px; padding: 18px 14px;
+  box-shadow: 0 5px 0 #E8DEC9, 0 11px 22px rgba(45, 36, 20, 0.08);
   display: flex; flex-direction: column; align-items: center; text-align: center;
   cursor: pointer; min-height: 218px; justify-content: space-between;
-  transition: transform 0.18s cubic-bezier(.22,1,.36,1), box-shadow 0.18s ease, border-color 0.18s ease;
+  transition: transform 0.16s cubic-bezier(.22,1,.36,1), box-shadow 0.16s ease, border-color 0.16s ease;
 }
-.cute-card:hover { transform: translateY(-6px) scale(1.015); box-shadow: var(--shadow-lift); border-color: var(--border-strong); }
+.cute-card:hover {
+  transform: translateY(-5px);
+  border-color: #DCCEB6;
+  border-bottom-color: #D2C1A3;
+  box-shadow: 0 9px 0 #DFD1B4, 0 18px 28px rgba(45, 36, 20, 0.13);
+}
+.cute-card:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #DFD1B4, 0 4px 10px rgba(45, 36, 20, 0.08);
+}
 .card-badge {
   position: absolute; top: 12px; left: 12px;
   font-size: 10px; font-weight: 900; letter-spacing: 0.4px;

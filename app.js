@@ -327,12 +327,12 @@
   };
 
   const SHELVES = [
-    { id: 'START', vi: 'Trang chủ', en: 'Home', emoji: '👋', cap: 'Chọn công cụ hoặc bài học để bắt đầu ngay', capEn: 'Pick a tool or lesson to start right away' },
-    { id: 'ARCADE', vi: 'Chơi 60s', en: 'Arcade', emoji: '🎮', cls: 'game-pill', cap: '4 mini-game 60 giây giúp nhớ từ & né bẫy cực nhanh', capEn: '4 quick 60-second games to boost vocab & dodge traps' },
-    { id: 'HOT', vi: 'Xu hướng', en: 'Hot 2026', emoji: '🔥', cls: 'hot-pill', cap: '10 chủ đề xu hướng & luật thi IELTS 2026 mới nhất', capEn: '10 trending forecast topics & 2026 exam updates' },
-    { id: 'LR', vi: 'Nghe & Đọc', en: 'Listen & Read', emoji: '🎧', cap: 'Luyện Nghe (Vol 1) & Đọc hiểu (Vol 2) · 13 bài học', capEn: 'Listening (Vol 1) & Reading (Vol 2) · 13 modules' },
-    { id: 'WR', vi: 'Viết bài', en: 'Writing', emoji: '✍️', cap: 'Luyện Viết Task 1 (Vol 3) & Task 2 (Vol 4) · 15 bài học', capEn: 'Writing Task 1 (Vol 3) & Task 2 (Vol 4) · 15 modules' },
-    { id: 'SM', vi: 'Nói & Đề thi', en: 'Speak & Mock', emoji: '🎙️', cap: 'Luyện Nói (Vol 5) & 2 Đề thi thử (Vol 6) · 8 bài học', capEn: 'Speaking (Vol 5) & Full Mock Tests (Vol 6) · 8 modules' }
+    { id: 'START', vi: 'Trang chủ', en: 'Home', emoji: '👋', cls: 'tab-sky', cap: 'Chọn công cụ hoặc bài học để bắt đầu ngay', capEn: 'Pick a tool or lesson to start right away' },
+    { id: 'ARCADE', vi: 'Chơi 60s', en: 'Arcade', emoji: '🎮', cls: 'tab-lav', cap: '4 mini-game 60 giây giúp nhớ từ & né bẫy cực nhanh', capEn: '4 quick 60-second games to boost vocab & dodge traps' },
+    { id: 'HOT', vi: 'Xu hướng', en: 'Hot 2026', emoji: '🔥', cls: 'tab-coral', cap: '10 chủ đề xu hướng & luật thi IELTS 2026 mới nhất', capEn: '10 trending forecast topics & 2026 exam updates' },
+    { id: 'LR', vi: 'Nghe & Đọc', en: 'Listen & Read', emoji: '🎧', cls: 'tab-mint', cap: 'Luyện Nghe (Vol 1) & Đọc hiểu (Vol 2) · 13 bài học', capEn: 'Listening (Vol 1) & Reading (Vol 2) · 13 modules' },
+    { id: 'WR', vi: 'Viết bài', en: 'Writing', emoji: '✍️', cls: 'tab-amber', cap: 'Luyện Viết Task 1 (Vol 3) & Task 2 (Vol 4) · 15 bài học', capEn: 'Writing Task 1 (Vol 3) & Task 2 (Vol 4) · 15 modules' },
+    { id: 'SM', vi: 'Nói & Đề thi', en: 'Speak & Mock', emoji: '🎙️', cls: 'tab-pink', cap: 'Luyện Nói (Vol 5) & 2 Đề thi thử (Vol 6) · 8 bài học', capEn: 'Speaking (Vol 5) & Full Mock Tests (Vol 6) · 8 modules' }
   ];
 
   const TOOLS = [
