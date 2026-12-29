@@ -258,7 +258,7 @@ window.IELTS_ARCADE_2026 = {
 
   nudges: {
     morning: [
-      'Chào sáng! 2 phút ghép từ thôi ☕',
+      'Xin chào! 2 phút ghép từ nhé ☕',
       '1 thẻ nhỏ mỗi sáng là đủ 🌤️',
       'Nghe 1 câu nhanh để bật não 🎧'
     ],
