@@ -258,63 +258,63 @@ window.IELTS_ARCADE_2026 = {
 
   nudges: {
     morning: [
-      'Chào buổi sáng! Chỉ 2 phút ghép Paraphrase trước khi uống cà phê là não bật mode tiếng Anh liền ☕',
-      'Sáng nay học nhẹ 1 thẻ nhỏ thôi — đều đặn thắng nhồi nhét nhé! 🌤️',
-      '1 câu Listening buổi sáng = cả ngày nghe tiếng Anh mượt hơn! 🎧'
+      'Chào sáng! 2 phút ghép từ thôi ☕',
+      '1 thẻ nhỏ mỗi sáng là đủ 🌤️',
+      'Nghe 1 câu nhanh để bật não 🎧'
     ],
     afternoon: [
-      'Nghỉ trưa chưa? Chơi 1 ván Săn Bẫy Vietlish 60 giây cho tỉnh ngủ nào! ⚡',
-      'Buổi chiều dễ lơ đễnh lắm — quay 1 vòng Speaking 30 giây thôi! 🎰',
-      'Đừng cuộn TikTok vội, lật đúng 5 thẻ từ vựng rồi hẵng nghỉ nhé 😉'
+      'Nghỉ trưa: 1 ván Vietlish 60s ⚡',
+      'Quay 1 đề Speaking 30s nhé 🎰',
+      'Lật 5 thẻ từ rồi nghỉ nha 😉'
     ],
     evening: [
-      'Tối rồi! Chốt 1 nhiệm vụ ngày hôm nay để giữ ngọn lửa Streak cháy rực 🔥',
-      'Chỉ cần 1 Cue Card Part 2 + 10 từ SRS là hôm nay bạn hơn bản thân hôm qua rồi! ✨',
-      'Góc học yên tĩnh đang đợi — làm 1 ván Ghép Paraphrase xả stress nào! 🌙'
+      'Chốt 1 nhiệm vụ giữ Streak 🔥',
+      '1 Cue Card + 5 từ SRS tối nay ✨',
+      '1 ván Paraphrase nhẹ nhàng 🌙'
     ],
     late: [
-      'Khuya rồi đó! Lật nhanh 3 thẻ ôn nhẹ rồi đi ngủ ngon cho não ghi nhớ nhé 😴',
-      'Ôn trước khi ngủ siêu vào đầu: xem lướt 1 chủ đề Hot 2026 rồi ngủ thôi! 🌟'
+      'Ôn nhanh 3 thẻ rồi ngủ ngon 😴',
+      'Xem lướt 1 chủ đề Hot 2026 🌟'
     ],
     streakRisk: [
-      'Ê ê! Ngọn lửa Streak đang chờ bạn cứu — chỉ cần 60 giây chơi game là giữ được ngay! 🔥',
-      'Đừng để đứt chuỗi ngày học nhé, ghé ôn nhanh 1 thẻ thôi là an toàn! 💛'
+      'Cứu Streak chỉ với 60 giây! 🔥',
+      'Ôn 1 thẻ nhanh giữ chuỗi nha 💛'
     ],
     celebrate: [
-      'Quá đỉnh! Bạn đang băng băng về đích Band mơ ước rồi đó 🎉',
-      'Não bạn vừa lên cấp +1% tiếng Anh — thưởng bản thân 1 ly nước ngon nào! 🥤',
-      'Siêu mượt luôn! Giữ nhịp này 30 ngày là giám khảo phải ngạc nhiên đó! 🚀'
+      'Quá đỉnh! Đạt mục tiêu hôm nay 🎉',
+      'Tăng tốc Band mơ ước nào! 🚀',
+      'Giữ nhịp này mỗi ngày nhé! ⭐'
     ]
   },
 
   nudgesEn: {
     morning: [
-      'Good morning! Just 2 minutes of Paraphrase Match with your coffee switches your brain into English mode.',
-      'One tiny bite-sized card today — steady habits beat cramming every time!',
-      'One quick Listening drill this morning makes English click all day!'
+      'Morning! 2-min vocab match ☕',
+      'One tiny card today 🌤️',
+      'Quick listening warm-up 🎧'
     ],
     afternoon: [
-      'Lunch break? Play a 60s Vietlish Trap Sprint to wake up your brain!',
-      'Easy to lose focus this afternoon — spin one 30s Speaking prompt!',
-      'Before scrolling TikTok, flip just 5 vocab cards and you are all set.'
+      'Lunch break: 60s Vietlish ⚡',
+      'Spin 1 quick Speaking prompt 🎰',
+      'Flip 5 vocab cards first 😉'
     ],
     evening: [
-      'Evening check-in! Tick off 1 daily mission to keep your Streak burning bright.',
-      'Just 1 Part 2 Cue Card + 10 SRS words makes you stronger than yesterday!',
-      'Your cozy study corner is ready — wind down with a quick Paraphrase round!'
+      'Save today’s Streak in 60s 🔥',
+      '1 Cue Card + 5 SRS words ✨',
+      'Quick Paraphrase unwind 🌙'
     ],
     late: [
-      'Getting late! Review 3 quick cards before sleep so your memory locks them in.',
-      'Bedtime boost: skim 1 Hot 2026 topic and head to dreamland!'
+      '3 quick cards before sleep 😴',
+      'Skim 1 Hot 2026 topic 🌟'
     ],
     streakRisk: [
-      'Heads up! Your Streak is waiting — a 60-second mini-game keeps it alive!',
-      'Keep your study chain going: flip just 1 quick card to save today.'
+      '60s game saves your Streak! 🔥',
+      'One quick card keeps it alive 💛'
     ],
     celebrate: [
-      'Amazing! You are cruising straight toward your target Band!',
-      'Your English brain just levelled up — treat yourself to a nice drink!',
-      'Super smooth! Keep this pace for 30 days and examiners will be impressed!'
+      'All daily goals complete! 🎉',
+      'Cruising to your target Band! 🚀',
+      'Great streak momentum today! ⭐'
     ]
   },
 
