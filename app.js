@@ -693,6 +693,7 @@
   function renderHome() {
     clearTimers(); stopSpeech(); ensureTodayStreak();
     state.view = 'home';
+    window.scrollTo(0, 0);
     updateChrome();
     const root = document.getElementById('appRoot');
     const curShelf = SHELVES.find(s => s.id === state.shelf) || SHELVES[0];
@@ -1407,6 +1408,7 @@
     clearTimers(); stopSpeech();
     state.view = 'module'; state.activeModId = modId; state.activeVolId = volId;
     state.stepIdx = startStep || 0; state.fullMode = false;
+    window.scrollTo(0, 0);
     updateChrome();
     const root = document.getElementById('appRoot');
     root.innerHTML = '<div class="loading-cozy">Đang mở thẻ bài xinh…</div>';
@@ -1790,7 +1792,7 @@
     else if (toolId === 'speaking') renderSpeaking();
     else if (toolId === 'writing') renderWriting();
     else if (toolId === 'calc') renderCalc();
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    window.scrollTo(0, 0);
   }
 
   // Pre-IELTS 5-Card Starter Deck (Band 1.0 -> 4.5)

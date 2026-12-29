@@ -69,7 +69,7 @@ button, input, select, textarea { font-family: var(--font); }
   background: rgba(255, 251, 242, 0.90);
   backdrop-filter: blur(12px);
 }
-.ft-left, .ft-right { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; justify-content: flex-end; }
+.ft-left, .ft-right { display: flex; align-items: center; gap: 7px; flex-wrap: nowrap; justify-content: flex-end; }
 .pill-sep { opacity: 0.45; margin: 0 1px; }
 
 .circle-btn {
@@ -216,7 +216,7 @@ button, input, select, textarea { font-family: var(--font); }
   display: flex; align-items: center; justify-content: space-between;
   font-size: 13.5px; font-weight: 900; margin-bottom: 8px;
 }
-.xp-tag { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; background: var(--mint-soft); color: var(--mint-dark); }
+.xp-tag { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; background: var(--mint-soft); color: var(--mint-dark); white-space: nowrap; flex-shrink: 0; }
 .mission-item {
   width: 100%; border: 1.5px solid #F1EBDD; background: var(--cream);
   border-radius: 14px; padding: 7px 11px; margin-bottom: 6px;
@@ -284,7 +284,7 @@ button, input, select, textarea { font-family: var(--font); }
 
 /* Shelves & 3D Cute Cards */
 .shelf-section { margin-bottom: 28px; }
-.shelf-heading { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 900; color: var(--ink); margin: 0 0 14px 4px; }
+.shelf-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 20px; font-weight: 900; color: var(--ink); margin: 0 0 14px 4px; }
 .shelf-heading small { font-size: 13px; color: var(--muted); font-weight: 700; margin-left: 4px; }
 
 .cute-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
@@ -609,9 +609,10 @@ button, input, select, textarea { font-family: var(--font); }
 
 .toast {
   position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 110;
-  background: var(--charcoal); color: #fff; padding: 10px 20px; border-radius: 999px;
+  background: var(--charcoal); color: #fff; padding: 10px 18px; border-radius: 18px;
   font-size: 13.5px; font-weight: 800; box-shadow: 0 10px 24px rgba(37, 40, 54, 0.25);
-  white-space: nowrap; animation: popIn 0.18s ease;
+  max-width: calc(100vw - 24px); white-space: normal; text-align: center; line-height: 1.35;
+  animation: popIn 0.18s ease;
 }
 
 /* Pro Lean Upgrades: Writing Scanner, Recorder, Auto-Grader */
@@ -677,7 +678,7 @@ button, input, select, textarea { font-family: var(--font); }
 }
 .pro-plan.active { border-color: var(--sky); background: var(--sky-soft); box-shadow: 0 4px 14px rgba(59,158,255,0.16); }
 .pro-plan-top { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 4px; }
-.pro-plan-tag { font-size: 10.5px; font-weight: 900; padding: 2px 8px; border-radius: 999px; background: var(--coral-soft); color: #C2452B; }
+.pro-plan-tag { font-size: 10.5px; font-weight: 900; padding: 2px 8px; border-radius: 999px; background: var(--coral-soft); color: #C2452B; white-space: nowrap; flex-shrink: 0; }
 .pro-plan-price { font-size: 21px; font-weight: 900; color: var(--ink); line-height: 1.15; }
 .pro-plan-desc { font-size: 12px; font-weight: 700; color: var(--muted); margin-top: 2px; }
 .pro-pay-grid {
@@ -784,20 +785,30 @@ button, input, select, textarea { font-family: var(--font); }
   .daily-strip { grid-template-columns: 1fr; }
 }
 @media (max-width: 680px) {
-  .daily-bar-mini { border-radius: 20px; flex-wrap: wrap; padding: 9px 12px; }
+  .daily-bar-mini { flex-direction: column; align-items: stretch; gap: 7px; border-radius: 18px; padding: 10px 12px; }
   .dbm-text { white-space: normal; }
+  .dbm-toggle { align-self: flex-start; }
+  .shelf-heading { font-size: 18px; }
+  .shelf-heading small { margin-left: 0; width: 100%; font-size: 12.5px; }
   .hide-xs { display: none; }
   .cozy-md table { display: block; overflow-x: auto; }
+  .cozy-select { max-width: 100%; }
   .floating-topbar { padding: 9px 10px; }
+  .ft-left, .ft-right { gap: 5px; }
   .app-root { padding: 4px 12px 54px; }
   .cute-grid { grid-template-columns: repeat(2, 1fr); gap: 11px; }
   .cute-card { min-height: 196px; border-radius: 20px; padding: 14px 10px; }
   .card-art-bubble { width: 80px; height: 80px; margin-top: 20px; font-size: 38px; }
   .card-art-bubble svg { width: 64px; height: 64px; }
-  .step-card { padding: 18px 15px; border-radius: 22px; }
+  .step-card { padding: 18px 14px; border-radius: 22px; }
+  .stepper-toolbar .pill-btn { height: 34px; padding: 0 10px; font-size: 12px; }
+  .lesson-visual-box { overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 10px; }
+  .lesson-visual-box svg { min-width: 520px; }
+  .srs-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .srs-btn { padding: 8px 6px; font-size: 11.5px; line-height: 1.25; text-align: center; }
   .match-grid { grid-template-columns: 1fr; }
   .stepper-footer { flex-direction: column; align-items: stretch; }
   .dots-nav { justify-content: center; }
-  .cta-pill { width: 100%; }
+  .stepper-footer > .cta-pill { width: 100%; }
   .wheel-wrap { width: 250px; height: 250px; }
 }
