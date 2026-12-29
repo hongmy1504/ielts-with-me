@@ -574,6 +574,242 @@ window.IELTS_ARCADE_2026 = {
       a: 1,
       why: '"25 local shops" = 2 từ + 1 số (đúng giới hạn!). "twenty five local shops" là 4 từ → 0 điểm dù đúng nghĩa.',
       whyEn: '"25 local shops" is 2 words + 1 number (valid!). Writing out "twenty five" hits 4 words (0 marks).'
+    },
+    M03: {
+      q: 'Cách ghi Sổ Lỗi (Error Log) giúp tăng Band nhanh nhất là gì?',
+      qEn: 'What makes an Error Log boost your Band score fastest?',
+      opts: ['Chép lại nguyên bài làm dài hàng trang', 'Ghi lỗi lặp lại + câu sửa chuẩn + ôn lại mỗi tuần', 'Chỉ xem điểm số rồi bỏ qua câu sai'],
+      optsEn: ['Copy entire multi-page drafts', 'Log recurring error patterns + corrected form + review weekly', 'Check only the score and skip mistakes'],
+      a: 1,
+      why: 'Sửa đúng 5–10 lỗi lặp lại thường xuyên giúp nâng ngay 0.5–1.0 Band nhanh hơn học nhồi kiến thức mới!',
+      whyEn: 'Eliminating your top 5–10 recurring errors lifts your Band faster than cramming new theory.'
+    },
+    M04: {
+      q: 'Câu đảo ngữ học thuật nào đúng ngữ pháp Band 8.0+?',
+      qEn: 'Which academic negative-inversion sentence is grammatically accurate?',
+      opts: ['Not only the policy lowers emissions, it saves money.', 'Not only does the policy lower emissions, but it also saves money.', 'Not only lowers the policy emissions, but saves money.'],
+      a: 1,
+      why: 'Sau "Not only" ở đầu câu bắt buộc đảo trợ động từ ("does the policy lower") + vế sau "but ... also".',
+      whyEn: 'Fronted "Not only" requires auxiliary inversion ("does the policy lower") + "but ... also".'
+    },
+    M08: {
+      q: 'Audio đọc số điện thoại: "double four, oh nine, seven two". Viết thế nào mới đúng?',
+      qEn: 'Audio reads: "double four, oh nine, seven two". What is the exact number?',
+      opts: ['440972', '40972', '448972'],
+      a: 0,
+      why: 'Trong IELTS Listening, "double four" = 44 và "oh" = chữ số 0 (không phải chữ cái O)!',
+      whyEn: 'In Listening, "double four" is 44 and "oh" is always the digit 0.'
+    },
+    M10: {
+      q: 'Part 3: Speaker A nói "We should survey first-years." — Speaker B: "True, though final-years actually have more feedback." Kết luận?',
+      qEn: 'Part 3: A suggests first-years; B says "True, though final-years actually have more feedback." What do they conclude?',
+      opts: ['Hai người đồng ý khảo sát năm nhất ngay', 'B chưa hoàn toàn đồng ý — nghiêng về sinh viên năm cuối', 'Cả hai hủy khảo sát'],
+      optsEn: ['Both fully agree on first-years', 'B partially disagrees and leans toward final-years', 'Both cancel the survey'],
+      a: 1,
+      why: 'Bẫy Part 3 cực hay dùng "True, though..." để giả vờ đồng ý rồi bẻ lái sang phương án khác!',
+      whyEn: '"True, though..." is a classic Part 3 trap: polite concession followed by a pivot.'
+    },
+    M11: {
+      q: 'Trong Part 4 (bài giảng), cụm từ nào báo hiệu người nói SẮP chuyển sang ý chính tiếp theo?',
+      qEn: 'Which signposting phrase in Part 4 signals a shift to the next main point?',
+      opts: ['As I mentioned earlier...', 'Turning now to the economic impact...', 'For instance, in 2010...'],
+      a: 1,
+      why: '"Turning now to..." / "Moving on to..." là mốc vàng giúp bạn dò kịp đúng câu hỏi tiếp theo.',
+      whyEn: '"Turning now to..." and "Moving on to..." anchor you to the next blank on the sheet.'
+    },
+    M12: {
+      q: 'Vì sao nhiều thí sinh nghe sót từ nhỏ ("to, for, of, have") trong bài nghe tốc độ nhanh?',
+      qEn: 'Why do learners miss small function words ("to, for, of, have") at natural speed?',
+      opts: ['Vì chúng luôn đọc rất lớn và chậm', 'Vì chúng thường bị đọc lướt thành âm yếu (weak forms /ə/) và nối âm', 'Vì giám khảo cắt bỏ khỏi file nghe'],
+      optsEn: ['Because they are always stressed loudly', 'Because they reduce to weak forms (/ə/) and link together', 'Because examiners delete them from audio'],
+      a: 1,
+      why: 'Nắm weak forms (/tə/, /fə/, /əv/) giúp tai bắt trọn cụm từ ở cả giọng Anh, Úc lẫn Mỹ!',
+      whyEn: 'Recognizing weak forms (/tə/, /fə/, /əv/) unlocks natural UK, AU, and US speech.'
+    },
+    M15: {
+      q: 'Bí quyết chọn đúng Heading trong dạng Matching Headings là gì?',
+      qEn: 'What is the golden strategy for Matching Headings?',
+      opts: ['Thấy 1 từ khóa giống trong đoạn là chọn ngay', 'Bắt ý chính bao quát CẢ ĐOẠN (không chỉ 1 ví dụ lẻ)', 'Luôn chọn heading dài nhất'],
+      optsEn: ['Pick the heading sharing one exact keyword', 'Match the main idea covering the WHOLE paragraph', 'Always pick the longest heading'],
+      a: 1,
+      why: 'Các heading bẫy thường lấy từ 1 ví dụ phụ trong đoạn; đáp án đúng phải ôm trọn ý tổng thể!',
+      whyEn: 'Distractor headings zoom into one minor detail; the true heading summarizes the whole paragraph.'
+    },
+    M16: {
+      q: 'Khi gặp câu Multiple Choice Reading, nhóm lựa chọn nào thường là BẪY cần soi kỹ nhất?',
+      qEn: 'In Reading Multiple Choice, which option wording is most often a trap?',
+      opts: ['Câu có từ thận trọng ("often", "may", "some")', 'Câu cực đoan ("always", "only", "never", "all")', 'Câu paraphrase lại ý trong đoạn'],
+      optsEn: ['Cautious wording ("often", "may", "some")', 'Extreme qualifiers ("always", "only", "never", "all")', 'Paraphrased ideas from the text'],
+      a: 1,
+      why: 'Văn bản học thuật hiếm khi khẳng định 100% — kiểm tra ngay xem bài gốc có nói tuyệt đối như vậy không!',
+      whyEn: 'Academic texts rarely speak in absolutes — always verify extreme words against the passage.'
+    },
+    M17: {
+      q: 'Khi điền từ vào Summary / Diagram Completion, bước cuối bắt buộc trước khi ghi đáp án là?',
+      qEn: 'What final check is mandatory for Summary & Diagram Completion answers?',
+      opts: ['Đổi từ sang đồng nghĩa khác bài đọc', 'Kiểm tra đúng số lượng từ giới hạn + đúng từ loại/ngữ pháp', 'Viết tắt cho gọn ô trống'],
+      optsEn: ['Swap the word for a different synonym', 'Verify word-count limit AND grammatical fit', 'Abbreviate words to save space'],
+      a: 1,
+      why: 'Điền đúng nghĩa nhưng sai số ít/nhiều hoặc vượt quá giới hạn từ vẫn bị 0 điểm!',
+      whyEn: 'Even the right idea scores 0 if grammar (singular/plural) or the word limit is wrong.'
+    },
+    M18: {
+      q: 'Chiến thuật chia giờ hợp lý nhất cho 60 phút Academic Reading (3 Passages)?',
+      qEn: 'What is the smartest 60-minute pacing split for Academic Reading?',
+      opts: ['30p Passage 1 · 20p Passage 2 · 10p Passage 3', '15p Passage 1 · 20p Passage 2 · 22p Passage 3 · 3p rà lại', '60p làm lần lượt từ đầu không nhìn đồng hồ'],
+      optsEn: ['30m P1 · 20m P2 · 10m P3', '15m P1 · 20m P2 · 22m P3 · 3m final check', 'Work untimed from Q1 to Q40'],
+      a: 1,
+      why: 'Độ khó tăng dần theo Passage 1 → 3. Giữ nhịp 15–20–22–3 giúp không bỏ trắng 10 câu cuối!',
+      whyEn: 'Difficulty rises from Passage 1 to 3 — pacing 15–20–22–3 prevents rushing the last 10 questions.'
+    },
+    M19: {
+      q: 'So với Academic Reading, để đạt cùng Band 7.0 thì General Training Reading cần?',
+      qEn: 'Compared to Academic Reading, reaching Band 7.0 in GT Reading requires:',
+      opts: ['Ít câu đúng hơn (~24/40)', 'Bằng nhau (~30/40)', 'Nhiều câu đúng hơn (~34/40)'],
+      optsEn: ['Fewer correct answers (~24/40)', 'The exact same score (~30/40)', 'More correct answers (~34/40)'],
+      a: 2,
+      why: 'Vì 2 phần đầu của GT Reading dễ hơn Academic, thang điểm GT khắt khe hơn (Band 7.0 ≈ 34/40).',
+      whyEn: 'Because GT Sections 1–2 are more accessible, its band curve is stricter (~34/40 for Band 7.0).'
+    },
+    M21: {
+      q: 'Đề Line Graph từ năm 2010 đến 2020 (đều ở quá khứ) nên chia thì chủ đạo là?',
+      qEn: 'Which main tense fits a Line Graph covering 2010 to 2020?',
+      opts: ['Hiện tại tiếp diễn (is rising)', 'Quá khứ đơn (rose, declined, plateaued)', 'Tương lai đơn (will rise)'],
+      optsEn: ['Present Continuous (is rising)', 'Past Simple (rose, declined, plateaued)', 'Future Simple (will rise)'],
+      a: 1,
+      why: 'Khung thời gian hoàn toàn trong quá khứ → thống nhất thì Quá khứ đơn để bảo toàn điểm GRA.',
+      whyEn: 'Completed past time frames require consistent Past Simple verbs for high GRA accuracy.'
+    },
+    M22: {
+      q: 'Với đề Mixed Charts (vd: 1 Pie + 1 Table), cách viết 2 đoạn Body mạch lạc nhất là?',
+      qEn: 'For a Mixed Charts task (e.g. Pie + Table), what is the cleanest Body layout?',
+      opts: ['Trộn lẫn số liệu 2 biểu đồ ngẫu nhiên từng câu', 'Body 1 tả Biểu đồ 1 · Body 2 tả Biểu đồ 2 (+ nêu mối liên hệ)', 'Chỉ tả biểu đồ dễ hơn, bỏ biểu đồ còn lại'],
+      optsEn: ['Mix figures randomly in every sentence', 'Body 1 = Chart 1 · Body 2 = Chart 2 (+ key link)', 'Describe only the easier chart'],
+      a: 1,
+      why: 'Mỗi biểu đồ 1 đoạn Body rõ ràng giúp giám khảo chấm Coherence & Cohesion cực kỳ thoáng tay!',
+      whyEn: 'One dedicated body paragraph per chart plus a clear link maximizes Coherence & Cohesion.'
+    },
+    M24: {
+      q: 'Trong Thư GT Formal (gửi người không quen biết: "Dear Sir or Madam,"), câu kết chuẩn là?',
+      qEn: 'In a GT Formal Letter opening with "Dear Sir or Madam,", which closing is correct?',
+      opts: ['Yours faithfully,', 'Best wishes,', 'See you soon!'],
+      a: 0,
+      why: 'Quy tắc vàng Thư GT Formal: "Dear Sir or Madam" ↔ "Yours faithfully"; biết tên ("Dear Mr Lee") ↔ "Yours sincerely".',
+      whyEn: '"Dear Sir or Madam" pairs with "Yours faithfully"; named recipients pair with "Yours sincerely".'
+    },
+    M25: {
+      q: 'Lỗi đọc biểu đồ nào dễ làm tụt điểm Task Achievement nặng nhất trong Task 1?',
+      qEn: 'Which data-reading error hurts Task 1 Task Achievement the most?',
+      opts: ['Nhầm lẫn đơn vị % (tỷ trọng) với số lượng tuyệt đối (millions)', 'Gộp nhóm hợp lý 2 đường nhỏ', 'Dùng "roughly / approximately" cho số xấp xỉ'],
+      optsEn: ['Confusing % share with absolute figures (millions)', 'Grouping two minor lines together', 'Using "roughly" for approximate points'],
+      a: 0,
+      why: 'Đọc sai đơn vị (vd: 20% lại viết 20 million) bị coi là báo cáo sai sự thật dữ liệu (TA Band 5–6).',
+      whyEn: 'Misreporting units (e.g. writing "20 million" for "20%") counts as inaccurate data reporting.'
+    },
+    M26: {
+      q: 'Từ nối nào giúp so sánh 2 nhóm số liệu cùng lúc cực kỳ tự nhiên ở Band 8.0?',
+      qEn: 'Which structure naturally compares two categories in one smooth Band 8.0 sentence?',
+      opts: ['And then... And then...', '..., whereas [B] accounted for only 12%.', 'Also number two is twelve.'],
+      a: 1,
+      why: 'Cấu trúc đối chiếu "whereas / while / compared with" + "respectively" vừa gọn vừa nâng điểm GRA & CC!',
+      whyEn: 'Contrast clauses with "whereas", "while", and "respectively" elevate both GRA and CC.'
+    },
+    M27: {
+      q: 'Nên dành khoảng 5 phút đầu của Task 2 (40 phút) để làm gì?',
+      qEn: 'What should you spend the first 5 minutes of Task 2 doing?',
+      opts: ['Chép lại đề bài 3 lần cho nhớ', 'Gạch rõ lập trường + lên dàn ý 2 ý chính & ví dụ trước khi viết', 'Cố viết hết Introduction mà không cần nghĩ Body'],
+      optsEn: ['Rewrite the prompt 3 times', 'Lock your stance + outline 2 clear body ideas & examples', 'Jump straight into writing without a plan'],
+      a: 1,
+      why: '5 phút lập dàn ý giúp bạn không bao giờ lạc đề giữa chừng và viết nhanh hơn hẳn 30 phút sau!',
+      whyEn: '5 minutes of planning prevents going off-topic and speeds up the next 30 minutes of writing.'
+    },
+    M30: {
+      q: 'Collocation nào tự nhiên và chuẩn Band 8.0 nhất cho chủ đề Giao thông (Topic 01–10)?',
+      qEn: 'Which collocation sounds most natural and Band 8.0+ for Transport essays?',
+      opts: ['stop traffic jam big', 'alleviate severe traffic congestion', 'make road cars less'],
+      a: 1,
+      why: '"alleviate / ease severe traffic congestion" là cụm từ vàng thay thế hẳn "solve traffic jams".',
+      whyEn: '"alleviate severe traffic congestion" cleanly upgrades "solve traffic jams".'
+    },
+    M31: {
+      q: 'Collocation nào ghi điểm mạnh cho chủ đề Tội phạm & Công nghệ (Topic 11–20)?',
+      qEn: 'Which collocation boosts Lexical Resource for Crime & Technology essays?',
+      opts: ['rehabilitate offenders & bridge the digital divide', 'fix bad people & cut internet gap', 'make prisoners good again'],
+      a: 0,
+      why: 'Cụm từ học thuật chính xác ngữ cảnh ("rehabilitate offenders", "bridge the digital divide") kéo điểm LR lên vọt!',
+      whyEn: 'Topic-precise collocations like "rehabilitate offenders" lift Lexical Resource directly.'
+    },
+    M32: {
+      q: 'Với đề Opinion ("To what extent do you agree or disagree?"), lỗi mất điểm nặng nhất là?',
+      qEn: 'In Opinion essays ("To what extent do you agree or disagree?"), what is the biggest trap?',
+      opts: ['Nêu rõ "I largely agree" ngay ở Intro', 'Mở bài nói Agree nhưng kết bài lại đổi ý sang Disagree / nước đôi', 'Dùng 1 đoạn nhượng bộ ngắn kèm phản biện'],
+      optsEn: ['Stating "I largely agree" in the Intro', 'Flip-flopping stance or sitting ambiguously on the fence', 'Including one short rebuttal paragraph'],
+      a: 1,
+      why: 'Tiêu chí Task Response đòi hỏi 1 quan điểm NHẤT QUÁN từ Thesis → Body → Conclusion!',
+      whyEn: 'Task Response requires a clear, consistent position from Thesis through Conclusion.'
+    },
+    M33: {
+      q: 'Đề "Discuss both views and give your own opinion" bắt buộc phải có gì để vượt Band 7.0?',
+      qEn: 'What MUST a "Discuss both views and give your own opinion" essay include for Band 7+?',
+      opts: ['Chỉ phân tích sâu bên mình thích', 'Phân tích công bằng CẢ 2 quan điểm + nêu rõ quan điểm cá nhân', 'Viết kết luận trung lập không chọn bên nào'],
+      optsEn: ['Argue only the side you prefer', 'Cover BOTH views fairly AND clearly give your own stance', 'End neutrally with no personal opinion'],
+      a: 1,
+      why: 'Thiếu 1 trong 3 yếu tố (View A / View B / Your opinion) sẽ bị trừ thẳng Task Response!',
+      whyEn: 'Leaving out View A, View B, or your own clear stance directly penalizes Task Response.'
+    },
+    M34: {
+      q: 'Với đề Two-Part Question (Causes + Solutions / 2 câu hỏi), cần chia bố cục thế nào?',
+      qEn: 'How should you balance a Two-Part / Problem-Solution essay?',
+      opts: ['Trả lời cả 2 câu hỏi cân đối (vd: Body 1 = Causes, Body 2 = Solutions)', 'Dồn cả bài 250 từ chỉ viết về nguyên nhân', 'Trả lời câu hỏi 2 chỉ bằng 1 câu ở Conclusion'],
+      optsEn: ['Answer both parts evenly (Body 1 = Causes, Body 2 = Solutions)', 'Spend all 250 words only on causes', 'Answer part 2 in just one line of the Conclusion'],
+      a: 0,
+      why: 'Mỗi phần đề hỏi phải được triển khai đầy đủ — lướt qua 1 câu hỏi sẽ kẹt ở TA Band 5–6.',
+      whyEn: 'Both questions need full development — under-answering either caps TR at Band 5–6.'
+    },
+    M36: {
+      q: 'Độ dài vàng cho mỗi câu trả lời Speaking Part 1 để tự nhiên và đủ ý?',
+      qEn: 'What is the ideal length for a natural, high-scoring Speaking Part 1 answer?',
+      opts: ['Trả lời đúng 1 từ "Yes / No"', '2–4 câu tự nhiên (Trả lời thẳng → Lý do → Ví dụ nhỏ)', 'Nói liền mạch 2 phút như bài thuyết trình'],
+      optsEn: ['One-word "Yes / No"', '2–4 natural sentences (Answer → Reason → Mini example)', 'A 2-minute memorized monologue'],
+      a: 1,
+      why: 'Nói quá ngắn bị cụt, nói quá dài dễ bị giám khảo ngắt lời. Công thức 2–4 câu là hoàn hảo nhất!',
+      whyEn: 'One-word answers starve your score; 2–4 sentences keep Part 1 natural and well-developed.'
+    },
+    M38: {
+      q: 'Điểm khác biệt lớn nhất giúp bạn ghi điểm ở Speaking Part 3 so với Part 1?',
+      qEn: 'What separates a strong Speaking Part 3 answer from Part 1?',
+      opts: ['Chỉ kể chuyện cá nhân của bản thân', 'Mở rộng sang góc nhìn xã hội: so sánh xưa–nay hoặc cân nhắc 2 mặt', 'Nói thật nhanh không nghỉ hơi'],
+      optsEn: ['Focus only on personal stories', 'Zoom out to society: compare past vs now or weigh both sides', 'Speak as fast as possible with no pauses'],
+      a: 1,
+      why: 'Part 3 kiểm tra tư duy phản biện & ngôn ngữ thảo luận xã hội — không chỉ trả lời "tôi thích...".',
+      whyEn: 'Part 3 tests abstract, society-level discussion rather than simple personal preferences.'
+    },
+    M39: {
+      q: 'Cách dùng Idioms hiệu quả nhất để đạt Lexical Resource Band 8.0 trong Speaking?',
+      qEn: 'How should you use idioms for Band 8.0 Speaking Lexical Resource?',
+      opts: ['Nhồi 5–6 thành ngữ sáo rỗng vào mọi câu', 'Dùng 1–2 cụm thật tự nhiên, đúng ngữ cảnh câu chuyện', 'Không dùng bất kỳ cụm diễn đạt tự nhiên nào'],
+      optsEn: ['Force 5–6 cliché idioms into every answer', 'Drop 1–2 idiomatic phrases naturally in context', 'Avoid all idiomatic language'],
+      a: 1,
+      why: 'Giám khảo chấm độ chính xác & tự nhiên — dùng sai ngữ cảnh còn bị trừ điểm nặng hơn không dùng!',
+      whyEn: 'Examiners reward natural precision — misused idioms hurt more than skipping them.'
+    },
+    M41: {
+      q: 'Khi tự làm Full Mock Test 2 (M41) để đo đúng thực lực phòng thi, nguyên tắc số 1 là?',
+      qEn: 'What is rule #1 when taking Full Mock Test 2 (M41) at home?',
+      opts: ['Nghe lại đoạn nào khó 3 lần', 'Bấm giờ liền mạch đúng thực tế — Listening KHÔNG dừng/tua lại', 'Mở từ điển tra từ khó ở Reading'],
+      optsEn: ['Replay tricky Listening sections 3 times', 'Strict exam timing — NO pausing or rewinding Listening', 'Use a dictionary during Reading'],
+      a: 1,
+      why: 'Làm đúng điều kiện thi thật (và nhớ CDI chỉ có 2 phút rà Listening) mới phản ánh đúng Band thật!',
+      whyEn: 'Only realistic exam timing (plus the 2-minute CDI review) reflects your true Band score.'
+    },
+    M42: {
+      q: 'Việc quan trọng nhất cần làm ngay sáng ngày thi IELTS?',
+      qEn: 'What is the smartest step to take on the morning of your IELTS exam?',
+      opts: ['Thức khuya cày 5 đề mới sát giờ thi', 'Mang đúng giấy tờ tùy thân + khởi động nói/nghe nhẹ 10 phút', 'Học thuộc lòng 10 bài luận mẫu mới'],
+      optsEn: ['Pull an all-nighter doing 5 new mocks', 'Bring matching valid ID + do a light 10-min English warm-up', 'Memorize 10 brand-new essays'],
+      a: 1,
+      why: 'Ngủ đủ giấc + đúng giấy tờ + 10 phút làm nóng tiếng Anh giúp não tỉnh táo và tự tin bước vào phòng thi!',
+      whyEn: 'Good rest, matching ID, and a light 10-minute warm-up put your brain in peak exam state.'
     }
   }
 };

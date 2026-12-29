@@ -1425,6 +1425,148 @@
     });
   }
 
+  function renderLessonVisual(modId) {
+    if (modId === 'M09') {
+      return `<div class="lesson-visual-box">
+        <svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Listening Map Example">
+          <rect width="640" height="270" rx="16" fill="#F2FBF6"/>
+          <!-- Roads -->
+          <rect x="292" y="18" width="44" height="234" fill="#E5E7EB"/>
+          <rect x="44" y="124" width="552" height="38" fill="#E5E7EB"/>
+          <line x1="314" y1="22" x2="314" y2="248" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="10,8"/>
+          <line x1="48" y1="143" x2="592" y2="143" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="10,8"/>
+          <!-- Compass -->
+          <g transform="translate(592,42)">
+            <circle r="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+            <polygon points="0,-16 5,0 0,-3 -5,0" fill="#F27457"/>
+            <text y="-18" text-anchor="middle" font-size="9" font-weight="900" fill="#B84228">N</text>
+            <text y="22" text-anchor="middle" font-size="8" font-weight="800" fill="#64748B">S</text>
+            <text x="17" y="3" text-anchor="middle" font-size="8" font-weight="800" fill="#64748B">E</text>
+            <text x="-17" y="3" text-anchor="middle" font-size="8" font-weight="800" fill="#64748B">W</text>
+          </g>
+          <!-- Library -->
+          <rect x="74" y="178" width="180" height="62" rx="12" fill="#DCEEFF" stroke="#3B9EFF" stroke-width="2"/>
+          <text x="164" y="205" text-anchor="middle" font-size="14" font-weight="900" fill="#1968B5">📚 Library</text>
+          <text x="164" y="223" text-anchor="middle" font-size="10.5" font-weight="700" fill="#3B6E9C">go straight past</text>
+          <!-- Central Lake -->
+          <ellipse cx="470" cy="70" rx="88" ry="38" fill="#B8E0FF" stroke="#3B9EFF" stroke-width="2"/>
+          <text x="470" y="74" text-anchor="middle" font-size="13.5" font-weight="900" fill="#1968B5">💧 Central Lake</text>
+          <!-- Café (Target) -->
+          <rect x="378" y="176" width="164" height="62" rx="12" fill="#FFE6C7" stroke="#F27457" stroke-width="2.5"/>
+          <text x="460" y="203" text-anchor="middle" font-size="14" font-weight="900" fill="#B84228">☕ Café (Answer!)</text>
+          <text x="460" y="222" text-anchor="middle" font-size="10.5" font-weight="800" fill="#9A341E">opposite the lake</text>
+          <!-- Sports Hall -->
+          <rect x="74" y="34" width="180" height="68" rx="12" fill="#E9E0FF" stroke="#8B5CF6" stroke-width="2"/>
+          <text x="164" y="64" text-anchor="middle" font-size="13.5" font-weight="900" fill="#5D33C5">🏟️ Sports Hall</text>
+          <text x="164" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#6D48D4">north-west corner</text>
+          <!-- Route arrow -->
+          <defs><marker id="m09Arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#F27457"/></marker></defs>
+          <path d="M314,242 L314,143 L452,143 L452,172" fill="none" stroke="#F27457" stroke-width="4" stroke-dasharray="8,5" marker-end="url(#m09Arr)"/>
+          <rect x="256" y="242" width="116" height="22" rx="11" fill="#252836"/>
+          <text x="314" y="257" text-anchor="middle" font-size="10.5" font-weight="800" fill="#FFFFFF">▲ South Entrance</text>
+          <rect x="334" y="109" width="106" height="20" rx="10" fill="#F27457"/>
+          <text x="387" y="123" text-anchor="middle" font-size="10" font-weight="800" fill="#FFFFFF">take the first right</text>
+        </svg>
+        <div class="lesson-visual-cap">🗺️ Minh họa trực quan bẫy định hướng Listening Part 2 · Trace compass + landmarks step by step!</div>
+      </div>`;
+    }
+    if (modId === 'M17') {
+      return `<div class="lesson-visual-box">
+        <svg viewBox="0 0 640 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Reading Wind Turbine Diagram">
+          <rect width="640" height="250" rx="16" fill="#F0F7FF"/>
+          <!-- Ground -->
+          <rect x="0" y="198" width="640" height="52" rx="0" fill="#D9F5E3"/>
+          <line x1="0" y1="198" x2="640" y2="198" stroke="#2EC27E" stroke-width="2.5"/>
+          <!-- Wind arrows -->
+          <path d="M52,72 L138,72 M38,98 L128,98 M60,124 L138,124" stroke="#3B9EFF" stroke-width="3" stroke-linecap="round"/>
+          <polygon points="138,67 148,72 138,77" fill="#3B9EFF"/>
+          <polygon points="128,93 138,98 128,103" fill="#3B9EFF"/>
+          <polygon points="138,119 148,124 138,129" fill="#3B9EFF"/>
+          <text x="86" y="56" text-anchor="middle" font-size="12" font-weight="900" fill="#1968B5">💨 Wind</text>
+          <!-- Tower -->
+          <polygon points="244,198 256,88 274,88 286,198" fill="#E2E8F0" stroke="#475569" stroke-width="2"/>
+          <!-- Nacelle housing -->
+          <rect x="234" y="66" width="128" height="36" rx="10" fill="#FFFFFF" stroke="#334155" stroke-width="2.2"/>
+          <!-- Blades -->
+          <path d="M234,84 C210,32 195,24 198,84 Z" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+          <path d="M234,84 C205,132 212,162 238,96 Z" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+          <circle cx="234" cy="84" r="9" fill="#FFD966" stroke="#334155" stroke-width="2"/>
+          <!-- Gearbox & Generator inside nacelle -->
+          <rect x="256" y="74" width="34" height="20" rx="4" fill="#FFD966" stroke="#92400E" stroke-width="1.5"/>
+          <rect x="302" y="73" width="44" height="22" rx="4" fill="#A8E6CF" stroke="#166534" stroke-width="1.5"/>
+          <line x1="243" y1="84" x2="256" y2="84" stroke="#334155" stroke-width="3"/>
+          <line x1="290" y1="84" x2="302" y2="84" stroke="#334155" stroke-width="3"/>
+          <!-- Underground cable -->
+          <path d="M268,198 L268,224 L478,224" fill="none" stroke="#F27457" stroke-width="4" stroke-dasharray="7,5"/>
+          <rect x="480" y="206" width="120" height="34" rx="10" fill="#FFE6C7" stroke="#F27457" stroke-width="2"/>
+          <text x="540" y="227" text-anchor="middle" font-size="11.5" font-weight="900" fill="#B84228">⚡ Power Grid</text>
+          <!-- Callout badges -->
+          <g font-size="11" font-weight="800">
+            <line x1="198" y1="36" x2="150" y2="28" stroke="#64748B" stroke-width="1.5"/>
+            <rect x="36" y="14" width="142" height="28" rx="14" fill="#FFFFFF" stroke="#3B9EFF" stroke-width="1.6"/>
+            <text x="107" y="32" text-anchor="middle" fill="#1968B5">① Rotor Blades</text>
+            <line x1="273" y1="66" x2="306" y2="32" stroke="#64748B" stroke-width="1.5"/>
+            <rect x="278" y="14" width="146" height="28" rx="14" fill="#FFF8DC" stroke="#F5B041" stroke-width="1.6"/>
+            <text x="351" y="32" text-anchor="middle" fill="#7C5200">② Gearbox (speed)</text>
+            <line x1="346" y1="84" x2="438" y2="96" stroke="#64748B" stroke-width="1.5"/>
+            <rect x="438" y="80" width="176" height="32" rx="14" fill="#EAFBF2" stroke="#2EC27E" stroke-width="1.6"/>
+            <text x="526" y="100" text-anchor="middle" fill="#166534">③ Generator (electricity)</text>
+            <rect x="302" y="156" width="184" height="30" rx="14" fill="#FFF1EB" stroke="#F27457" stroke-width="1.6"/>
+            <text x="394" y="175" text-anchor="middle" fill="#B84228">④ Underground Cable</text>
+          </g>
+        </svg>
+        <div class="lesson-visual-cap">⚙️ Mẫu sơ đồ kỹ thuật Reading Diagram Labelling · Track arrows ① → ④ &amp; check word limits!</div>
+      </div>`;
+    }
+    if (modId === 'M23') {
+      return `<div class="lesson-visual-box">
+        <svg viewBox="0 0 640 278" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Task 1 Process and Map Visual">
+          <rect width="640" height="278" rx="16" fill="#FFFDF8"/>
+          <!-- Top: Man-made Process Flow -->
+          <rect x="16" y="14" width="608" height="104" rx="14" fill="#F0F7FF" stroke="#CBE4FF" stroke-width="1.5"/>
+          <text x="32" y="36" font-size="12" font-weight="900" fill="#1968B5">1. PROCESS (Man-Made → Passive Voice: is / are + V3)</text>
+          <g font-size="11" font-weight="800" text-anchor="middle">
+            <rect x="30" y="50" width="96" height="50" rx="12" fill="#FFFFFF" stroke="#3B9EFF" stroke-width="1.8"/>
+            <text x="78" y="72" fill="#1968B5">1. Beans</text><text x="78" y="88" fill="#64748B">are harvested</text>
+            <text x="137" y="80" font-size="16" fill="#F27457">→</text>
+            <rect x="148" y="50" width="96" height="50" rx="12" fill="#FFFFFF" stroke="#3B9EFF" stroke-width="1.8"/>
+            <text x="196" y="72" fill="#1968B5">2. Sorted</text><text x="196" y="88" fill="#64748B">&amp; dried</text>
+            <text x="255" y="80" font-size="16" fill="#F27457">→</text>
+            <rect x="266" y="50" width="96" height="50" rx="12" fill="#FFF8DC" stroke="#F5B041" stroke-width="1.8"/>
+            <text x="314" y="72" fill="#7C5200">3. Roasted</text><text x="314" y="88" fill="#64748B">at 200°C</text>
+            <text x="373" y="80" font-size="16" fill="#F27457">→</text>
+            <rect x="384" y="50" width="96" height="50" rx="12" fill="#EAFBF2" stroke="#2EC27E" stroke-width="1.8"/>
+            <text x="432" y="72" fill="#166534">4. Ground</text><text x="432" y="88" fill="#64748B">into powder</text>
+            <text x="491" y="80" font-size="16" fill="#F27457">→</text>
+            <rect x="502" y="50" width="106" height="50" rx="12" fill="#FFF1EB" stroke="#F27457" stroke-width="1.8"/>
+            <text x="555" y="72" fill="#B84228">5. Packaged</text><text x="555" y="88" fill="#64748B">&amp; shipped</text>
+          </g>
+          <!-- Bottom: Map Transformation -->
+          <rect x="16" y="132" width="608" height="132" rx="14" fill="#F3EEFF" stroke="#DDD0FF" stroke-width="1.5"/>
+          <text x="32" y="154" font-size="12" font-weight="900" fill="#5D33C5">2. MAP CHANGE (1995 → 2025: demolished · converted into · constructed)</text>
+          <!-- Before 1995 -->
+          <rect x="34" y="166" width="236" height="84" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+          <text x="152" y="183" text-anchor="middle" font-size="11" font-weight="900" fill="#64748B">1995 (BEFORE)</text>
+          <rect x="46" y="191" width="96" height="46" rx="8" fill="#FEF3C7" stroke="#F5B041"/>
+          <text x="94" y="218" text-anchor="middle" font-size="11" font-weight="800" fill="#7C5200">🌾 Farmland</text>
+          <rect x="156" y="191" width="102" height="46" rx="8" fill="#E2E8F0" stroke="#64748B"/>
+          <text x="207" y="218" text-anchor="middle" font-size="11" font-weight="800" fill="#334155">🏭 Old Factory</text>
+          <!-- Arrow -->
+          <text x="320" y="214" text-anchor="middle" font-size="24" font-weight="900" fill="#8B5CF6">⇒</text>
+          <!-- After 2025 -->
+          <rect x="370" y="166" width="236" height="84" rx="12" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+          <text x="488" y="183" text-anchor="middle" font-size="11" font-weight="900" fill="#5D33C5">2025 (AFTER)</text>
+          <rect x="382" y="191" width="96" height="46" rx="8" fill="#DCEEFF" stroke="#3B9EFF"/>
+          <text x="430" y="218" text-anchor="middle" font-size="11" font-weight="800" fill="#1968B5">🏠 Housing</text>
+          <rect x="492" y="191" width="102" height="46" rx="8" fill="#D9F5E3" stroke="#2EC27E"/>
+          <text x="543" y="218" text-anchor="middle" font-size="11" font-weight="800" fill="#166534">🌳 Green Park</text>
+        </svg>
+        <div class="lesson-visual-cap">🔄 Khung trực quan Task 1 Process &amp; Maps · Passive Voice &amp; Transformation Verbs!</div>
+      </div>`;
+    }
+    return '';
+  }
+
   function renderModuleView(modId, volId, fullMd, cards, ansMd) {
     const root = document.getElementById('appRoot');
     const meta = MOD_META[modId] || { short: modId, art: 'book', tint: 'tint-sky', mins: '' };
@@ -1480,6 +1622,7 @@
               <button class="cta-pill" id="stepUnlockBtn" type="button">👑 Mở khóa PRO ngay</button>
             </div>
           ` : `
+            ${(state.stepIdx === Math.min(1, total - 1) || state.fullMode) ? renderLessonVisual(modId) : ''}
             <div class="cozy-md">${renderMd(state.fullMode ? fullMd : cur.raw, !state.fullMode)}</div>
             ${showQc ? `<div class="quick-check-box" id="quickCheckBox"></div>` : ''}
           `}
