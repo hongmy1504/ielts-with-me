@@ -2,6 +2,7 @@
   'use strict';
 
   const STATE_KEY = 'ielts_with_me_2026_v3';
+  const PAYWALL_ENABLED = (window.IELTS_PRO_CONFIG ? window.IELTS_PRO_CONFIG.paywallEnabled !== false : true);
   const saved = (() => {
     try { return JSON.parse(localStorage.getItem(STATE_KEY) || '{}'); } catch (e) { return {}; }
   })();
@@ -33,7 +34,7 @@
     streak: saved.streak || 1,
     lastActiveDay: saved.lastActiveDay || '',
     bestMatch: saved.bestMatch || 0,
-    isPro: !!saved.isPro,
+    isPro: !PAYWALL_ENABLED ? true : !!saved.isPro,
     proCode: saved.proCode || '',
     proPlanId: saved.proPlanId || '1y',
     proOrderRef: saved.proOrderRef || ('IELTS' + Math.floor(1000 + Math.random() * 9000)),
@@ -89,7 +90,7 @@
         streak: state.streak,
         lastActiveDay: state.lastActiveDay,
         bestMatch: state.bestMatch,
-        isPro: state.isPro,
+        isPro: PAYWALL_ENABLED ? state.isPro : !!saved.isPro,
         proCode: state.proCode,
         proOrderRef: state.proOrderRef,
         doneChecks: state.doneChecks,
@@ -669,7 +670,7 @@
     const proTxt = document.getElementById('proPillText');
     if (proBtn && proTxt) {
       proBtn.classList.toggle('unlocked', state.isPro);
-      proTxt.textContent = state.isPro ? 'PRO ✓' : 'Nâng cấp · PRO';
+      proTxt.textContent = state.isPro ? (PAYWALL_ENABLED ? 'PRO ✓' : 'FULL 100% ✓') : 'Nâng cấp · PRO';
     }
   }
   function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
@@ -2144,14 +2145,18 @@
     const plans = proCfg.plans || [];
 
     if (state.isPro) {
-      titleEl.textContent = '👑 Bạn đang ở chế độ PRO · Full 100% Access';
+      titleEl.textContent = PAYWALL_ENABLED
+        ? '👑 Bạn đang ở chế độ PRO · Full 100% Access'
+        : '🔓 Chế độ mở toàn bộ 100% để test · Test Mode';
       bodyEl.innerHTML = `
         <div class="scan-ok" style="text-align:center;margin-bottom:14px">
-          🎉 Đã mở khóa trọn bộ 42 Modules, 25 Task 1, 53 Task 2, 398 từ SRS, 25 Cue Cards, 20 Audio Scripts, 10 Hot 2026 &amp; 2 Full Mock Tests!
-          ${state.proCode ? `<div style="margin-top:4px;font-size:12.5px">Mã đã kích hoạt / Code: <strong>${esc(state.proCode)}</strong></div>` : ''}
+          ${PAYWALL_ENABLED
+            ? '🎉 Đã mở khóa trọn bộ 42 Modules, 25 Task 1, 53 Task 2, 398 từ SRS, 25 Cue Cards, 20 Audio Scripts, 10 Hot 2026 &amp; 2 Full Mock Tests!'
+            : '✅ Web đang mở 100% không khóa để bạn test thoải mái mọi bài học, mini-game, audio &amp; phiếu tự chấm!<span class="en-sub">Test mode active: all 42 modules, games, samples &amp; auto-graders are unlocked.</span>'}
+          ${PAYWALL_ENABLED && state.proCode ? `<div style="margin-top:4px;font-size:12.5px">Mã đã kích hoạt / Code: <strong>${esc(state.proCode)}</strong></div>` : ''}
         </div>
         <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap">
-          <button type="button" class="pill-btn dark" id="proBackFreeBtn">👀 Chế độ Free 35% · Preview Free</button>
+          <button type="button" class="pill-btn dark" id="proBackFreeBtn">👀 Xem thử bảng giá &amp; Free 35%</button>
           <button type="button" class="cta-pill sm" id="proDoneCloseBtn">Tiếp tục học · Continue →</button>
         </div>
       `;

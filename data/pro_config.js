@@ -6,6 +6,9 @@
    Netlify Functions + SePay/PayOS để khóa cứng chống F12 hoàn toàn.
    ===================================================================== */
 window.IELTS_PRO_CONFIG = {
+  // 0. Công tắc khóa 65%: false = Mở 100% để test web; đổi thành true khi bắt đầu khóa để bán
+  paywallEnabled: false,
+
   // 1. Thông tin ngân hàng VietQR (hãy thay bằng STK thật của bạn trước khi deploy!)
   bank: {
     bankId: 'VCB',                  // Mã NH VietQR: VCB, MB, TCB, ACB, BIDV, VPB, TPB, ICB...
