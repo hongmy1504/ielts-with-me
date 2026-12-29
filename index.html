@@ -19,23 +19,31 @@
     </div>
 
     <div class="ft-right">
-      <button id="cheatOpenBtn" class="pill-btn cheat-pill" type="button" title="Phao cứu sinh 30s · 30s Cheat-Sheet">
-        <span>⚡</span> <span class="hide-xs">Phao 30s · Cheat</span>
-      </button>
-      <button id="remindOpenBtn" class="pill-btn remind-pill" type="button" title="Nhắc học hàng ngày · Daily Reminder">
-        <span>⏰</span> <span class="hide-xs">Nhắc học · Remind</span>
-      </button>
-      <button id="sfxBtn" class="circle-btn" type="button" title="Bật/tắt âm thanh vui tai" aria-label="Âm thanh">🔔</button>
-      <button id="searchOpenBtn" class="circle-btn" type="button" title="Tìm kiếm nhanh" aria-label="Tìm kiếm">
+      <button id="searchOpenBtn" class="circle-btn" type="button" title="Tìm kiếm nhanh · Quick Search" aria-label="Tìm kiếm">
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/></svg>
       </button>
 
+      <button id="overallPill" class="pill-btn star-pill" type="button" title="Streak, XP &amp; Nhiệm vụ ngày">
+        <span>🔥</span> <span id="streakNum">1</span>
+        <span class="pill-sep">·</span>
+        <span>⚡</span> <span id="xpNum">0</span>
+        <span class="pill-sep hide-xs">·</span>
+        <span class="hide-xs">⭐ <span id="progressCount">0/42</span></span>
+      </button>
+
+      <button id="proPillBtn" class="pill-btn pro-pill hidden" type="button" title="Mở khóa gói PRO · Unlock PRO">
+        <span>👑</span> <span id="proPillText">PRO</span>
+      </button>
+
       <div class="tts-wrap">
-        <button id="ttsPopBtn" class="pill-btn tts-pill" type="button" title="Chỉnh giọng đọc tiếng Anh">
-          <span id="ttsFlag">🇬🇧</span>
-          <span id="ttsSpeedLbl">1.0×</span>
-        </button>
-        <div id="ttsPopover" class="popover hidden">
+        <button id="utilPopBtn" class="circle-btn" type="button" title="Tiện ích · Menu (Phao 30s, Nhắc học, TTS, PRO)" aria-label="Tiện ích">⚙️</button>
+        <div id="utilPopover" class="popover util-popover hidden">
+          <div class="pop-title">Tiện ích · Quick Tools</div>
+          <button id="cheatOpenBtn" class="util-btn" type="button"><span>⚡ Phao 30s · Cheat-Sheet</span><span>›</span></button>
+          <button id="remindOpenBtn" class="util-btn" type="button"><span>⏰ Nhắc học · Daily Reminder</span><span>›</span></button>
+          <button id="sfxBtn" class="util-btn" type="button"><span>🔔 Âm thanh · Sound SFX</span><span id="sfxState">ON</span></button>
+          <button id="proMenuBtn" class="util-btn" type="button"><span>👑 Gói PRO · Test Mode</span><span id="proMenuState">100%</span></button>
+          <div class="util-sep"></div>
           <div class="pop-title">Giọng đọc · English TTS Voice</div>
           <label class="pop-row">
             <span>Giọng / Accent</span>
@@ -56,18 +64,6 @@
           </label>
         </div>
       </div>
-
-      <button id="proPillBtn" class="pill-btn pro-pill" type="button" title="Mở khóa gói PRO · Unlock PRO">
-        <span>👑</span> <span id="proPillText">Nâng cấp · PRO</span>
-      </button>
-
-      <button id="overallPill" class="pill-btn star-pill" type="button" title="Streak, XP và Tiến độ">
-        <span>🔥</span> <span id="streakNum">1</span>
-        <span class="pill-sep">·</span>
-        <span>⚡</span> <span id="xpNum">0</span>
-        <span class="pill-sep hide-xs">·</span>
-        <span class="hide-xs">⭐ <span id="progressCount">0/42</span></span>
-      </button>
     </div>
   </header>
 

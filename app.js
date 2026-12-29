@@ -74,7 +74,8 @@
     preStep: 0,
     cheatTab: 't1',
     recUrl: null,
-    recBusy: false
+    recBusy: false,
+    missionsOpen: false
   };
 
   function persist() {
@@ -326,16 +327,12 @@
   };
 
   const SHELVES = [
-    { id: 'START', label: 'Start · Bắt đầu', emoji: '👋', cap: 'Nhanh gọn, vui tai, đủ kiến thức — mở là muốn học ngay!', capEn: 'Fast, lively, and packed with essential Band 1–9 tools.' },
-    { id: 'ARCADE', label: 'Chơi 60s · Play', emoji: '🎮', cls: 'game-pill', cap: '4 mini-game gây nghiện giúp nhớ từ & né bẫy cực nhanh!', capEn: '4 addictive 60-second games to lock in vocab & dodge traps.' },
-    { id: 'HOT', label: 'Hot 2026', emoji: '🔥', cls: 'hot-pill', cap: '10 chủ đề xu hướng mới nhất & luật thi IELTS 2026!', capEn: '10 trending forecast topics & 2026 exam updates.' },
-    { id: 'Vol_0', label: 'Nền tảng · Basics', emoji: '⭐', cap: 'Làm quen kỳ thi & chặn lỗi Vietlish · 6 bài ngắn', capEn: 'Master exam format, scoring & Vietlish traps · 6 modules' },
-    { id: 'Vol_1', label: 'Listening · Nghe', emoji: '🎧', cap: 'Bắt trọn bẫy Distractor & Parts 1–4 · 6 bài', capEn: 'Beat distractors & conquer Parts 1–4 · 6 modules' },
-    { id: 'Vol_2', label: 'Reading · Đọc', emoji: '📖', cap: 'Academic + bổ sung GT Reading · 7 bài', capEn: 'Academic + General Training supplements · 7 modules' },
-    { id: 'Vol_3', label: 'Task 1 · Biểu đồ', emoji: '📊', cap: 'Biểu đồ, Map, Process, Thư GT & 25 bài mẫu · 7 bài', capEn: 'Charts, Maps, Process, GT Letters & 25 models · 7 modules' },
-    { id: 'Vol_4', label: 'Task 2 · Bài luận', emoji: '✍️', cap: '300 collocations & trọn bộ 53 bài luận · 8 bài', capEn: '300 collocations & 53 bilingual essays · 8 modules' },
-    { id: 'Vol_5', label: 'Speaking · Nói', emoji: '🎙️', cap: '90 Q&A Part 1, 25 Cue Cards & Part 3 · 5 bài', capEn: '90 Part 1 Q&As, 25 Cue Cards & Part 3 · 5 modules' },
-    { id: 'Vol_6', label: 'Mocks · Đề thi', emoji: '🏆', cap: '2 đề Full Mock & Checklist ngày thi · 3 bài', capEn: '2 Full Mock Tests & Exam Day Checklist · 3 modules' }
+    { id: 'START', label: 'Start', emoji: '👋', cap: 'Nhanh gọn, mát mắt · Fast, calm & complete IELTS 2026' },
+    { id: 'ARCADE', label: 'Chơi 60s', emoji: '🎮', cls: 'game-pill', cap: '4 mini-game 60 giây · 60-Second IELTS Arcade' },
+    { id: 'HOT', label: 'Hot 2026', emoji: '🔥', cls: 'hot-pill', cap: '10 chủ đề mới & luật thi · 2026 Forecast & Updates' },
+    { id: 'LR', label: 'Nghe & Đọc', emoji: '🎧', cap: 'Listening (Vol 1) & Reading (Vol 2) · 13 modules' },
+    { id: 'WR', label: 'Viết T1–T2', emoji: '✍️', cap: 'Task 1 Charts/Maps (Vol 3) & Task 2 Essays (Vol 4) · 15 modules' },
+    { id: 'SM', label: 'Nói & Mock', emoji: '🎙️', cap: 'Speaking (Vol 5) & Full Mock Tests (Vol 6) · 8 modules' }
   ];
 
   const TOOLS = [
@@ -659,18 +656,16 @@
     document.getElementById('streakNum').textContent = state.streak || 1;
     document.getElementById('xpNum').textContent = state.xp || 0;
     document.getElementById('homeBtn').classList.toggle('hidden', state.view === 'home');
-    const sfxBtn = document.getElementById('sfxBtn');
-    sfxBtn.textContent = state.sfxOn ? '🔔' : '🔕';
-    sfxBtn.classList.toggle('muted', !state.sfxOn);
-    const eng = document.getElementById('ttsEngine')?.value || 'online-uk';
-    document.getElementById('ttsFlag').textContent = eng === 'online-us' ? '🇺🇸' : eng === 'online-au' ? '🇦🇺' : eng === 'device' ? '💻' : '🇬🇧';
-    const r = document.getElementById('ttsRate')?.value || '1';
-    document.getElementById('ttsSpeedLbl').textContent = (r === '1' ? '1.0' : r) + '×';
+    const sfxState = document.getElementById('sfxState');
+    if (sfxState) sfxState.textContent = state.sfxOn ? 'ON' : 'OFF';
+    const proMenuState = document.getElementById('proMenuState');
+    if (proMenuState) proMenuState.textContent = state.isPro ? (PAYWALL_ENABLED ? 'PRO ✓' : '100%') : 'FREE';
     const proBtn = document.getElementById('proPillBtn');
     const proTxt = document.getElementById('proPillText');
     if (proBtn && proTxt) {
+      proBtn.classList.toggle('hidden', !PAYWALL_ENABLED || state.isPro);
       proBtn.classList.toggle('unlocked', state.isPro);
-      proTxt.textContent = state.isPro ? (PAYWALL_ENABLED ? 'PRO ✓' : 'FULL 100% ✓') : 'Nâng cấp · PRO';
+      proTxt.textContent = state.isPro ? 'PRO ✓' : 'Nâng cấp · PRO';
     }
   }
   function openModal(id) { document.getElementById(id).classList.remove('hidden'); }
@@ -746,11 +741,50 @@
           <div class="cute-grid">${starters.map(renderModCard).join('')}</div>
         </section>
       `;
+    } else if (state.shelf === 'LR') {
+      const lMods = catalog.modules.filter(m => m.volId === 'Vol_1');
+      const rMods = catalog.modules.filter(m => m.volId === 'Vol_2');
+      bodyHtml = `
+        <section class="shelf-section">
+          <h2 class="shelf-heading">🎧 Listening · Nghe <small>· ${lMods.length} modules</small></h2>
+          <div class="cute-grid">${lMods.map(renderModCard).join('')}</div>
+        </section>
+        <section class="shelf-section">
+          <h2 class="shelf-heading">📖 Reading · Đọc <small>· ${rMods.length} modules</small></h2>
+          <div class="cute-grid">${rMods.map(renderModCard).join('')}</div>
+        </section>
+      `;
+    } else if (state.shelf === 'WR') {
+      const t1Mods = catalog.modules.filter(m => m.volId === 'Vol_3');
+      const t2Mods = catalog.modules.filter(m => m.volId === 'Vol_4');
+      bodyHtml = `
+        <section class="shelf-section">
+          <h2 class="shelf-heading">📊 Writing Task 1 · Biểu đồ <small>· ${t1Mods.length} modules</small></h2>
+          <div class="cute-grid">${t1Mods.map(renderModCard).join('')}</div>
+        </section>
+        <section class="shelf-section">
+          <h2 class="shelf-heading">✍️ Writing Task 2 · Bài luận <small>· ${t2Mods.length} modules</small></h2>
+          <div class="cute-grid">${t2Mods.map(renderModCard).join('')}</div>
+        </section>
+      `;
+    } else if (state.shelf === 'SM') {
+      const sMods = catalog.modules.filter(m => m.volId === 'Vol_5');
+      const mMods = catalog.modules.filter(m => m.volId === 'Vol_6');
+      bodyHtml = `
+        <section class="shelf-section">
+          <h2 class="shelf-heading">🎙️ Speaking · Nói <small>· ${sMods.length} modules</small></h2>
+          <div class="cute-grid">${sMods.map(renderModCard).join('')}</div>
+        </section>
+        <section class="shelf-section">
+          <h2 class="shelf-heading">🏆 Full Mocks · Đề thi <small>· ${mMods.length} modules</small></h2>
+          <div class="cute-grid">${mMods.map(renderModCard).join('')}</div>
+        </section>
+      `;
     } else {
       const mods = catalog.modules.filter(m => m.volId === state.shelf);
       bodyHtml = `
         <section class="shelf-section">
-          <h2 class="shelf-heading">${curShelf.emoji} ${esc(curShelf.label)} <small>· ${mods.length} bài học</small></h2>
+          <h2 class="shelf-heading">${curShelf.emoji} ${esc(curShelf.label)} <small>· ${mods.length} modules</small></h2>
           <div class="cute-grid">${mods.map(renderModCard).join('')}</div>
         </section>
       `;
@@ -763,36 +797,40 @@
           <div class="hero-mascot">${renderCuteArt('pencil')}</div>
           <h1>IELTS With Me</h1>
         </div>
-        <p class="hero-sub">Học siêu nhanh · Chơi siêu vui · Đủ kiến thức 2026<span class="hero-sub-en">Learn Fast · Play Smart · Complete 2026 IELTS Companion</span></p>
+        <p class="hero-sub">Học nhanh · Chơi vui · Chuẩn 2026 <span class="en-inline">· Fast &amp; Fun IELTS</span></p>
 
-        <div class="daily-strip">
-          <div class="nudge-card">
-            <div class="nudge-avatar">${renderCuteArt('bulb')}</div>
-            <div class="nudge-bubble">
-              <span class="nudge-lvl">${getLevelTitle()} · 🔥 Streak ${state.streak} ngày</span>
-              <p class="nudge-text">${esc(getCurrentNudge())}<span class="nudge-en">${esc(getCurrentNudgeEn())}</span></p>
-              <div class="nudge-actions">
-                <button type="button" class="mini-link" id="nextNudgeBtn">Đổi câu nhắc · Next 💬</button>
+        <div class="daily-bar-mini">
+          <button type="button" class="dbm-left" id="nextNudgeBtn" title="Chạm để đổi câu nhắc · Tap for next tip">
+            <span class="dbm-bulb">💡</span>
+            <span class="dbm-text">${esc(getCurrentNudge())}</span>
+          </button>
+          <button type="button" class="dbm-toggle" id="toggleMissionsBtn">🎯 Nhiệm vụ ${doneDaily}/3 ${state.missionsOpen ? '▴' : '▾'}</button>
+        </div>
+
+        ${state.missionsOpen ? `
+          <div class="missions-drawer">
+            <div class="missions-card">
+              <div class="missions-head">
+                <span>${getLevelTitle()} · 🔥 Streak ${state.streak} ngày</span>
+                <span class="xp-tag">Bonus +100 XP</span>
+              </div>
+              <p class="nudge-en" style="margin:0 0 8px">${esc(getCurrentNudgeEn())}</p>
+              <button type="button" class="mission-item ${state.daily.game ? 'done' : ''}" data-mgo="arcade">
+                <span>${state.daily.game ? '✅' : '⚡'} Chơi 1 ván Mini-Game · Play 1 Game</span><span class="m-xp">+25 XP</span>
+              </button>
+              <button type="button" class="mission-item ${state.daily.vocab ? 'done' : ''}" data-mgo="vocab">
+                <span>${state.daily.vocab ? '✅' : '🧠'} Ôn thẻ từ vựng SRS · Review Vocab</span><span class="m-xp">+10 XP</span>
+              </button>
+              <button type="button" class="mission-item ${state.daily.hot ? 'done' : ''}" data-mgo="hot">
+                <span>${state.daily.hot ? '✅' : '🔥'} Đọc 1 chủ đề Hot 2026 · Read Topic</span><span class="m-xp">+20 XP</span>
+              </button>
+              <div class="nudge-actions" style="margin-top:8px">
+                <button type="button" class="mini-link" id="nextNudgeDrawerBtn">Đổi câu nhắc · Next 💬</button>
                 <button type="button" class="mini-link" id="quickRemindBtn">Đặt giờ nhắc · Remind ⏰</button>
               </div>
             </div>
           </div>
-          <div class="missions-card">
-            <div class="missions-head">
-              <span>🎯 Nhiệm vụ hôm nay · Daily (${doneDaily}/3)</span>
-              <span class="xp-tag">Bonus +100 XP</span>
-            </div>
-            <button type="button" class="mission-item ${state.daily.game ? 'done' : ''}" data-mgo="arcade">
-              <span>${state.daily.game ? '✅' : '⚡'} Chơi 1 ván Mini-Game · Play 1 Game</span><span class="m-xp">+25 XP</span>
-            </button>
-            <button type="button" class="mission-item ${state.daily.vocab ? 'done' : ''}" data-mgo="vocab">
-              <span>${state.daily.vocab ? '✅' : '🧠'} Ôn thẻ từ vựng SRS · Review Vocab</span><span class="m-xp">+10 XP</span>
-            </button>
-            <button type="button" class="mission-item ${state.daily.hot ? 'done' : ''}" data-mgo="hot">
-              <span>${state.daily.hot ? '✅' : '🔥'} Đọc 1 chủ đề Hot 2026 · Read Topic</span><span class="m-xp">+20 XP</span>
-            </button>
-          </div>
-        </div>
+        ` : ''}
 
         <div class="shelf-tabs" role="tablist">
           ${SHELVES.map(s => `
@@ -801,13 +839,17 @@
             </button>
           `).join('')}
         </div>
-        <div class="shelf-caption">${esc(curShelf.cap)}${curShelf.capEn ? `<span class="en-sub">${esc(curShelf.capEn)}</span>` : ''}</div>
+        <div class="shelf-caption">${esc(curShelf.cap)}</div>
       </section>
       ${bodyHtml}
     `;
 
     document.getElementById('nextNudgeBtn').onclick = () => { playSfx('pop'); state.nudgeIdx++; renderHome(); };
-    document.getElementById('quickRemindBtn').onclick = () => { playSfx('pop'); openReminderModal(); };
+    document.getElementById('toggleMissionsBtn').onclick = () => { playSfx('pop'); state.missionsOpen = !state.missionsOpen; renderHome(); };
+    const nnd = document.getElementById('nextNudgeDrawerBtn');
+    if (nnd) nnd.onclick = () => { playSfx('pop'); state.nudgeIdx++; renderHome(); };
+    const qr = document.getElementById('quickRemindBtn');
+    if (qr) qr.onclick = () => { playSfx('pop'); openReminderModal(); };
     root.querySelectorAll('[data-mgo]').forEach(b => { b.onclick = () => { playSfx('pop'); openTool(b.dataset.mgo); }; });
     root.querySelectorAll('[data-shelf]').forEach(b => { b.onclick = () => { playSfx('pop'); state.shelf = b.dataset.shelf; renderHome(); }; });
     root.querySelectorAll('[data-tool]').forEach(c => { c.onclick = () => { playSfx('pop'); openTool(c.dataset.tool); }; });
@@ -1777,7 +1819,7 @@
     document.getElementById('piNext').onclick = () => { state.preStep++; renderPreIelts(); };
     bindDots(root, (i) => { state.preStep = i; renderPreIelts(); });
     document.getElementById('piCta').onclick = () => {
-      if (isLast) { playSfx('win'); launchConfetti(); awardXp(30, 'Hoàn thành nền tảng 1.0→4.5!'); state.shelf = 'Vol_0'; renderHome(); }
+      if (isLast) { playSfx('win'); launchConfetti(); awardXp(30, 'Hoàn thành nền tảng 1.0→4.5!'); state.shelf = 'START'; renderHome(); }
       else { state.preStep++; renderPreIelts(); }
     };
   }
@@ -1804,7 +1846,7 @@
       </div></div>`;
       document.getElementById('retryDiag').onclick = () => { state.diagStep = 0; state.diagAnswers = {}; renderDiagnostic(); };
       document.getElementById('openFullDiag').onclick = () => { document.getElementById('answerModalTitle').textContent = '📄 Đề Diagnostic 45 phút & Đáp án'; document.getElementById('answerModalBody').innerHTML = renderMd(diagData.md, false) + '<hr>' + renderMd(diagData.answerMd, false); openModal('answerModal'); };
-      document.getElementById('goFoundBtn').onclick = () => { state.shelf = 'Vol_0'; renderHome(); };
+      document.getElementById('goFoundBtn').onclick = () => { state.shelf = 'START'; renderHome(); };
       return;
     }
     const q = qs[state.diagStep], picked = state.diagAnswers[state.diagStep], answered = picked !== undefined;
@@ -2501,13 +2543,20 @@
   }
 
   // Wire global events
+  const utilBtn = document.getElementById('utilPopBtn'), utilPop = document.getElementById('utilPopover');
   document.getElementById('homeBtn').onclick = () => { playSfx('pop'); renderHome(); };
-  document.getElementById('overallPill').onclick = () => { playSfx('pop'); state.shelf = 'START'; renderHome(); };
+  document.getElementById('overallPill').onclick = () => {
+    playSfx('pop');
+    state.missionsOpen = !state.missionsOpen;
+    if (state.view !== 'home') { state.shelf = 'START'; renderHome(); }
+    else { renderHome(); }
+  };
   document.getElementById('proPillBtn').onclick = () => { playSfx('pop'); openProModal(''); };
+  document.getElementById('proMenuBtn').onclick = () => { utilPop.classList.add('hidden'); playSfx('pop'); openProModal(''); };
   document.getElementById('proCloseBtn').onclick = () => closeModal('proModal');
-  document.getElementById('cheatOpenBtn').onclick = () => { playSfx('pop'); openCheatModal(); };
+  document.getElementById('cheatOpenBtn').onclick = () => { utilPop.classList.add('hidden'); playSfx('pop'); openCheatModal(); };
   document.getElementById('cheatCloseBtn').onclick = () => closeModal('cheatModal');
-  document.getElementById('remindOpenBtn').onclick = () => { playSfx('pop'); openReminderModal(); };
+  document.getElementById('remindOpenBtn').onclick = () => { utilPop.classList.add('hidden'); playSfx('pop'); openReminderModal(); };
   document.getElementById('remindCloseBtn').onclick = () => closeModal('remindModal');
   document.getElementById('sfxBtn').onclick = () => { state.sfxOn = !state.sfxOn; persist(); updateChrome(); if (state.sfxOn) playSfx('pop'); toast(state.sfxOn ? 'Đã bật âm thanh vui tai 🔔' : 'Đã tắt âm thanh'); };
   document.getElementById('rbPlayBtn').onclick = () => { document.getElementById('reminderBanner').classList.add('hidden'); state.arcadeGame = 'match'; openTool('arcade'); };
@@ -2518,17 +2567,16 @@
   document.getElementById('graderCloseBtn').onclick = () => closeModal('graderModal');
   searchInput.oninput = runSearch;
 
-  const ttsBtn = document.getElementById('ttsPopBtn'), ttsPop = document.getElementById('ttsPopover');
-  ttsBtn.onclick = (e) => { e.stopPropagation(); ttsPop.classList.toggle('hidden'); };
+  utilBtn.onclick = (e) => { e.stopPropagation(); utilPop.classList.toggle('hidden'); };
   document.getElementById('ttsEngine').onchange = updateChrome;
   document.getElementById('ttsRate').onchange = updateChrome;
   document.addEventListener('click', (e) => {
-    if (!e.target.closest('.tts-wrap')) ttsPop.classList.add('hidden');
+    if (!e.target.closest('.tts-wrap')) utilPop.classList.add('hidden');
     const jm = document.getElementById('jumpMenu'); if (jm && !e.target.closest('.jump-wrap')) jm.classList.add('hidden');
     if (e.target.classList.contains('modal-backdrop')) e.target.classList.add('hidden');
   });
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') { ['searchModal','answerModal','cheatModal','remindModal','graderModal','proModal'].forEach(closeModal); ttsPop.classList.add('hidden'); }
+    if (e.key === 'Escape') { ['searchModal','answerModal','cheatModal','remindModal','graderModal','proModal'].forEach(closeModal); utilPop.classList.add('hidden'); }
   });
 
   // Boot!
