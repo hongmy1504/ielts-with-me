@@ -230,22 +230,24 @@ button, input, select, textarea { font-family: var(--font); }
 .m-xp { font-size: 11px; font-weight: 900; color: var(--coral); white-space: nowrap; }
 .mission-item.done .m-xp { color: var(--mint-dark); }
 
-/* Centered Single-Row Pill Bar */
+/* Centered Bilingual Pill Bar (1 clean row on desktop, neat wrap on narrow screens) */
 .shelf-tabs {
-  display: flex; flex-wrap: nowrap; overflow-x: auto; justify-content: center; gap: 6px;
-  margin: 12px auto 4px; max-width: 1020px; padding: 4px 4px 8px;
-  scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 7px;
+  margin: 12px auto 6px; max-width: 960px; padding: 2px 4px 4px;
 }
-.shelf-tabs::-webkit-scrollbar { display: none; }
 .shelf-pill {
-  padding: 7px 11.5px; border-radius: 999px; flex-shrink: 0;
+  padding: 7px 13px; border-radius: 18px; flex-shrink: 0;
   border: 1.5px solid var(--border);
   background: var(--card); color: var(--ink);
   font-size: 12.5px; font-weight: 800;
-  display: inline-flex; align-items: center; gap: 5px;
+  display: inline-flex; align-items: center; gap: 7px;
   cursor: pointer; box-shadow: 0 3px 10px rgba(45, 36, 20, 0.05);
   transition: transform 0.14s ease, background 0.14s ease, color 0.14s ease;
 }
+.shelf-pill .pill-emo { font-size: 15px; line-height: 1; }
+.shelf-pill .pill-stack { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.18; text-align: left; }
+.shelf-pill .pill-vi { font-size: 12.5px; font-weight: 900; }
+.shelf-pill .pill-en { font-size: 10px; font-weight: 700; opacity: 0.72; }
 .shelf-pill:hover { transform: translateY(-2px); border-color: var(--border-strong); }
 .shelf-pill.hot-pill { background: var(--coral-soft); border-color: #FFD1C6; color: #C2452B; }
 .shelf-pill.game-pill { background: var(--lavender-soft); border-color: #DDD0FF; color: #5D33C5; }
@@ -253,10 +255,8 @@ button, input, select, textarea { font-family: var(--font); }
   background: var(--charcoal); color: #FFFFFF; border-color: var(--charcoal);
   box-shadow: 0 6px 16px rgba(37, 40, 54, 0.22);
 }
-.shelf-caption { text-align: center; font-size: 13px; color: var(--muted); font-weight: 700; margin: 2px 0 16px; }
-@media (max-width: 780px) {
-  .shelf-tabs { justify-content: flex-start; }
-}
+.shelf-pill.active .pill-en { opacity: 0.82; color: #E2E8F0; }
+.shelf-caption { text-align: center; font-size: 13px; color: var(--muted); font-weight: 700; margin: 2px 0 18px; }
 
 /* Shelves & Cute Cards */
 .shelf-section { margin-bottom: 28px; }

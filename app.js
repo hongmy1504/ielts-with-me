@@ -299,12 +299,12 @@
     M15: { short: 'Matching Headings', en: 'Matching Headings', art: 'book', tint: 'tint-butter', mins: '25p' },
     M16: { short: 'MCQ & Matching', en: 'Multiple Choice & Match', art: 'blocks', tint: 'tint-lav', mins: '25p' },
     M17: { short: 'Điền từ & Sơ đồ', en: 'Summary & Diagrams', art: 'gears', tint: 'tint-mint', mins: '25p' },
-    M18: { short: 'Full 3 Passages', en: 'Full 3-Passage Practice', art: 'rocket', tint: 'tint-sky', mins: '60p' },
+    M18: { short: 'Đề đọc 3 bài', en: 'Full 3-Passage Practice', art: 'rocket', tint: 'tint-sky', mins: '60p' },
     M19: { short: 'Reading GT Bổ sung', en: 'GT Reading Supplement', art: 'letter', tint: 'tint-lav', mins: '40p', gt: true },
     M20: { short: 'Khung 4 đoạn & Overview', en: '4-Para Frame & Overview', art: 'compass', tint: 'tint-sky', mins: '20p' },
     M21: { short: 'Biểu đồ Xu hướng', en: 'Trend Charts (Line/Bar)', art: 'chart', tint: 'tint-peach', mins: '25p' },
     M22: { short: 'Biểu đồ Tĩnh & Kết hợp', en: 'Static & Mixed Charts', art: 'pie', tint: 'tint-butter', mins: '25p' },
-    M23: { short: 'Process & Maps', en: 'Process & Map Reports', art: 'gears', tint: 'tint-mint', mins: '25p' },
+    M23: { short: 'Quy trình & Bản đồ', en: 'Process & Map Reports', art: 'gears', tint: 'tint-mint', mins: '25p' },
     M24: { short: 'Thư GT Bổ sung', en: 'GT Letter Supplement', art: 'letter', tint: 'tint-lav', mins: '30p', gt: true },
     M25: { short: 'Kho Mẫu 01–13', en: 'Task 1 Models 01–13', art: 'chart', tint: 'tint-sky', mins: '13 mẫu' },
     M26: { short: 'Kho Mẫu 14–25', en: 'Task 1 Models 14–25', art: 'pie', tint: 'tint-peach', mins: '12 mẫu' },
@@ -320,31 +320,31 @@
     M36: { short: 'Part 1: 30 Chủ đề', en: '30 Topics · 90 Q&As', art: 'chat', tint: 'tint-sky', mins: '90 Q&A' },
     M37: { short: 'Part 2: 25 Cue Cards', en: 'Story Recycling & 25 Cards', art: 'mic', tint: 'tint-lav', mins: '25 thẻ' },
     M38: { short: 'Part 3: 7 dạng câu', en: '7 Question Types · 21 Q&As', art: 'bulb', tint: 'tint-butter', mins: '21 Q&A' },
-    M39: { short: 'Idioms & 2 Full Mocks', en: '40 Idioms & 2 Mock Scripts', art: 'trophy', tint: 'tint-mint', mins: '40 cụm' },
-    M40: { short: 'Full Mock Test 1', en: 'Academic Mock Test 1', art: 'rocket', tint: 'tint-sky', mins: '2h45p' },
-    M41: { short: 'Full Mock Test 2', en: 'Academic Mock Test 2', art: 'trophy', tint: 'tint-peach', mins: '2h45p' },
-    M42: { short: 'GT Mini & Ngày thi', en: 'GT Mini & Exam Checklist', art: 'clock', tint: 'tint-lav', mins: 'Checklist', gt: true }
+    M39: { short: 'Thành ngữ & 2 đề nói', en: '40 Idioms & 2 Mock Scripts', art: 'trophy', tint: 'tint-mint', mins: '40 cụm' },
+    M40: { short: 'Đề thi thử số 1', en: 'Academic Mock Test 1', art: 'rocket', tint: 'tint-sky', mins: '2h45p' },
+    M41: { short: 'Đề thi thử số 2', en: 'Academic Mock Test 2', art: 'trophy', tint: 'tint-peach', mins: '2h45p' },
+    M42: { short: 'Đề GT & Ngày thi', en: 'GT Mini & Exam Checklist', art: 'clock', tint: 'tint-lav', mins: 'Checklist', gt: true }
   };
 
   const SHELVES = [
-    { id: 'START', label: 'Start', emoji: '👋', cap: 'Nhanh gọn, mát mắt · Fast, calm & complete IELTS 2026' },
-    { id: 'ARCADE', label: 'Chơi 60s', emoji: '🎮', cls: 'game-pill', cap: '4 mini-game 60 giây · 60-Second IELTS Arcade' },
-    { id: 'HOT', label: 'Hot 2026', emoji: '🔥', cls: 'hot-pill', cap: '10 chủ đề mới & luật thi · 2026 Forecast & Updates' },
-    { id: 'LR', label: 'Nghe & Đọc', emoji: '🎧', cap: 'Listening (Vol 1) & Reading (Vol 2) · 13 modules' },
-    { id: 'WR', label: 'Viết T1–T2', emoji: '✍️', cap: 'Task 1 Charts/Maps (Vol 3) & Task 2 Essays (Vol 4) · 15 modules' },
-    { id: 'SM', label: 'Nói & Mock', emoji: '🎙️', cap: 'Speaking (Vol 5) & Full Mock Tests (Vol 6) · 8 modules' }
+    { id: 'START', vi: 'Trang chủ', en: 'Home', emoji: '👋', cap: 'Chọn công cụ hoặc bài học để bắt đầu ngay', capEn: 'Pick a tool or lesson to start right away' },
+    { id: 'ARCADE', vi: 'Chơi 60s', en: 'Arcade', emoji: '🎮', cls: 'game-pill', cap: '4 mini-game 60 giây giúp nhớ từ & né bẫy cực nhanh', capEn: '4 quick 60-second games to boost vocab & dodge traps' },
+    { id: 'HOT', vi: 'Xu hướng', en: 'Hot 2026', emoji: '🔥', cls: 'hot-pill', cap: '10 chủ đề xu hướng & luật thi IELTS 2026 mới nhất', capEn: '10 trending forecast topics & 2026 exam updates' },
+    { id: 'LR', vi: 'Nghe & Đọc', en: 'Listen & Read', emoji: '🎧', cap: 'Luyện Nghe (Vol 1) & Đọc hiểu (Vol 2) · 13 bài học', capEn: 'Listening (Vol 1) & Reading (Vol 2) · 13 modules' },
+    { id: 'WR', vi: 'Viết bài', en: 'Writing', emoji: '✍️', cap: 'Luyện Viết Task 1 (Vol 3) & Task 2 (Vol 4) · 15 bài học', capEn: 'Writing Task 1 (Vol 3) & Task 2 (Vol 4) · 15 modules' },
+    { id: 'SM', vi: 'Nói & Đề thi', en: 'Speak & Mock', emoji: '🎙️', cap: 'Luyện Nói (Vol 5) & 2 Đề thi thử (Vol 6) · 8 bài học', capEn: 'Speaking (Vol 5) & Full Mock Tests (Vol 6) · 8 modules' }
   ];
 
   const TOOLS = [
-    { id: 'preielts', title: 'Mất gốc 1.0→4.5', en: 'Zero to Band 4.5', meta: '5 bước nền tảng', art: 'compass', tint: 'tint-mint', badge: '1→4.5' },
-    { id: 'arcade', title: 'Chơi nhanh 60s', en: '60s Mini-Games', meta: '4 mini-game · +XP', art: 'gamepad', tint: 'tint-lav', badge: 'FUN' },
-    { id: 'hot', title: 'Hot 2026 Hub', en: '10 Trending Topics', meta: '10 chủ đề mới nhất', art: 'rocket', tint: 'tint-peach', badge: 'NEW' },
-    { id: 'vocab', title: 'Thẻ từ SRS', en: 'SRS Flashcards', meta: '398 từ · Lặp giãn cách', art: 'bulb', tint: 'tint-butter', badge: 'SRS' },
-    { id: 'speaking', title: 'Luyện Nói', en: 'Speaking Practice', meta: '25 Cue + Thu âm', art: 'mic', tint: 'tint-sky', badge: 'REC' },
-    { id: 'writing', title: 'Kho 78 & Soát lỗi', en: '78 Models & Scanner', meta: '25 T1 + 53 T2 + Scan', art: 'quill', tint: 'tint-peach', badge: 'SCAN' },
-    { id: 'listening', title: 'Phòng Nghe', en: 'Multi-Voice Audio Lab', meta: '20 Scripts · Đa giọng', art: 'headphones', tint: 'tint-mint', badge: 'TTS' },
-    { id: 'diagnostic', title: 'Test đầu vào', en: '5-Min Placement Quiz', meta: '10 câu nhanh · 5p', art: 'check', tint: 'tint-mint', badge: 'QUIZ' },
-    { id: 'calc', title: 'Tính Band Điểm', en: 'Band Score Calculator', meta: 'Academic & GT', art: 'calc', tint: 'tint-sky', badge: '4–9' }
+    { id: 'preielts', title: 'Nền tảng 1.0→4.5', en: 'Zero to Band 4.5', meta: '5 bước · 5 steps', art: 'compass', tint: 'tint-mint', badge: '1→4.5' },
+    { id: 'arcade', title: 'Chơi nhanh 60 giây', en: '60s Mini-Games', meta: '4 game · +XP', art: 'gamepad', tint: 'tint-lav', badge: 'FUN' },
+    { id: 'hot', title: 'Xu hướng 2026', en: '2026 Hot Topics', meta: '10 chủ đề · 10 topics', art: 'rocket', tint: 'tint-peach', badge: 'NEW' },
+    { id: 'vocab', title: 'Thẻ từ vựng', en: 'SRS Flashcards', meta: '398 từ · 398 words', art: 'bulb', tint: 'tint-butter', badge: 'SRS' },
+    { id: 'speaking', title: 'Luyện Nói Part 2', en: 'Speaking Simulator', meta: '25 thẻ · Rec', art: 'mic', tint: 'tint-sky', badge: 'REC' },
+    { id: 'writing', title: 'Kho mẫu & Soát lỗi', en: '78 Models & Scanner', meta: '25 T1 · 53 T2', art: 'quill', tint: 'tint-peach', badge: 'SCAN' },
+    { id: 'listening', title: 'Phòng luyện Nghe', en: 'Audio Script Lab', meta: '20 bài · TTS', art: 'headphones', tint: 'tint-mint', badge: 'TTS' },
+    { id: 'diagnostic', title: 'Kiểm tra trình độ', en: 'Placement Quiz', meta: '10 câu · 5 min', art: 'check', tint: 'tint-mint', badge: 'QUIZ' },
+    { id: 'calc', title: 'Tính điểm Band', en: 'Band Calculator', meta: 'Academic & GT', art: 'calc', tint: 'tint-sky', badge: '4–9' }
   ];
 
   const catalog = window.IELTS_CATALOG || { volumes: [], modules: [] };
@@ -709,7 +709,7 @@
       const starters = catalog.modules.filter(m => m.volId === 'Vol_0');
       bodyHtml = `
         <section class="shelf-section">
-          <h2 class="shelf-heading">✨ Siêu công cụ &amp; Chơi vui <small>· Super Tools &amp; Quick Play</small></h2>
+          <h2 class="shelf-heading">✨ Công cụ học nhanh <small>· Quick Study Tools</small></h2>
           <div class="cute-grid">
             ${TOOLS.map(t => `
               <div class="cute-card" data-tool="${t.id}">
@@ -726,18 +726,18 @@
         </section>
         ${hotFreeMods.length ? `
           <section class="shelf-section">
-            <h2 class="shelf-heading">🔥 Bài HOT mở miễn phí <small>· Top Free Picks</small></h2>
+            <h2 class="shelf-heading">🔥 Bài học nổi bật <small>· Featured Lessons</small></h2>
             <div class="cute-grid">${hotFreeMods.map(renderModCard).join('')}</div>
           </section>
         ` : ''}
         ${likedMods.length ? `
           <section class="shelf-section">
-            <h2 class="shelf-heading">❤️ Bài học bạn yêu thích <small>· Saved Favorites (${likedMods.length})</small></h2>
+            <h2 class="shelf-heading">❤️ Bài học yêu thích <small>· Saved Favorites (${likedMods.length})</small></h2>
             <div class="cute-grid">${likedMods.map(renderModCard).join('')}</div>
           </section>
         ` : ''}
         <section class="shelf-section">
-          <h2 class="shelf-heading">⭐ Bắt đầu từ Nền tảng <small>· Foundation Track (6)</small></h2>
+          <h2 class="shelf-heading">⭐ Nền tảng cơ bản <small>· Foundation Track (6)</small></h2>
           <div class="cute-grid">${starters.map(renderModCard).join('')}</div>
         </section>
       `;
@@ -746,11 +746,11 @@
       const rMods = catalog.modules.filter(m => m.volId === 'Vol_2');
       bodyHtml = `
         <section class="shelf-section">
-          <h2 class="shelf-heading">🎧 Listening · Nghe <small>· ${lMods.length} modules</small></h2>
+          <h2 class="shelf-heading">🎧 Luyện Nghe <small>· Listening (${lMods.length})</small></h2>
           <div class="cute-grid">${lMods.map(renderModCard).join('')}</div>
         </section>
         <section class="shelf-section">
-          <h2 class="shelf-heading">📖 Reading · Đọc <small>· ${rMods.length} modules</small></h2>
+          <h2 class="shelf-heading">📖 Đọc hiểu <small>· Reading (${rMods.length})</small></h2>
           <div class="cute-grid">${rMods.map(renderModCard).join('')}</div>
         </section>
       `;
@@ -759,11 +759,11 @@
       const t2Mods = catalog.modules.filter(m => m.volId === 'Vol_4');
       bodyHtml = `
         <section class="shelf-section">
-          <h2 class="shelf-heading">📊 Writing Task 1 · Biểu đồ <small>· ${t1Mods.length} modules</small></h2>
+          <h2 class="shelf-heading">📊 Viết Task 1 <small>· Writing Task 1 (${t1Mods.length})</small></h2>
           <div class="cute-grid">${t1Mods.map(renderModCard).join('')}</div>
         </section>
         <section class="shelf-section">
-          <h2 class="shelf-heading">✍️ Writing Task 2 · Bài luận <small>· ${t2Mods.length} modules</small></h2>
+          <h2 class="shelf-heading">✍️ Viết Task 2 <small>· Writing Task 2 (${t2Mods.length})</small></h2>
           <div class="cute-grid">${t2Mods.map(renderModCard).join('')}</div>
         </section>
       `;
@@ -772,11 +772,11 @@
       const mMods = catalog.modules.filter(m => m.volId === 'Vol_6');
       bodyHtml = `
         <section class="shelf-section">
-          <h2 class="shelf-heading">🎙️ Speaking · Nói <small>· ${sMods.length} modules</small></h2>
+          <h2 class="shelf-heading">🎙️ Luyện Nói <small>· Speaking (${sMods.length})</small></h2>
           <div class="cute-grid">${sMods.map(renderModCard).join('')}</div>
         </section>
         <section class="shelf-section">
-          <h2 class="shelf-heading">🏆 Full Mocks · Đề thi <small>· ${mMods.length} modules</small></h2>
+          <h2 class="shelf-heading">🏆 Đề thi thử <small>· Full Mock Tests (${mMods.length})</small></h2>
           <div class="cute-grid">${mMods.map(renderModCard).join('')}</div>
         </section>
       `;
@@ -784,7 +784,7 @@
       const mods = catalog.modules.filter(m => m.volId === state.shelf);
       bodyHtml = `
         <section class="shelf-section">
-          <h2 class="shelf-heading">${curShelf.emoji} ${esc(curShelf.label)} <small>· ${mods.length} modules</small></h2>
+          <h2 class="shelf-heading">${curShelf.emoji} ${esc(curShelf.vi)} <small>· ${esc(curShelf.en)} (${mods.length})</small></h2>
           <div class="cute-grid">${mods.map(renderModCard).join('')}</div>
         </section>
       `;
@@ -797,14 +797,14 @@
           <div class="hero-mascot">${renderCuteArt('pencil')}</div>
           <h1>IELTS With Me</h1>
         </div>
-        <p class="hero-sub">Học nhanh · Chơi vui · Chuẩn 2026 <span class="en-inline">· Fast &amp; Fun IELTS</span></p>
+        <p class="hero-sub">Tự học IELTS thông minh từ Band 1.0 → 9.0<span class="hero-sub-en">Smart IELTS Self-Study · Band 1.0 → 9.0</span></p>
 
         <div class="daily-bar-mini">
           <button type="button" class="dbm-left" id="nextNudgeBtn" title="Chạm để đổi câu nhắc · Tap for next tip">
             <span class="dbm-bulb">💡</span>
             <span class="dbm-text">${esc(getCurrentNudge())}</span>
           </button>
-          <button type="button" class="dbm-toggle" id="toggleMissionsBtn">🎯 Nhiệm vụ ${doneDaily}/3 ${state.missionsOpen ? '▴' : '▾'}</button>
+          <button type="button" class="dbm-toggle" id="toggleMissionsBtn">🎯 Nhiệm vụ ${doneDaily}/3 · Missions ${state.missionsOpen ? '▴' : '▾'}</button>
         </div>
 
         ${state.missionsOpen ? `
@@ -835,11 +835,15 @@
         <div class="shelf-tabs" role="tablist">
           ${SHELVES.map(s => `
             <button type="button" class="shelf-pill ${s.cls || ''} ${state.shelf === s.id ? 'active' : ''}" data-shelf="${s.id}">
-              <span>${s.emoji}</span> <span>${esc(s.label)}</span>
+              <span class="pill-emo">${s.emoji}</span>
+              <span class="pill-stack">
+                <span class="pill-vi">${esc(s.vi)}</span>
+                <span class="pill-en">${esc(s.en)}</span>
+              </span>
             </button>
           `).join('')}
         </div>
-        <div class="shelf-caption">${esc(curShelf.cap)}</div>
+        <div class="shelf-caption">${esc(curShelf.cap)}<span class="en-sub">${esc(curShelf.capEn)}</span></div>
       </section>
       ${bodyHtml}
     `;
