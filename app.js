@@ -905,7 +905,7 @@
   function renderArcade() {
     const root = document.getElementById('appRoot');
     if (!state.arcadeGame) {
-      root.innerHTML = `<div class="tool-hero"><div class="card-art-bubble tint-lav" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('gamepad')}</div><h2>Arcade IELTS 60 Giây</h2><p>Chơi 1 ván siêu nhanh mỗi khi rảnh — nhớ lâu gấp đôi học vẹt!</p></div>${renderArcadeGridHtml()}`;
+      root.innerHTML = `<div class="tool-hero"><div class="card-art-bubble tint-lav" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('gamepad')}</div><h2>Arcade IELTS 60 Giây <span class="en-sub">60-Second IELTS Arcade</span></h2><p>Chơi 1 ván siêu nhanh mỗi khi rảnh · Play a quick round anytime to lock in Band 8+ habits!</p></div>${renderArcadeGridHtml()}`;
       root.querySelectorAll('[data-game]').forEach(c => {
         c.onclick = () => {
           playSfx('pop');
@@ -939,16 +939,16 @@
       root.innerHTML = `
         <div class="tool-stage">
           <div class="stepper-toolbar">
-            <button class="pill-btn" id="gBack" type="button">← Chọn game khác</button>
-            <span class="step-kicker amber">⚡ Ghép Paraphrase 60s</span>
+            <button class="pill-btn" id="gBack" type="button">← Chọn game · Games</button>
+            <span class="step-kicker amber">⚡ Ghép Paraphrase 60s · Match</span>
           </div>
           <div class="step-card">
             <div class="game-hud">
               <span class="hud-pill timer" id="mTime">⏱ ${timeLeft}s</span>
-              <span class="hud-pill score">⭐ ${score} cặp</span>
+              <span class="hud-pill score">⭐ ${score} cặp · pairs</span>
               <span class="hud-pill ${combo >= 2 ? 'combo' : ''}">🔥 Combo x${Math.max(1, combo)}</span>
             </div>
-            <p style="text-align:center;font-size:13.5px;font-weight:700;color:var(--muted);margin:0 0 12px">Chạm 1 cụm thường (kem) + 1 cụm Band 8 (xanh) đồng nghĩa!</p>
+            <p style="text-align:center;font-size:13.5px;font-weight:700;color:var(--muted);margin:0 0 12px">Chạm 1 cụm thường (kem) + 1 cụm Band 8 (xanh) đồng nghĩa!<span class="en-sub">Tap 1 everyday phrase (cream) + 1 Band 8 synonym (blue)!</span></p>
             <div class="match-grid">
               <div class="match-col">${left.map(p => `<button type="button" class="match-tile ${matchedIds.has(p.id) ? 'matched' : ''} ${sel && sel.side === 'a' && sel.id === p.id ? 'selected' : ''}" data-side="a" data-id="${p.id}" ${matchedIds.has(p.id) ? 'disabled' : ''}>${esc(p.a)}</button>`).join('')}</div>
               <div class="match-col">${right.map(p => `<button type="button" class="match-tile b-side ${matchedIds.has(p.id) ? 'matched' : ''} ${sel && sel.side === 'b' && sel.id === p.id ? 'selected' : ''}" data-side="b" data-id="${p.id}" ${matchedIds.has(p.id) ? 'disabled' : ''}>${esc(p.b)}</button>`).join('')}</div>
@@ -987,12 +987,12 @@
       if (score >= 5) launchConfetti();
       root.innerHTML = `<div class="tool-stage"><div class="step-card" style="text-align:center">
         <div class="card-art-bubble tint-butter">${renderCuteArt('trophy')}</div>
-        <h2 style="margin:6px 0;font-weight:900">Hết 60 giây rồi! 🎉</h2>
-        <div class="calc-badge-circle"><strong>${score}</strong><span>Cặp đúng</span></div>
-        <p style="font-weight:700;color:var(--muted)">Kỷ lục cá nhân: <strong>${state.bestMatch} cặp</strong></p>
+        <h2 style="margin:6px 0;font-weight:900">Hết 60 giây! · Time's Up! 🎉</h2>
+        <div class="calc-badge-circle"><strong>${score}</strong><span>Cặp · Pairs</span></div>
+        <p style="font-weight:700;color:var(--muted)">Kỷ lục · Best: <strong>${state.bestMatch} cặp</strong></p>
         <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-          <button class="cta-pill" id="mReplay">Chơi lại phá kỷ lục →</button>
-          <button class="pill-btn" id="mBack">Chọn game khác</button>
+          <button class="cta-pill" id="mReplay">Chơi lại · Play Again →</button>
+          <button class="pill-btn" id="mBack">Chọn game · Games</button>
         </div>
       </div></div>`;
       document.getElementById('mReplay').onclick = runMatchGame;
@@ -1022,11 +1022,11 @@
         if (score >= 7) launchConfetti();
         root.innerHTML = `<div class="tool-stage"><div class="step-card" style="text-align:center">
           <div class="card-art-bubble tint-mint">${renderCuteArt('trophy')}</div>
-          <h2>Săn Bẫy Xong Rồi! 🕵️</h2>
-          <div class="calc-badge-circle"><strong>${score}/${qs.length}</strong><span>Chính xác</span></div>
+          <h2>Săn Bẫy Xong! · Sprint Done! 🕵️</h2>
+          <div class="calc-badge-circle"><strong>${score}/${qs.length}</strong><span>Đúng · Correct</span></div>
           <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-            <button class="cta-pill" id="vReplay">Chơi bộ 10 câu mới →</button>
-            <button class="pill-btn" id="vBack">Chọn game khác</button>
+            <button class="cta-pill" id="vReplay">Chơi bộ mới · New Set →</button>
+            <button class="pill-btn" id="vBack">Chọn game · Games</button>
           </div>
         </div></div>`;
         document.getElementById('vReplay').onclick = runVietlishSprint;
@@ -1037,7 +1037,7 @@
       const answered = picked !== null;
       root.innerHTML = `<div class="tool-stage">
         <div class="stepper-toolbar">
-          <button class="pill-btn" id="vExit" type="button">← Chọn game khác</button>
+          <button class="pill-btn" id="vExit" type="button">← Chọn game · Games</button>
           <span class="step-kicker coral">🕵️ Săn Bẫy Vietlish · ${idx + 1}/${qs.length}</span>
         </div>
         <div class="step-card">
@@ -1046,16 +1046,16 @@
             <span class="hud-pill ${combo >= 2 ? 'combo' : ''}">🔥 Combo x${Math.max(1, combo)}</span>
             <span class="hud-pill">🎯 ${esc(q.bad)}</span>
           </div>
-          <h3 style="font-size:18px;font-weight:900;margin:8px 0 12px">${esc(q.q)}</h3>
+          <h3 style="font-size:18px;font-weight:900;margin:8px 0 12px">${esc(q.q)}${q.qEn ? `<span class="en-sub">${esc(q.qEn)}</span>` : ''}</h3>
           ${q.opts.map((o, oi) => {
             let cls = 'quiz-choice';
             if (answered) { if (oi === q.a) cls += ' correct'; else if (oi === picked) cls += ' wrong'; }
             return `<button type="button" class="${cls}" data-vo="${oi}" ${answered ? 'disabled' : ''}>${esc(o)}</button>`;
           }).join('')}
-          ${answered ? `<div class="why-box ${picked === q.a ? '' : 'bad'}">💡 <strong>Vì sao +1.5 Band?</strong> ${esc(q.why)}</div>` : ''}
+          ${answered ? `<div class="why-box ${picked === q.a ? '' : 'bad'}">💡 <strong>Vì sao +1.5 Band? · Why:</strong> ${esc(q.why)}${q.whyEn ? `<span class="en-sub">${esc(q.whyEn)}</span>` : ''}</div>` : ''}
           <div class="stepper-footer">
             <div class="dots-nav">${renderDots(qs.length, idx)}</div>
-            <button class="cta-pill" id="vNext" ${answered ? '' : 'disabled style="opacity:.45"'}>${idx === qs.length - 1 ? 'Xem điểm 🎉' : 'Câu tiếp →'}</button>
+            <button class="cta-pill" id="vNext" ${answered ? '' : 'disabled style="opacity:.45"'}>${idx === qs.length - 1 ? 'Xem điểm · Score 🎉' : 'Câu tiếp · Next →'}</button>
           </div>
         </div>
       </div>`;
@@ -1091,15 +1091,15 @@
         if (isTrial) {
           root.innerHTML = `<div class="tool-stage"><div class="step-card" style="text-align:center">
             <div class="card-art-bubble tint-sky">${renderCuteArt('headphones')}</div>
-            <h2 style="margin:6px 0;font-weight:900">Bạn vừa né xuất sắc ${score}/${qs.length} bẫy! 🎉</h2>
-            <div class="calc-badge-circle"><strong>${score}/${qs.length}</strong><span>Dùng thử</span></div>
+            <h2 style="margin:6px 0;font-weight:900">Bạn vừa né xuất sắc ${score}/${qs.length} bẫy! · Great Job! 🎉</h2>
+            <div class="calc-badge-circle"><strong>${score}/${qs.length}</strong><span>Thử · Trial</span></div>
             <div class="lock-panel" style="margin-top:12px">
               <div style="font-size:26px;margin-bottom:4px">👑</div>
-              <p style="color:var(--ink);font-weight:800;margin:0 0 12px">Bạn đã xong ${freeLimit} câu dùng thử! Nâng cấp PRO để mở đủ 20 tình huống TFNG &amp; Listening Distractor TTS không giới hạn.</p>
-              <button class="cta-pill" id="lUnlockBtn" type="button">👑 Mở khóa PRO ngay</button>
+              <p style="color:var(--ink);font-weight:800;margin:0 0 12px">Bạn đã xong ${freeLimit} câu dùng thử! Nâng cấp PRO để mở đủ 20 tình huống TFNG &amp; Listening Distractor TTS không giới hạn.<span class="en-sub">Free ${freeLimit}-question trial complete! Unlock all 20 TFNG &amp; Audio Trap cases with PRO.</span></p>
+              <button class="cta-pill" id="lUnlockBtn" type="button">👑 Mở khóa PRO · Unlock PRO</button>
             </div>
             <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px">
-              <button class="pill-btn" id="lBack">← Chọn game khác</button>
+              <button class="pill-btn" id="lBack">← Chọn game · Games</button>
             </div>
           </div></div>`;
           document.getElementById('lUnlockBtn').onclick = () => openProModal('Mở khóa trọn bộ 20 tình huống Thử Thách 30s (TFNG & Listening Distractor TTS)!');
@@ -1108,11 +1108,11 @@
         }
         root.innerHTML = `<div class="tool-stage"><div class="step-card" style="text-align:center">
           <div class="card-art-bubble tint-sky">${renderCuteArt('headphones')}</div>
-          <h2>Hoàn thành Thử Thách 30s! 🎯</h2>
-          <div class="calc-badge-circle"><strong>${score}/${qs.length}</strong><span>Bẫy đã né</span></div>
+          <h2>Hoàn thành Thử Thách 30s! · All Done! 🎯</h2>
+          <div class="calc-badge-circle"><strong>${score}/${qs.length}</strong><span>Đúng · Correct</span></div>
           <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
-            <button class="cta-pill" id="lReplay">Thử bộ khác →</button>
-            <button class="pill-btn" id="lBack">Chọn game khác</button>
+            <button class="cta-pill" id="lReplay">Thử bộ khác · Play Again →</button>
+            <button class="pill-btn" id="lBack">Chọn game · Games</button>
           </div>
         </div></div>`;
         document.getElementById('lReplay').onclick = runLightningGame;
@@ -1123,23 +1123,23 @@
       const answered = picked !== null;
       root.innerHTML = `<div class="tool-stage">
         <div class="stepper-toolbar">
-          <button class="pill-btn" id="lExit" type="button">← Chọn game khác</button>
-          <span class="step-kicker mint">🎯 ${esc(q.kind)} · Câu ${idx + 1}/${qs.length}${isTrial ? ' (Dùng thử)' : ''}</span>
+          <button class="pill-btn" id="lExit" type="button">← Chọn game · Games</button>
+          <span class="step-kicker mint">🎯 ${esc(q.kind)} · ${idx + 1}/${qs.length}${isTrial ? ' (Thử · Trial)' : ''}</span>
         </div>
         <div class="step-card">
-          ${q.tts ? `<button class="cta-pill sm" id="lPlayBtn" type="button" style="margin-bottom:12px">🔊 Nghe đoạn hội thoại (TTS)</button>` : ''}
-          <blockquote style="background:var(--cream);border-left:4px solid var(--sky);padding:12px 15px;border-radius:14px;margin:0 0 12px;font-weight:700">${esc(q.text)}</blockquote>
+          ${q.tts ? `<button class="cta-pill sm" id="lPlayBtn" type="button" style="margin-bottom:12px">🔊 Nghe hội thoại · Play Audio (TTS)</button>` : ''}
+          <blockquote style="background:var(--cream);border-left:4px solid var(--sky);padding:12px 15px;border-radius:14px;margin:0 0 12px;font-weight:700">${esc(q.text)}${q.textEn ? `<span class="en-sub">${esc(q.textEn)}</span>` : ''}</blockquote>
           <h3 style="font-size:17.5px;font-weight:900;margin:8px 0 10px">${esc(q.q)}</h3>
           ${q.opts.map((o, oi) => {
             let cls = 'quiz-choice';
             if (answered) { if (oi === q.a) cls += ' correct'; else if (oi === picked) cls += ' wrong'; }
             return `<button type="button" class="${cls}" data-lo="${oi}" ${answered ? 'disabled' : ''}>${esc(o)}</button>`;
           }).join('')}
-          ${answered ? `<div class="why-box ${picked === q.a ? '' : 'bad'}">💡 ${esc(q.why)}</div>` : ''}
-          ${answered && q.tts ? `<details class="cozy-toggle mint"><summary>👀 Xem lời thoại Audio</summary><p style="font-weight:700">${esc(q.tts)}</p></details>` : ''}
+          ${answered ? `<div class="why-box ${picked === q.a ? '' : 'bad'}">💡 ${esc(q.why)}${q.whyEn ? `<span class="en-sub">${esc(q.whyEn)}</span>` : ''}</div>` : ''}
+          ${answered && q.tts ? `<details class="cozy-toggle mint"><summary>👀 Xem lời thoại · Audio Transcript</summary><p style="font-weight:700">${esc(q.tts)}</p></details>` : ''}
           <div class="stepper-footer">
             <div class="dots-nav">${renderDots(qs.length, idx)}</div>
-            <button class="cta-pill" id="lNext" ${answered ? '' : 'disabled style="opacity:.45"'}>${idx === qs.length - 1 ? 'Xem điểm 🎉' : 'Tiếp theo →'}</button>
+            <button class="cta-pill" id="lNext" ${answered ? '' : 'disabled style="opacity:.45"'}>${idx === qs.length - 1 ? 'Xem điểm · Score 🎉' : 'Tiếp theo · Next →'}</button>
           </div>
         </div>
       </div>`;
@@ -1184,28 +1184,28 @@
     const pick = state.wheelPick;
     root.innerHTML = `<div class="tool-stage">
       <div class="stepper-toolbar">
-        <button class="pill-btn" id="wExit" type="button">← Chọn game khác</button>
-        <span class="step-kicker">🎰 Vòng Quay Speaking 2026</span>
+        <button class="pill-btn" id="wExit" type="button">← Chọn game · Games</button>
+        <span class="step-kicker">🎰 Vòng Quay Speaking · Wheel 2026</span>
       </div>
       <div class="step-card" style="text-align:center">
-        ${!state.isPro ? `<div style="margin-bottom:20px"><span class="hud-pill ${leftSpins > 0 ? 'score' : 'timer'}" id="wheelQuotaPill">🎁 Còn ${leftSpins}/${maxSpins} lượt quay miễn phí hôm nay</span></div>` : ''}
+        ${!state.isPro ? `<div style="margin-bottom:20px"><span class="hud-pill ${leftSpins > 0 ? 'score' : 'timer'}" id="wheelQuotaPill">🎁 Còn ${leftSpins}/${maxSpins} lượt miễn phí hôm nay · Free spins left</span></div>` : ''}
         <div class="wheel-wrap">
           <div class="wheel-pointer"></div>
           ${buildWheelSvg()}
         </div>
-        <button class="cta-pill" id="spinBtn" type="button">${state.wheelSpinning ? 'Đang quay…' : (!state.isPro && leftSpins <= 0 ? '👑 Mở PRO để quay tiếp!' : '🎰 Quay đề ngẫu nhiên!')}</button>
+        <button class="cta-pill" id="spinBtn" type="button">${state.wheelSpinning ? 'Đang quay · Spinning…' : (!state.isPro && leftSpins <= 0 ? '👑 Mở PRO để quay tiếp · Unlock PRO' : '🎰 Quay đề · Spin Now!')}</button>
         ${pick ? `
           <div style="margin-top:18px;padding:16px;border-radius:20px;background:var(--sky-soft);border:1.5px solid #C7E2FF;animation:popIn .25s ease">
             <span class="step-kicker amber">${esc(pick.part)}</span>
             <h3 style="font-size:19px;font-weight:900;margin:8px 0">${esc(pick.prompt)}</h3>
             <div class="kw-chips">${pick.kw.map(k => `<span class="kw-chip">✨ ${esc(k)}</span>`).join('')}</div>
             <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px">
-              <button class="pill-btn dark" id="wSpeakQ" type="button">🔊 Nghe câu hỏi</button>
-              <button class="pill-btn" id="wTimerBtn" type="button">⏱ Tập nói 45s</button>
+              <button class="pill-btn dark" id="wSpeakQ" type="button">🔊 Nghe câu hỏi · Listen</button>
+              <button class="pill-btn" id="wTimerBtn" type="button">⏱ Tập nói 45s · Timer</button>
             </div>
             <div id="wTimerOut" style="font-size:20px;font-weight:900;color:var(--coral);margin-top:8px"></div>
           </div>
-        ` : '<p style="margin-top:14px;color:var(--muted);font-weight:700">Bấm quay để nhận 1 câu hỏi IELTS 2026 + 3 từ khóa ăn điểm Band 8!</p>'}
+        ` : '<p style="margin-top:14px;color:var(--muted);font-weight:700">Bấm quay để nhận 1 câu hỏi IELTS 2026 + 3 từ khóa Band 8!<span class="en-sub">Spin for a random 2026 prompt + 3 Band 8 keywords!</span></p>'}
       </div>
     </div>`;
 
@@ -1263,6 +1263,7 @@
               <strong>${u.emoji} ${esc(u.title)}</strong>
               ${u.titleEn ? `<span class="update-en">${esc(u.titleEn)}</span>` : ''}
               <p>${esc(u.text).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</p>
+              ${u.textEn ? `<p class="en-sub" style="margin-top:4px">${esc(u.textEn).replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')}</p>` : ''}
             </div>
           `).join('')}
         </div>
@@ -1297,7 +1298,7 @@
         completeMission('hot');
         root.innerHTML = `<div class="tool-stage">
           <div class="stepper-toolbar">
-            <button class="pill-btn" id="htBack" type="button">← Về kho Hot 2026</button>
+            <button class="pill-btn" id="htBack" type="button">← Kho Hot 2026 · Back</button>
             <span class="step-kicker coral">${esc(ht.tag)}</span>
           </div>
           <div class="step-card">
@@ -1311,7 +1312,7 @@
               </div>
             </div>
             <h3 style="margin:6px 0 8px">💡 3 Ý tưởng sắc bén · Key Ideas</h3>
-            <ul style="margin-top:0">${ht.ideas.map(i => `<li style="margin:5px 0;font-weight:700">${esc(i)}</li>`).join('')}</ul>
+            <ul style="margin-top:0">${ht.ideas.map((i, idx) => `<li style="margin:6px 0;font-weight:700">${esc(i)}${ht.ideasEn && ht.ideasEn[idx] ? `<span class="en-sub">${esc(ht.ideasEn[idx])}</span>` : ''}</li>`).join('')}</ul>
             <h3 style="margin:14px 0 8px">✨ 4 Collocations ăn điểm · Tap to Listen</h3>
             <div style="display:grid;gap:8px">
               ${ht.colls.map((c, idx) => `
@@ -1327,7 +1328,7 @@
             <div style="background:var(--mint-soft);border:1.5px solid #B7EED1;padding:12px 15px;border-radius:16px">
               <div style="font-weight:900;margin-bottom:4px">Q: ${esc(ht.p3q)}</div>
               <div style="font-weight:600;margin-bottom:8px">A: "${esc(ht.p3a)}"</div>
-              <button class="pill-btn dark" id="htSpeakP3" type="button" style="height:34px;font-size:12.5px">🔊 Nghe câu trả lời mẫu</button>
+              <button class="pill-btn dark" id="htSpeakP3" type="button" style="height:34px;font-size:12.5px">🔊 Nghe mẫu · Listen to Model</button>
             </div>
           </div>
         </div>`;
@@ -1337,7 +1338,7 @@
         return;
       }
     }
-    root.innerHTML = `<div class="tool-hero"><div class="card-art-bubble tint-peach" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('rocket')}</div><h2>IELTS Hot 2026 Hub</h2><p>Chủ đề mới nhất + cập nhật luật thi để bạn luôn đi trước một bước!</p></div>${renderHotGridHtml()}`;
+    root.innerHTML = `<div class="tool-hero"><div class="card-art-bubble tint-peach" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('rocket')}</div><h2>IELTS Hot 2026 Hub</h2><p>Chủ đề mới nhất + cập nhật luật thi · Trending topics &amp; 2026 exam rules!</p></div>${renderHotGridHtml()}`;
     root.querySelectorAll('[data-ht]').forEach(c => {
       c.onclick = () => {
         playSfx('pop');
@@ -1532,13 +1533,14 @@
             <span>⚡ Thử tài nhanh 15s · Quick Check · ${esc(modId)}</span>
             <span class="xp-tag">${state.doneChecks[modId] ? '✓ Đã nhận XP' : '+10 XP'}</span>
           </div>
-          <p class="qc-q">${esc(qc.q)}</p>
+          <p class="qc-q">${esc(qc.q)}${qc.qEn ? `<span class="en-sub">${esc(qc.qEn)}</span>` : ''}</p>
           ${qc.opts.map((o, oi) => {
             let cls = 'qc-opt';
             if (answered) { if (oi === qc.a) cls += ' correct'; else if (oi === picked) cls += ' wrong'; }
-            return `<button type="button" class="${cls}" data-qc="${oi}" ${answered ? 'disabled' : ''}>${esc(o)}</button>`;
+            const optEn = (qc.optsEn && qc.optsEn[oi] && qc.optsEn[oi] !== o) ? `<span class="en-sub">${esc(qc.optsEn[oi])}</span>` : '';
+            return `<button type="button" class="${cls}" data-qc="${oi}" ${answered ? 'disabled' : ''}>${esc(o)}${optEn}</button>`;
           }).join('')}
-          ${answered ? `<div class="qc-why ${ok ? '' : 'bad'}">💡 <strong>Bí quyết ghi điểm:</strong> ${esc(qc.why)}</div>` : ''}
+          ${answered ? `<div class="qc-why ${ok ? '' : 'bad'}">💡 <strong>Bí quyết ghi điểm · Takeaway:</strong> ${esc(qc.why)}${qc.whyEn ? `<span class="en-sub">${esc(qc.whyEn)}</span>` : ''}</div>` : ''}
         `;
         box.querySelectorAll('[data-qc]').forEach(btn => {
           btn.onclick = () => {
@@ -1610,19 +1612,19 @@
     const cur = deck[state.preStep];
     const isLast = state.preStep === total - 1;
     root.innerHTML = `<div class="tool-stage">
-      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('compass')}</div><h2>Lấy gốc Band 1.0 → 4.5 <span class="en-sub">Zero to Band 4.5 Foundation Deck</span></h2><p>Chỉ 5 thẻ siêu gọn để tự tin bước thẳng lên Band 5 → 9!</p></div>
+      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('compass')}</div><h2>Lấy gốc Band 1.0 → 4.5 <span class="en-sub">Zero to Band 4.5 Foundation Deck</span></h2><p>Chỉ 5 thẻ gọn nhẹ · 5 bite-sized cards to launch into Band 5–9!</p></div>
       <div class="step-card">
-        <span class="step-kicker mint">Thẻ ${state.preStep + 1} / ${total}</span>
-        <h3 style="font-size:20px;font-weight:900;margin:8px 0 4px">${esc(cur.title)}</h3>
-        <div style="font-size:13px;font-weight:700;color:var(--muted);margin-bottom:12px">${esc(cur.sub)}</div>
+        <span class="step-kicker mint">Thẻ · Card ${state.preStep + 1} / ${total}</span>
+        <h3 style="font-size:20px;font-weight:900;margin:8px 0 4px">${esc(cur.title)}${cur.titleEn ? `<span class="en-sub">${esc(cur.titleEn)}</span>` : ''}</h3>
+        <div style="font-size:13px;font-weight:700;color:var(--muted);margin-bottom:12px">${esc(cur.sub)}${cur.subEn ? ` · ${esc(cur.subEn)}` : ''}</div>
         <div class="cozy-md">
-          <table><thead><tr><th>Trọng tâm</th><th>Nhớ nhanh</th><th>Ví dụ (bấm nghe)</th></tr></thead><tbody>
+          <table><thead><tr><th>Trọng tâm · Focus</th><th>Nhớ nhanh · Key Rule</th><th>Ví dụ · Example (🔊)</th></tr></thead><tbody>
           ${cur.rows.map((r, ri) => `<tr><td><strong>${esc(r[0])}</strong></td><td>${esc(r[1])}</td><td>${esc(r[2])} <button type="button" class="mini-link" data-pis="${ri}">🔊</button></td></tr>`).join('')}
           </tbody></table>
         </div>
         <div class="stepper-footer">
           <div class="dots-nav"><button class="circle-btn" id="piPrev" type="button" ${state.preStep === 0 ? 'disabled' : ''}>‹</button>${renderDots(total, state.preStep)}<button class="circle-btn" id="piNext" type="button" ${isLast ? 'disabled' : ''}>›</button></div>
-          <button class="cta-pill ${isLast ? 'mint' : ''}" id="piCta" type="button">${isLast ? '🎉 Lên chặng Band 5+!' : 'Thẻ tiếp theo →'}</button>
+          <button class="cta-pill ${isLast ? 'mint' : ''}" id="piCta" type="button">${isLast ? '🎉 Lên Band 5+ · Start!' : 'Thẻ tiếp · Next →'}</button>
         </div>
       </div>
     </div>`;
@@ -1647,13 +1649,13 @@
       state.diag = { bestScore: score, bestBand: band }; persist(); playSfx('win'); launchConfetti();
       root.innerHTML = `<div class="tool-stage"><div class="step-card" style="text-align:center">
         <div class="card-art-bubble tint-mint" style="margin-top:4px">${renderCuteArt('trophy')}</div>
-        <h2>Xong Test Đầu Vào rồi! 🎉</h2>
-        <div class="calc-badge-circle"><strong>${band}</strong><span>Band gợi ý</span></div>
-        <p style="font-weight:700;color:var(--muted)">Bạn đúng <strong>${score}/${total}</strong> câu (${Math.round(pct*100)}%).</p>
+        <h2>Xong Test Đầu Vào! · Placement Done! 🎉</h2>
+        <div class="calc-badge-circle"><strong>${band}</strong><span>Band · Est.</span></div>
+        <p style="font-weight:700;color:var(--muted)">Bạn đúng · Score: <strong>${score}/${total}</strong> (${Math.round(pct*100)}%).</p>
         <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px">
-          <button class="cta-pill" id="retryDiag">Làm lại</button>
-          <button class="pill-btn" id="openFullDiag">📄 Xem đề 45p</button>
-          <button class="pill-btn dark" id="goFoundBtn">Bắt đầu Nền tảng →</button>
+          <button class="cta-pill" id="retryDiag">Làm lại · Retry</button>
+          <button class="pill-btn" id="openFullDiag">📄 Đề 45p · Full Test</button>
+          <button class="pill-btn dark" id="goFoundBtn">Bắt đầu Nền tảng · Start →</button>
         </div>
       </div></div>`;
       document.getElementById('retryDiag').onclick = () => { state.diagStep = 0; state.diagAnswers = {}; renderDiagnostic(); };
@@ -1663,14 +1665,14 @@
     }
     const q = qs[state.diagStep], picked = state.diagAnswers[state.diagStep], answered = picked !== undefined;
     root.innerHTML = `<div class="tool-stage">
-      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('check')}</div><h2>Test đầu vào nhanh <span class="en-sub">5-Min Placement Quiz</span></h2><p>Chạm chọn là biết ngay đáp án!</p></div>
+      <div class="tool-hero"><div class="card-art-bubble tint-mint" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('check')}</div><h2>Test đầu vào nhanh <span class="en-sub">5-Min Placement Quiz</span></h2><p>Chạm chọn là biết ngay đáp án · Tap an option for instant feedback!</p></div>
       <div class="step-card">
-        <span class="step-kicker mint">Câu ${state.diagStep + 1} / ${total}</span>
-        <h3 style="font-size:20px;margin:10px 0 14px;font-weight:900">${esc(q.q)}</h3>
+        <span class="step-kicker mint">Câu · Question ${state.diagStep + 1} / ${total}</span>
+        <h3 style="font-size:20px;margin:10px 0 14px;font-weight:900">${esc(q.q)}${q.qVi ? `<span class="en-sub">${esc(q.qVi)}</span>` : ''}</h3>
         ${q.opts.map((o, oi) => `<button type="button" class="quiz-choice ${answered ? (oi === q.a ? 'correct' : oi === picked ? 'wrong' : '') : ''}" data-opt="${oi}" ${answered ? 'disabled' : ''}>${esc(o)}</button>`).join('')}
         <div class="stepper-footer">
           <div class="dots-nav"><button class="circle-btn" id="dPrev" type="button" ${state.diagStep === 0 ? 'disabled' : ''}>‹</button>${renderDots(total, state.diagStep)}</div>
-          <button class="cta-pill" id="dNext" type="button">${state.diagStep === total - 1 ? 'Xem kết quả 🎉' : 'Câu tiếp →'}</button>
+          <button class="cta-pill" id="dNext" type="button">${state.diagStep === total - 1 ? 'Xem kết quả · Results 🎉' : 'Câu tiếp · Next →'}</button>
         </div>
       </div>
     </div>`;
@@ -1695,7 +1697,7 @@
       if (state.vqIdx >= state.vqList.length) {
         let ok = 0; state.vqList.forEach((it, i) => { if (state.vqAnswers[i] === it.item.vi) ok++; });
         playSfx('win'); awardXp(15 + ok * 3, `Quiz xong ${ok}/${state.vqList.length}!`); completeMission('vocab');
-        root.innerHTML = `<div class="tool-stage"><div class="step-card" style="text-align:center"><div class="card-art-bubble tint-butter">${renderCuteArt('trophy')}</div><h2>Hoàn thành Quiz từ vựng!</h2><div class="calc-badge-circle"><strong>${ok}/${state.vqList.length}</strong><span>Điểm</span></div><button class="cta-pill" id="backToFc">← Quay lại Flashcards</button></div></div>`;
+        root.innerHTML = `<div class="tool-stage"><div class="step-card" style="text-align:center"><div class="card-art-bubble tint-butter">${renderCuteArt('trophy')}</div><h2>Hoàn thành Quiz từ vựng! · Quiz Done!</h2><div class="calc-badge-circle"><strong>${ok}/${state.vqList.length}</strong><span>Score</span></div><button class="cta-pill" id="backToFc">← Quay lại · Back to Cards</button></div></div>`;
         document.getElementById('backToFc').onclick = () => { state.vqActive = false; renderVocab(); };
         return;
       }
@@ -1705,7 +1707,7 @@
         <h3 style="font-size:24px;margin:10px 0 4px;font-weight:900">${esc(cur.item.en)}</h3>
         <div style="color:var(--muted);font-weight:700;margin-bottom:12px">${esc(cur.item.ipa || '')} · <button class="pill-btn" style="height:28px;font-size:12px" id="vqSpeak">🔊 Nghe</button></div>
         ${cur.opts.map(o => `<button type="button" class="quiz-choice ${answered ? (o === cur.item.vi ? 'correct' : o === picked ? 'wrong' : '') : ''}" data-vo="${esc(o)}" ${answered ? 'disabled' : ''}>${esc(o)}</button>`).join('')}
-        <div class="stepper-footer"><button class="pill-btn" id="vqExit">← Thoát</button><button class="cta-pill" id="vqNext">${state.vqIdx === state.vqList.length - 1 ? 'Xem điểm 🎉' : 'Tiếp theo →'}</button></div>
+        <div class="stepper-footer"><button class="pill-btn" id="vqExit">← Thoát · Exit</button><button class="cta-pill" id="vqNext">${state.vqIdx === state.vqList.length - 1 ? 'Xem điểm · Score 🎉' : 'Tiếp theo · Next →'}</button></div>
       </div></div>`;
       document.getElementById('vqSpeak').onclick = () => speakText(cur.item.en);
       root.querySelectorAll('[data-vo]').forEach(b => { b.onclick = () => { state.vqAnswers[state.vqIdx] = b.dataset.vo; playSfx(b.dataset.vo === cur.item.vi ? 'correct' : 'wrong'); renderVocab(); }; });
@@ -1723,32 +1725,32 @@
       <div class="tool-hero">
         <div class="card-art-bubble tint-butter" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('bulb')}</div>
         <h2>Thẻ từ SRS <span class="en-sub">Spaced Repetition Flashcards</span></h2>
-        <p>Đánh giá mức nhớ sau khi lật thẻ — app tự nhắc ôn đúng lúc!</p>
+        <p>Đánh giá mức nhớ sau khi lật thẻ · Rate recall to schedule smart reviews!</p>
       </div>
       <div class="filter-pills">
         <select id="fcCatSel" class="cozy-select">
-          ${cats.map(c => `<option value="${esc(c)}" ${state.fcCat === c ? 'selected' : ''}>${c === 'ALL' ? (state.isPro ? 'Tất cả (' + vocabBank.length + ' từ)' : 'Miễn phí (' + visibleVocab.length + '/' + vocabBank.length + ' từ)') : c === '__DUE__' ? '🔥 Đến hạn ôn (' + dueCnt + ')' : esc(c)}</option>`).join('')}
+          ${cats.map(c => `<option value="${esc(c)}" ${state.fcCat === c ? 'selected' : ''}>${c === 'ALL' ? (state.isPro ? 'Tất cả · All (' + vocabBank.length + ')' : 'Miễn phí · Free (' + visibleVocab.length + '/' + vocabBank.length + ')') : c === '__DUE__' ? '🔥 Đến hạn ôn · Due (' + dueCnt + ')' : esc(c)}</option>`).join('')}
         </select>
-        ${!state.isPro ? `<button class="pill-btn pro-pill" id="fcUnlockBtn" type="button">🔒 Mở đủ ${vocabBank.length} từ</button>` : ''}
-        <button class="pill-btn" id="fcRand" type="button">🔀 Ngẫu nhiên</button>
-        <button class="pill-btn dark" id="fcQuiz" type="button">🎯 Quiz 8 câu</button>
+        ${!state.isPro ? `<button class="pill-btn pro-pill" id="fcUnlockBtn" type="button">🔒 Mở đủ ${vocabBank.length} · Unlock All</button>` : ''}
+        <button class="pill-btn" id="fcRand" type="button">🔀 Ngẫu nhiên · Shuffle</button>
+        <button class="pill-btn dark" id="fcQuiz" type="button">🎯 Quiz 8 câu · 8Q Quiz</button>
       </div>
       <div class="fc-card ${state.fcFlipped ? 'flipped' : ''}" id="fcFlip">
-        <span class="fc-tag">${esc(item.cat)} · ${state.fcIdx + 1}/${pool.length}${srsRec ? ' · Hộp ' + srsRec.box : ''}</span>
+        <span class="fc-tag">${esc(item.cat)} · ${state.fcIdx + 1}/${pool.length}${srsRec ? ' · Box ' + srsRec.box : ''}</span>
         <div class="fc-word">${esc(item.en)}</div>
         ${item.ipa ? `<div class="fc-ipa">${esc(item.ipa)}</div>` : ''}
-        ${state.fcFlipped ? `<div class="fc-vi">${esc(item.vi)}</div>${item.ex ? `<div class="fc-ex">"${esc(item.ex)}"</div>` : ''}` : '<div style="font-size:13px;color:var(--muted);font-weight:700">Chạm để lật xem nghĩa tiếng Việt ✨</div>'}
+        ${state.fcFlipped ? `<div class="fc-vi">${esc(item.vi)}</div>${item.ex ? `<div class="fc-ex">"${esc(item.ex)}"</div>` : ''}` : '<div style="font-size:13px;color:var(--muted);font-weight:700">Chạm để lật xem nghĩa · Tap to flip ✨</div>'}
       </div>
       ${state.fcFlipped ? `
         <div class="srs-row">
-          <button type="button" class="srs-btn hard" data-srs="1">😵 Quên · 1 phút</button>
-          <button type="button" class="srs-btn ok" data-srs="2">🤔 Tàm tạm · 1 ngày</button>
-          <button type="button" class="srs-btn easy" data-srs="3">😎 Nhớ rõ · 3–7 ngày</button>
+          <button type="button" class="srs-btn hard" data-srs="1">😵 Quên · Again (1m)</button>
+          <button type="button" class="srs-btn ok" data-srs="2">🤔 Tàm tạm · Good (1d)</button>
+          <button type="button" class="srs-btn easy" data-srs="3">😎 Nhớ rõ · Easy (3–7d)</button>
         </div>
       ` : ''}
       <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:14px">
         <button class="circle-btn" id="fcPrev" type="button">‹</button>
-        <button class="cta-pill" id="fcSpeak" type="button">🔊 Nghe</button>
+        <button class="cta-pill" id="fcSpeak" type="button">🔊 Nghe · Listen</button>
         <button class="circle-btn" id="fcNext" type="button">›</button>
       </div>
     </div>`;
@@ -1792,15 +1794,15 @@
     if (state.activeScriptIdx !== null && scripts[state.activeScriptIdx]) {
       const s = scripts[state.activeScriptIdx];
       root.innerHTML = `<div class="tool-stage">
-        <div class="stepper-toolbar"><button class="pill-btn" id="backLsBtn" type="button">← Danh sách bài nghe</button><span class="step-kicker">${esc(s.vol)}</span></div>
+        <div class="stepper-toolbar"><button class="pill-btn" id="backLsBtn" type="button">← Danh sách · Back</button><span class="step-kicker">${esc(s.vol)}</span></div>
         <div class="step-card" style="text-align:center">
           <div class="card-art-bubble tint-sky" style="margin-top:0">${renderCuteArt('headphones')}</div>
           <h2 style="margin:6px 0 14px;font-size:21px;font-weight:900">${esc(s.title)}</h2>
           <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:18px">
-            <button class="cta-pill" id="playScBtn" type="button">▶ Nghe Audio TTS</button>
-            <button class="pill-btn" id="stopScBtn" type="button">■ Dừng</button>
+            <button class="cta-pill" id="playScBtn" type="button">▶ Nghe đa giọng · Play TTS</button>
+            <button class="pill-btn" id="stopScBtn" type="button">■ Dừng · Stop</button>
           </div>
-          <details class="cozy-toggle mint" style="text-align:left"><summary>👀 Hiện / Ẩn Transcript &amp; Bẫy [DISTRACTOR]</summary><div class="cozy-md">${renderMd(s.text, false)}</div></details>
+          <details class="cozy-toggle mint" style="text-align:left"><summary>👀 Transcript &amp; Bẫy [DISTRACTOR]</summary><div class="cozy-md">${renderMd(s.text, false)}</div></details>
         </div>
       </div>`;
       document.getElementById('backLsBtn').onclick = () => { stopSpeech(); state.activeScriptIdx = null; renderListening(); };
@@ -1837,25 +1839,25 @@
         ${cueLocked ? `
           <div class="lock-panel">
             <div style="font-size:40px;margin-bottom:6px">🔒</div>
-            <h3 style="margin:4px 0 6px;font-weight:900">Cue Card ${state.spkIdx + 1} / ${total} thuộc gói PRO</h3>
-            <p style="color:var(--muted);font-weight:700;margin:0 0 14px">Nâng cấp để mở đủ 25 Cue Cards Band 8.0+ kèm phương pháp tái chế 6 câu chuyện gốc &amp; bài mẫu audio!</p>
-            <button class="cta-pill" id="spkUnlockBtn" type="button">👑 Mở khóa PRO ngay</button>
+            <h3 style="margin:4px 0 6px;font-weight:900">Cue Card ${state.spkIdx + 1} / ${total} thuộc gói PRO · PRO Only</h3>
+            <p style="color:var(--muted);font-weight:700;margin:0 0 14px">Nâng cấp để mở đủ 25 Cue Cards Band 8.0+ kèm phương pháp tái chế 6 câu chuyện gốc &amp; bài mẫu audio!<span class="en-sub">Upgrade to unlock all 25 Band 8.0+ Cue Cards, Story Recycling &amp; audio models.</span></p>
+            <button class="cta-pill" id="spkUnlockBtn" type="button">👑 Mở khóa PRO · Unlock</button>
           </div>
         ` : `
         <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px">
           <div class="timer-pill-big" id="spkTime">01:00</div>
-          <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="cta-pill sm" id="spkPrep" type="button">1:00 Chuẩn bị</button><button class="cta-pill sm mint" id="spkTalk" type="button">2:00 Nói</button><button class="pill-btn" style="height:36px" id="spkStop" type="button">■</button></div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px"><button class="cta-pill sm" id="spkPrep" type="button">1:00 Chuẩn bị · Prep</button><button class="cta-pill sm mint" id="spkTalk" type="button">2:00 Nói · Speak</button><button class="pill-btn" style="height:36px" id="spkStop" type="button">■</button></div>
         </div>
         <span class="step-kicker amber">Cue Card ${state.spkIdx + 1} / ${total}</span>
         <h3 style="font-size:21px;font-weight:900;margin:8px 0 10px">${esc(cue.title)}</h3>
-        ${cue.sample ? `<button class="pill-btn dark" id="spkListen" type="button" style="margin-bottom:10px">🔊 Nghe bài mẫu Band 8.0+</button>` : ''}
+        ${cue.sample ? `<button class="pill-btn dark" id="spkListen" type="button" style="margin-bottom:10px">🔊 Nghe bài mẫu · Play Model</button>` : ''}
         <div class="rec-bar">
-          <button class="pill-btn ${state.recBusy ? 'remind-pill' : ''}" id="spkRecBtn" type="button">${state.recBusy ? '⏹ Dừng thu âm' : '🔴 Thu âm giọng mình'}</button>
-          ${state.recUrl ? `<audio controls src="${state.recUrl}"></audio>` : '<small style="color:var(--muted);font-weight:700">Thu thử offline &amp; nghe lại ngay để sửa phát âm!</small>'}
+          <button class="pill-btn ${state.recBusy ? 'remind-pill' : ''}" id="spkRecBtn" type="button">${state.recBusy ? '⏹ Dừng thu · Stop' : '🔴 Thu âm · Record Voice'}</button>
+          ${state.recUrl ? `<audio controls src="${state.recUrl}"></audio>` : '<small style="color:var(--muted);font-weight:700">Thu offline &amp; nghe lại · Record locally to review pronunciation!</small>'}
         </div>
-        <details class="cozy-toggle mint"><summary>✨ Xem từ khóa 1 phút, bài mẫu &amp; dịch nghĩa</summary><div class="cozy-md">${renderMd(cue.body, true)}</div></details>
+        <details class="cozy-toggle mint"><summary>✨ Từ khóa, bài mẫu &amp; dịch nghĩa · Keywords &amp; Model</summary><div class="cozy-md">${renderMd(cue.body, true)}</div></details>
         `}
-        <div class="stepper-footer"><div class="dots-nav"><button class="circle-btn" id="spPrev" type="button">‹</button>${renderDots(total, state.spkIdx)}<button class="circle-btn" id="spNext" type="button">›</button></div><button class="cta-pill" id="spNextCta" type="button">Đổi thẻ khác →</button></div>
+        <div class="stepper-footer"><div class="dots-nav"><button class="circle-btn" id="spPrev" type="button">‹</button>${renderDots(total, state.spkIdx)}<button class="circle-btn" id="spNext" type="button">›</button></div><button class="cta-pill" id="spNextCta" type="button">Đổi thẻ · Next Card →</button></div>
       </div>
     </div>`;
     const subBtn = document.getElementById('spkUnlockBtn');
@@ -1922,8 +1924,8 @@
       document.getElementById('wBackBtn').onclick = () => { state.activeSample = null; renderWriting(); };
       return;
     }
-    const tabs = `<div class="tool-hero"><div class="card-art-bubble tint-peach" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('quill')}</div><h2>Kho 78 Bài Mẫu &amp; Tập Viết <span class="en-sub">Writing Studio &amp; Vietlish Scanner</span></h2><p>Chọn biểu đồ Task 1, bài luận Task 2 hoặc gõ luyện tập có đếm từ!</p></div>
-      <div class="shelf-tabs" style="margin-bottom:18px"><button class="shelf-pill ${state.wTab === 't1' ? 'active' : ''}" data-wt="t1">📊 25 Task 1</button><button class="shelf-pill ${state.wTab === 't2' ? 'active' : ''}" data-wt="t2">📝 53 Task 2</button><button class="shelf-pill ${state.wTab === 'pad' ? 'active' : ''}" data-wt="pad">✏️ Tập Viết</button></div>`;
+    const tabs = `<div class="tool-hero"><div class="card-art-bubble tint-peach" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('quill')}</div><h2>Kho 78 Bài Mẫu &amp; Tập Viết <span class="en-sub">Writing Studio &amp; Vietlish Scanner</span></h2><p>Chọn bài mẫu hoặc gõ luyện tập có đếm từ · Pick a model or write with live word count!</p></div>
+      <div class="shelf-tabs" style="margin-bottom:18px"><button class="shelf-pill ${state.wTab === 't1' ? 'active' : ''}" data-wt="t1">📊 25 Task 1</button><button class="shelf-pill ${state.wTab === 't2' ? 'active' : ''}" data-wt="t2">📝 53 Task 2</button><button class="shelf-pill ${state.wTab === 'pad' ? 'active' : ''}" data-wt="pad">✏️ Tập Viết · Pad</button></div>`;
     if (state.wTab === 'pad') {
       root.innerHTML = `${tabs}<div class="tool-stage"><div class="step-card">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px">
@@ -1931,11 +1933,11 @@
           <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="cta-pill sm" id="wt20" type="button">20p (T1)</button><button class="cta-pill sm coral" id="wt40" type="button">40p (T2)</button><button class="pill-btn" style="height:36px" id="wtStop" type="button">■</button></div>
         </div>
         <div class="progress-track"><div class="progress-fill" id="wBar" style="width:0%"></div></div>
-        <div id="wCnt" style="font-size:13px;font-weight:800;color:var(--muted);margin-bottom:10px">0 từ</div>
-        <textarea id="wPad" class="writing-area" placeholder="Gõ bài viết của bạn tại đây (tự động lưu)…">${esc(state.drafts.t2 || '')}</textarea>
+        <div id="wCnt" style="font-size:13px;font-weight:800;color:var(--muted);margin-bottom:10px">0 từ · words</div>
+        <textarea id="wPad" class="writing-area" placeholder="Gõ bài viết tại đây (tự lưu) / Type your essay here (auto-saved)…">${esc(state.drafts.t2 || '')}</textarea>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
-          <button class="cta-pill sm mint" id="wScanBtn" type="button">🔍 Quét lỗi Vietlish &amp; Band Check</button>
-          <button class="pill-btn" style="height:36px" id="wClearBtn" type="button">Xóa nháp</button>
+          <button class="cta-pill sm mint" id="wScanBtn" type="button">🔍 Quét lỗi · Scan Vietlish &amp; Band</button>
+          <button class="pill-btn" style="height:36px" id="wClearBtn" type="button">Xóa nháp · Clear</button>
         </div>
         <div id="wScanOut"></div>
       </div></div>`;
@@ -1962,19 +1964,19 @@
         const sents = txt.split(/[.!?]+/).map(s => s.trim()).filter(Boolean);
         const avgLen = sents.length ? Math.round(wc / sents.length) : 0;
         const rules = [
-          [/\balthough\b[^.!?]{1,65}\bbut\b/i, 'Dùng cả "although" và "but" trong 1 câu → bỏ "but"!'],
-          [/\bbecause\b[^.!?]{1,65}\bso\b/i, 'Dùng cả "because" và "so" trong 1 câu → bỏ 1 từ!'],
-          [/\bdespite of\b/i, '"despite of" sai → dùng "despite" hoặc "in spite of".'],
-          [/\baccording to me\b/i, '"according to me" → đổi thành "From my perspective" / "In my view".'],
-          [/\binformations\b|\badvices\b|\bequipments\b|\bresearches\b/i, 'Danh từ không đếm được (information / advice / equipment / research) KHÔNG thêm -s!'],
-          [/\bnowadays,\s*in modern society\b/i, 'Cliché lặp nghĩa → dùng "In recent decades" hoặc "Increasingly".'],
-          [/\bevery coin has two sides\b/i, 'Cliché học vẹt → nêu trực tiếp 2 mặt cụ thể của đề.'],
-          [/\bi very like\b/i, '"very like" sai → dùng "really like" / "enjoy".'],
-          [/\bmaintain(?:ed)? stable\b/i, '"maintain stable" sai → đổi thành "remained stable".'],
-          [/\bin my opinion,\s*i (?:believe|think)\b/i, 'Lặp ý "in my opinion + I believe" → chọn 1 cách duy nhất!'],
-          [/\b\d+\s*\$/i, 'Ký hiệu "$" đặt TRƯỚC số (vd: $4,758 thay vì 4758$).'],
-          [/\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't)\b/i, 'Viết tắt (contraction) chưa trang trọng cho Task 1/2 Academic → viết đầy đủ (do not, cannot...).'],
-          [/\bvery (?:good|bad|big|small|important)\b/i, 'Tránh "very + tính từ thường" → nâng cấp (crucial, substantial, severe, negligible).']
+          [/\balthough\b[^.!?]{1,65}\bbut\b/i, 'Dùng cả "although" và "but" → bỏ "but"! · Never pair "although" with "but".'],
+          [/\bbecause\b[^.!?]{1,65}\bso\b/i, 'Dùng cả "because" và "so" → bỏ 1 từ! · Drop either "because" or "so".'],
+          [/\bdespite of\b/i, '"despite of" sai → dùng "despite" hoặc "in spite of". · Never use "of" after "despite".'],
+          [/\baccording to me\b/i, '"according to me" → "From my perspective" / "In my view". · Avoid for personal stance.'],
+          [/\binformations\b|\badvices\b|\bequipments\b|\bresearches\b/i, 'Danh từ không đếm được (information/advice/equipment/research) KHÔNG thêm -s! · Uncountable noun.'],
+          [/\bnowadays,\s*in modern society\b/i, 'Cliché lặp nghĩa → "In recent decades" / "Increasingly". · Redundant opener.'],
+          [/\bevery coin has two sides\b/i, 'Cliché học vẹt → nêu trực tiếp 2 mặt cụ thể. · Overused cliché.'],
+          [/\bi very like\b/i, '"very like" sai → "really like" / "enjoy". · Do not put "very" before a verb.'],
+          [/\bmaintain(?:ed)? stable\b/i, '"maintain stable" sai → "remained stable". · Use "remained stable" for trends.'],
+          [/\bin my opinion,\s*i (?:believe|think)\b/i, 'Lặp ý "in my opinion + I believe" → chọn 1 cụm duy nhất! · Avoid doubling stance phrases.'],
+          [/\b\d+\s*\$/i, 'Đặt "$" TRƯỚC số ($4,758 thay vì 4758$). · Place "$" before the number.'],
+          [/\b(?:don't|can't|won't|isn't|aren't|doesn't|didn't)\b/i, 'Viết tắt chưa trang trọng cho Academic → viết đầy đủ (do not, cannot…). · Avoid contractions.'],
+          [/\bvery (?:good|bad|big|small|important)\b/i, 'Tránh "very + tính từ thường" → crucial, substantial, severe, negligible. · Upgrade adjective.']
         ];
         const issues = rules.filter(r => r[0].test(txt)).map(r => r[1]);
         const stopW = new Set(['the','and','for','that','this','with','are','was','were','from','have','has','not','but','they','their','will','can','more','than','also','which','into','about','been','such','there','what','when','while','would','could','should','very','some','many','most','only','other','people']);
@@ -1985,12 +1987,12 @@
         const out = document.getElementById('wScanOut');
         out.innerHTML = `<div class="scan-report">
           <div class="scan-stats">
-            <span class="hud-pill ${wc >= 250 ? 'score' : 'timer'}">📝 ${wc} từ</span>
-            <span class="hud-pill">📏 TB ${avgLen} từ/câu</span>
-            <span class="hud-pill score">✨ ${hedging} từ nối &amp; hedging</span>
+            <span class="hud-pill ${wc >= 250 ? 'score' : 'timer'}">📝 ${wc} từ · words</span>
+            <span class="hud-pill">📏 TB · Avg ${avgLen} words/sent</span>
+            <span class="hud-pill score">✨ ${hedging} linkers &amp; hedging</span>
           </div>
-          ${issues.length ? issues.map(is => `<div class="scan-issue">⚠️ ${esc(is)}</div>`).join('') : '<div class="scan-ok">🎉 Không phát hiện bẫy Vietlish phổ biến nào! Bài khá sạch lỗi đó!</div>'}
-          ${repeats.length ? `<div class="why-box bad" style="margin-top:8px">🔁 <strong>Từ lặp hơi nhiều (nên paraphrase):</strong> ${repeats.map(r => `${esc(r[0])} (×${r[1]})`).join(' · ')}</div>` : ''}
+          ${issues.length ? issues.map(is => `<div class="scan-issue">⚠️ ${esc(is)}</div>`).join('') : '<div class="scan-ok">🎉 Không phát hiện bẫy Vietlish phổ biến! · No common Vietlish traps detected!</div>'}
+          ${repeats.length ? `<div class="why-box bad" style="margin-top:8px">🔁 <strong>Từ lặp nhiều · Repeated words (paraphrase!):</strong> ${repeats.map(r => `${esc(r[0])} (×${r[1]})`).join(' · ')}</div>` : ''}
         </div>`;
         playSfx(issues.length ? 'pop' : 'correct');
       };
@@ -2024,7 +2026,7 @@
   function renderCalc() {
     const root = document.getElementById('appRoot');
     root.innerHTML = `<div class="tool-stage">
-      <div class="tool-hero"><div class="card-art-bubble tint-sky" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('calc')}</div><h2>Tính Band Điểm Chính Thức <span class="en-sub">Official IELTS Band Calculator</span></h2><p>Kéo thanh trượt xem điểm Overall (.25 → .5, .75 → .0)</p></div>
+      <div class="tool-hero"><div class="card-art-bubble tint-sky" style="width:74px;height:74px;margin:0 auto">${renderCuteArt('calc')}</div><h2>Tính Band Điểm Chính Thức <span class="en-sub">Official IELTS Band Calculator</span></h2><p>Kéo thanh trượt xem Overall · Drag sliders to calculate (.25 → .5, .75 → .0)</p></div>
       <div class="step-card">
         <div class="filter-pills"><button class="shelf-pill active" id="cAcBtn" type="button">Academic</button><button class="shelf-pill" id="cGtBtn" type="button">General Training</button></div>
         <div class="calc-badge-circle"><strong id="cOv">6.5</strong><span>Overall Band</span></div>
@@ -2044,7 +2046,7 @@
       document.getElementById('cWLbl').textContent = w.toFixed(1);
       document.getElementById('cSLbl').textContent = s.toFixed(1);
       document.getElementById('cOv').textContent = roundOverall(avg).toFixed(1);
-      document.getElementById('cSub').textContent = `Trung bình thô: ${avg.toFixed(2)} (${rMode === 'reading_ac' ? 'Academic' : 'General Training'})`;
+      document.getElementById('cSub').textContent = `Trung bình thô · Raw Average: ${avg.toFixed(2)} (${rMode === 'reading_ac' ? 'Academic' : 'General Training'})`;
     };
     document.getElementById('cAcBtn').onclick = () => { rMode = 'reading_ac'; document.getElementById('cAcBtn').classList.add('active'); document.getElementById('cGtBtn').classList.remove('active'); upd(); };
     document.getElementById('cGtBtn').onclick = () => { rMode = 'reading_gt'; document.getElementById('cGtBtn').classList.add('active'); document.getElementById('cAcBtn').classList.remove('active'); upd(); };
@@ -2072,23 +2074,23 @@
       const tabs = isGt ? '' : `<div class="filter-pills" style="justify-content:flex-start"><button type="button" class="shelf-pill ${skill === 'L' ? 'active' : ''}" data-gs="L">🎧 Listening (${isMockTrial ? trialLimit + '/' + data.L.length : data.L.length + 'q'})</button><button type="button" class="shelf-pill ${skill === 'R' ? 'active' : ''}" data-gs="R">${isMockTrial ? '🔒 ' : '📖 '}Reading (${data.R.length}q)</button></div>`;
       bodyEl.innerHTML = `
         ${tabs}
-        <p style="font-size:13px;font-weight:700;color:var(--muted);margin:0 0 8px">${isMockTrial ? 'Bản miễn phí cho phép tự chấm 10 câu Listening đầu tiên (không phân biệt hoa/thường) để trải nghiệm tính Band tự động!' : 'Điền đáp án bạn làm được (không phân biệt hoa/thường), rồi bấm chấm để xem ngay Band điểm!'}</p>
+        <p style="font-size:13px;font-weight:700;color:var(--muted);margin:0 0 8px">${isMockTrial ? 'Tự chấm thử 10 câu Listening đầu tiên · Try auto-grading Q1–Q10 (case-insensitive)!' : 'Điền đáp án (không phân biệt hoa/thường) rồi bấm chấm · Enter your answers &amp; calculate Band!'}</p>
         <div class="grader-grid" id="graderInputs">
           ${activeList.map(it => {
             const st = graded ? graded[it.q] : null;
-            return `<div class="grader-item ${st ? (st.ok ? 'ok' : 'bad') : ''}"><label>${it.q}.</label><input data-gq="${it.q}" placeholder="Đáp án…" value="${esc(st ? st.val : '')}"></div>`;
+            return `<div class="grader-item ${st ? (st.ok ? 'ok' : 'bad') : ''}"><label>${it.q}.</label><input data-gq="${it.q}" placeholder="Answer…" value="${esc(st ? st.val : '')}"></div>`;
           }).join('')}
         </div>
         ${isMockTrial ? `
           <div class="grader-pro-bar">
-            <span>🔒 Câu 11–40 &amp; Academic Reading (40 câu) thuộc gói PRO</span>
-            <button type="button" class="cta-pill sm" id="graderUnlockBtn">👑 Mở đủ 80 câu</button>
+            <span>🔒 Câu 11–40 &amp; Reading (40q) thuộc PRO · Unlock all 80Q</span>
+            <button type="button" class="cta-pill sm" id="graderUnlockBtn">👑 Mở đủ 80q · Unlock</button>
           </div>
           <div class="grader-grid">${teaserList.map(it => `<div class="grader-item locked-row"><label>${it.q}.</label><input disabled placeholder="PRO 🔒"></div>`).join('')}</div>
         ` : ''}
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
-          <button type="button" class="cta-pill" id="runGradeBtn">🎯 ${isMockTrial ? 'Chấm thử 10 câu & Ước tính Band' : 'Chấm điểm & Tính Band'}</button>
-          <button type="button" class="pill-btn" id="clearGradeBtn">Xóa hết</button>
+          <button type="button" class="cta-pill" id="runGradeBtn">🎯 ${isMockTrial ? 'Chấm thử 10c · Grade Trial' : 'Chấm & Tính Band · Grade'}</button>
+          <button type="button" class="pill-btn" id="clearGradeBtn">Xóa hết · Clear</button>
         </div>
         <div id="graderRes"></div>
       `;
@@ -2121,7 +2123,7 @@
         awardXp(20 + Math.round(ok / 2), `Tự chấm ${modId}: ${ok}/${activeList.length}!`);
         document.getElementById('graderRes').innerHTML = `
           <div class="calc-badge-circle" style="width:128px;height:128px;margin:14px auto"><strong style="font-size:38px">${band.toFixed(1)}</strong><span>${ok}/${activeList.length} đúng</span></div>
-          ${wrongs.length ? `<details class="cozy-toggle mint" open><summary>🔎 Xem lại ${wrongs.length} câu cần sửa</summary>${wrongs.map(w => `<div class="grader-fix"><strong>Câu ${w.it.q}:</strong> Bạn ghi <em>"${esc(w.val || 'trống')}"</em> → Đáp án đúng: <strong>${esc(w.it.ans)}</strong> · ${esc(w.it.why)}</div>`).join('')}</details>` : '<div class="scan-ok">🏆 Tuyệt đối 100%! Band 9.0 trong tầm tay!</div>'}
+          ${wrongs.length ? `<details class="cozy-toggle mint" open><summary>🔎 Xem lại ${wrongs.length} câu cần sửa · Review Missed</summary>${wrongs.map(w => `<div class="grader-fix"><strong>Câu / Q${w.it.q}:</strong> <em>"${esc(w.val || '—')}"</em> → <strong>${esc(w.it.ans)}</strong> · ${esc(w.it.why)}</div>`).join('')}</details>` : '<div class="scan-ok">🏆 Tuyệt đối 100%! · Perfect Score! Band 9.0 ready!</div>'}
           ${isMockTrial ? `<div style="text-align:center;margin-top:10px"><button type="button" class="cta-pill sm" id="graderUnlockAfterBtn">👑 Mở khóa trọn bộ 40 câu + Reading &amp; M41</button></div>` : ''}
         `;
         const guab = document.getElementById('graderUnlockAfterBtn');
