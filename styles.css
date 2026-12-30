@@ -283,9 +283,28 @@ button, input, select, textarea { font-family: var(--font); }
 .shelf-caption { text-align: center; font-size: 13px; color: var(--muted); font-weight: 700; margin: 2px 0 18px; }
 
 /* Shelves & 3D Cute Cards */
-.shelf-section { margin-bottom: 28px; }
-.shelf-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 20px; font-weight: 900; color: var(--ink); margin: 0 0 14px 4px; }
-.shelf-heading small { font-size: 13px; color: var(--muted); font-weight: 700; margin-left: 4px; }
+.shelf-section { margin-bottom: 30px; }
+.shelf-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-size: 19px; font-weight: 900; color: var(--ink); margin: 0 0 14px 4px; }
+.shelf-heading small { font-size: 13px; color: var(--muted); font-weight: 700; margin-left: 2px; }
+.sec-tag {
+  font-size: 10.5px; font-weight: 900; letter-spacing: 0.4px; text-transform: uppercase;
+  padding: 3px 9px; border-radius: 999px;
+  background: var(--cream-2); border: 1.5px solid var(--border-strong); color: var(--muted);
+  white-space: nowrap; flex-shrink: 0;
+}
+.pre-check-box {
+  margin-top: 18px; padding: 14px 16px; border-radius: 20px;
+  background: linear-gradient(135deg, #F0F9F4, #FFFBF2);
+  border: 1.5px solid #B7EED1;
+}
+.pre-check-item { padding: 10px 0; border-top: 1px dashed #CBEBD8; }
+.pre-check-item:first-of-type { border-top: none; padding-top: 4px; }
+.pre-opts-grid { display: grid; gap: 6px; margin-top: 6px; }
+.diag-passage {
+  margin: 12px 0; padding: 13px 16px; border-radius: 16px;
+  background: var(--sky-soft); border-left: 4px solid var(--sky);
+  font-size: 14.5px; font-weight: 700; line-height: 1.6; color: var(--ink);
+}
 
 .cute-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
 .cute-card {
@@ -788,8 +807,13 @@ button, input, select, textarea { font-family: var(--font); }
   .daily-bar-mini { flex-direction: column; align-items: stretch; gap: 7px; border-radius: 18px; padding: 10px 12px; }
   .dbm-text { white-space: normal; }
   .dbm-toggle { align-self: flex-start; }
-  .shelf-heading { font-size: 18px; }
-  .shelf-heading small { margin-left: 0; width: 100%; font-size: 12.5px; }
+  .shelf-heading { font-size: 17.5px; }
+  .shelf-heading small { margin-left: 0; width: 100%; font-size: 12px; }
+  .shelf-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; padding: 2px 0 6px; }
+  .shelf-pill { width: 100%; min-height: 46px; justify-content: center; padding: 7px 5px; gap: 4px; border-radius: 16px; }
+  .shelf-pill .pill-emo { font-size: 13.5px; flex-shrink: 0; }
+  .shelf-pill .pill-vi { font-size: 11px; white-space: nowrap; }
+  .shelf-pill .pill-en { font-size: 9.5px; white-space: nowrap; }
   .hide-xs { display: none; }
   .cozy-md table { display: block; overflow-x: auto; }
   .cozy-select { max-width: 100%; }

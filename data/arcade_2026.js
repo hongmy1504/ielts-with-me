@@ -377,72 +377,217 @@ window.IELTS_ARCADE_2026 = {
   ],
 
   preIeltsDeck: [
-    {
-      title: 'Bước 1: 10 cặp âm IPA & Ending Sounds sống còn',
-      titleEn: 'Step 1: Essential IPA Minimal Pairs & Ending Sounds',
-      sub: 'Nền tảng phát âm Band 1.0 → 4.5 (bấm 🔊 để nghe)',
-      subEn: 'Core pronunciation foundation (tap 🔊 to listen)',
-      rows: [
-        ['ship /ʃɪp/ ≠ sheep /ʃiːp/', 'ngắn vs. dài · short vs. long vowel', 'The sheep is on the ship.'],
-        ['bad /bæd/ ≠ bed /bed/', 'mở rộng miệng /æ/ · wide jaw for /æ/', 'A bad pen is on the bed.'],
-        ['think /θɪŋk/ ≠ sink /sɪŋk/', 'lưỡi giữa hai răng · tongue between teeth', 'I think about the sink.'],
-        ['this /ðɪs/ ≠ dis /dɪs/', 'rung cổ họng /ð/ · voiced th sound', 'This is my brother.'],
-        ['she /ʃiː/ ≠ see /siː/', 'chu môi nhẹ /ʃ/ · rounded lips for /ʃ/', 'She can see the sea.'],
-        ['Ending -s/-ed', 'bật rõ âm cuối · pronounce final /t, d, k, s, z/', 'He worked and liked books.']
-      ]
-    },
-    {
-      title: 'Bước 2: 6 Thì cốt lõi đủ dùng 85% IELTS',
-      titleEn: 'Step 2: 6 Core Tenses Covering 85% of IELTS',
-      sub: 'Không cần học dàn trải — chắc đúng 6 thì này trước!',
-      subEn: 'Master these 6 tenses first before advanced structures!',
-      rows: [
-        ['Present Simple', 'S + V(s/es) · habits, facts, Process', 'I study English every evening.'],
-        ['Present Continuous', 'S + am/is/are + V-ing · happening now', 'Cities are growing rapidly.'],
-        ['Past Simple', 'S + V2/ed · past years in Task 1', 'Sales rose sharply in 2015.'],
-        ['Present Perfect', 'S + have/has + V3 · past to present', 'AI has changed education.'],
-        ['Future (will / going to)', 'predictions & plans · dự đoán / kế hoạch', 'Renewable energy will expand.'],
-        ['Basic Passive', 'be + V3 · Process & Maps Task 1', 'The old park was converted.']
-      ]
-    },
-    {
-      title: 'Bước 3: Khung câu SVO & nối ý không cụt',
-      titleEn: 'Step 3: Clean SVO Sentences & Connectors',
-      sub: 'Chấm dứt dịch từng chữ từ tiếng Việt sang tiếng Anh',
-      subEn: 'Stop translating word-for-word from Vietnamese',
-      rows: [
-        ['SVO chuẩn · Core SVO', 'Subject + Verb + Object (+ Place + Time)', 'Students read books at home every night.'],
-        ['and / but / so', 'Nối 2 mệnh đề đơn · Link 2 simple clauses', 'It rained, so we stayed indoors.'],
-        ['because + Clause', 'Lý do (NO "so"!) · Reason without "so"', 'I like tea because it calms me.'],
-        ['although + Clause', 'Nhượng bộ (NO "but"!) · Contrast without "but"', 'Although it is hard, I will try.'],
-        ['There is / There are', 'Giới thiệu "có" · Say "exist" (not "have"!)', 'There are two parks near my flat.']
-      ]
-    },
-    {
-      title: 'Bước 4: 40 Từ vựng nền tảng Band 1.0 → 4.5',
-      titleEn: 'Step 4: 40 Foundation Words (Band 1.0 → 4.5)',
-      sub: 'Nhóm gọn 4 chủ đề hay gặp nhất ở Speaking Part 1',
-      subEn: '4 core themes seen constantly in Speaking Part 1',
-      rows: [
-        ['Gia đình & Nhà ở · Family & Home', 'parents, sibling, neighbour, flat, hometown, quiet, crowded, convenient', 'I live in a quiet flat in my hometown.'],
-        ['Học tập & Công việc · Study & Work', 'student, subject, teacher, degree, job, office, busy, useful, hard', 'My job is busy but very useful.'],
-        ['Đời sống & Sở thích · Daily Life', 'music, coffee, cook, travel, movie, relax, morning, weekend, healthy', 'On weekends, I relax and cook.'],
-        ['Động từ đa năng · Core Verbs', 'help, learn, improve, spend, visit, enjoy, prefer, start, finish, change', 'I prefer to learn step by step.']
-      ]
-    },
-    {
-      title: 'Bước 5: Lộ trình nối liền Band 1.0 → 9.0',
-      titleEn: 'Step 5: Complete Band 1.0 → 9.0 Roadmap',
-      sub: 'Học đúng thứ tự để không bao giờ bị nản!',
-      subEn: 'Follow this sequence to stay motivated & consistent!',
-      rows: [
-        ['Band 1.0 – 4.0', '5 bước này + A1–A2 + 5p Flashcards/ngày · 5 cards + daily SRS', 'Goal: read short lines & introduce yourself clearly.'],
-        ['Band 4.5 – 6.0', 'Vol 0 → Vol 1 (L) → Vol 2 (R) + 1 Mini-Game/ngày', 'Goal: dodge basic traps & grasp exam structure.'],
-        ['Band 6.5 – 7.5', 'Vol 3 (T1) → Vol 4 (T2) → Vol 5 (S) + Writing Scanner', 'Goal: sharp Overview, PEEL bodies & natural speech.'],
-        ['Band 8.0 – 9.0', 'Hot 2026 + timed M40 & M41 + Auto-Grader + Voice Recorder', 'Goal: fast reflexes & Band 8–9 precision.']
-      ]
-    }
-  ],
+  {
+    "title": "Bước 1: 12 cặp âm IPA & Ending Sounds sống còn",
+    "titleEn": "Step 1: Essential IPA Minimal Pairs & Ending Sounds",
+    "sub": "Nền tảng phát âm Band 1.0 → 4.5 (bấm 🔊 để nghe)",
+    "subEn": "Core pronunciation foundation (tap 🔊 to listen)",
+    "rows": [
+      ["ship /ʃɪp/ ≠ sheep /ʃiːp/", "ngắn vs. dài · short vs. long vowel", "The sheep is on the ship."],
+      ["bad /bæd/ ≠ bed /bed/", "mở rộng miệng /æ/ · wide jaw for /æ/", "A bad pen is on the bed."],
+      ["full /fʊl/ ≠ fool /fuːl/", "âm /ʊ/ thả lỏng vs /uː/ tròn môi", "The cup is full."],
+      ["think /θɪŋk/ ≠ sink /sɪŋk/", "lưỡi giữa hai răng · tongue between teeth", "I think about the sink."],
+      ["this /ðɪs/ ≠ dis /dɪs/", "rung cổ họng /ð/ · voiced th sound", "This is my brother."],
+      ["she /ʃiː/ ≠ see /siː/", "chu môi nhẹ /ʃ/ · rounded lips for /ʃ/", "She can see the sea."],
+      ["Ending -s/-ed", "bật rõ âm cuối /t, d, k, s, z/", "He worked and liked books."]
+    ],
+    "checks": [
+      {
+        "q": "Trong câu \"He worked yesterday\", âm cuối của \"worked\" phát âm là gì?",
+        "opts": ["/t/", "/ɪd/", "/z/"],
+        "a": 0,
+        "why": "Sau âm vô thanh /k/, đuôi -ed đọc là /t/ (worked → /wɜːrkt/)."
+      },
+      {
+        "q": "Cặp từ nào phân biệt bằng nguyên âm ngắn /ɪ/ và nguyên âm dài /iː/?",
+        "opts": ["bad – bed", "ship – sheep", "think – sink"],
+        "a": 1,
+        "why": "ship (/ʃɪp/) ngắn và sheep (/ʃiːp/) kéo dài hơn — lỗi nhầm rất phổ biến khi nghe Part 1."
+      }
+    ]
+  },
+  {
+    "title": "Bước 2: 4 Từ loại cơ bản & Ghép cụm danh từ",
+    "titleEn": "Step 2: 4 Core Parts of Speech & Noun Phrases",
+    "sub": "Hiểu đúng vị trí từ để hết dịch từng chữ!",
+    "subEn": "Put words in the right order without translating word-for-word!",
+    "rows": [
+      ["Noun (Danh từ)", "Chỉ người, vật, ý tưởng · làm S hoặc O", "Education changes lives."],
+      ["Verb (Động từ)", "Chỉ hành động / trạng thái · đứng sau S", "Students read books."],
+      ["Adjective (Tính từ)", "Bổ nghĩa cho Danh từ (đứng TRƯỚC N!)", "She lives in a quiet city."],
+      ["Adverb (Trạng từ)", "Bổ nghĩa cho Động từ (thường + -ly)", "Prices increased sharply."],
+      ["Cụm danh từ (Adj + N)", "Tính từ trước, Danh từ chính SAU", "modern public transport"]
+    ],
+    "checks": [
+      {
+        "q": "Chọn cụm danh từ đúng trật tự tiếng Anh (\"giao thông công cộng hiện đại\"):",
+        "opts": ["transport public modern", "modern public transport", "public transport modern"],
+        "a": 1,
+        "why": "Trong tiếng Anh, tính từ bổ nghĩa đứng TRƯỚC danh từ chính: modern public transport."
+      },
+      {
+        "q": "Trong câu \"Sales rose ____\", cần điền từ loại nào?",
+        "opts": ["quick (tính từ)", "quickly (trạng từ)", "quickness (danh từ)"],
+        "a": 1,
+        "why": "Bổ nghĩa cho động từ 'rose' phải dùng trạng từ 'quickly' (hoặc 'rapidly/sharply')."
+      }
+    ]
+  },
+  {
+    "title": "Bước 3: Mạo từ (a/an/the), Số nhiều & Giới từ (in/on/at)",
+    "titleEn": "Step 3: Articles, Plurals & Basic Prepositions",
+    "sub": "Chặn ngay lỗi rơi điểm nhiều nhất của người Việt!",
+    "subEn": "Stop the most frequent accuracy mistakes early!",
+    "rows": [
+      ["a / an + N đếm được số ít", "an trước âm nguyên âm (an apple, an hour)", "I bought a book and an umbrella."],
+      ["the + N đã xác định", "vật duy nhất hoặc đã nhắc trước đó", "The sun is bright in the sky."],
+      ["Không quên -s số nhiều", "many/several/some + N đếm được số nhiều", "Many students use laptops."],
+      ["IN (tháng/năm/nơi lớn)", "in 2026, in May, in Vietnam, in the morning", "I moved to Hanoi in 2024."],
+      ["ON (ngày/thứ/bề mặt)", "on Monday, on 5th May, on the table", "The exam is on Saturday."],
+      ["AT (giờ/điểm cụ thể)", "at 7:00 a.m., at night, at home, at the door", "Class starts at 8:30 a.m."]
+    ],
+    "checks": [
+      {
+        "q": "Chọn câu đúng ngữ pháp:",
+        "opts": ["Student needs good laptop.", "A student needs a good laptop.", "Students needs a good laptops."],
+        "a": 1,
+        "why": "Danh từ đếm được số ít ('student', 'laptop') bắt buộc có mạo từ a/an/the."
+      },
+      {
+        "q": "Điền giới từ đúng: \"The workshop starts ____ 9:00 a.m. ____ Monday.\"",
+        "opts": ["in / on", "at / on", "on / at"],
+        "a": 1,
+        "why": "Giờ cụ thể dùng 'at 9:00 a.m.', ngày/thứ dùng 'on Monday'."
+      }
+    ]
+  },
+  {
+    "title": "Bước 4: 6 Thì cốt lõi + Câu bị động cơ bản",
+    "titleEn": "Step 4: 6 Core Tenses & Basic Passive Voice",
+    "sub": "Chắc 6 thì này là xử lý được ~85% câu trong IELTS!",
+    "subEn": "Master these 6 core forms before advanced structures!",
+    "rows": [
+      ["Present Simple", "S + V(s/es) · thói quen, sự thật, Process", "I study English every evening."],
+      ["Present Continuous", "S + am/is/are + V-ing · đang diễn ra", "Cities are growing rapidly."],
+      ["Past Simple", "S + V2/ed · năm quá khứ trong Task 1", "Sales rose sharply in 2015."],
+      ["Present Perfect", "S + have/has + V3 · quá khứ tới hiện tại", "AI has changed education."],
+      ["Future (will / going to)", "dự đoán & kế hoạch tương lai", "Renewable energy will expand."],
+      ["Basic Passive (be + V3)", "dùng suốt Process & Map Task 1", "The old park was converted."]
+    ],
+    "checks": [
+      {
+        "q": "Trong Task 1 có biểu đồ năm 2010–2020, bạn nên dùng thì chính nào?",
+        "opts": ["Past Simple (rose / fell)", "Present Continuous (is rising)", "Future (will rise)"],
+        "a": 0,
+        "why": "Mốc thời gian đã kết thúc trong quá khứ (2010–2020) → dùng Quá khứ đơn (Past Simple)."
+      },
+      {
+        "q": "Chọn dạng bị động đúng cho quy trình sản xuất: \"The coffee beans ____ at 200°C.\"",
+        "opts": ["roast", "are roasted", "is roasting"],
+        "a": 1,
+        "why": "Hạt cà phê (số nhiều) 'được rang' → bị động Hiện tại đơn: 'are roasted'."
+      }
+    ]
+  },
+  {
+    "title": "Bước 5: Khung câu SVO, Liên từ & Câu hỏi 5W1H",
+    "titleEn": "Step 5: Clean SVO Sentences, Connectors & 5W1H",
+    "sub": "Viết câu mạch lạc, không lặp từ nối, không cụt ý!",
+    "subEn": "Build complete, clear sentences with zero double-connectors!",
+    "rows": [
+      ["SVO chuẩn · Core SVO", "Subject + Verb + Object (+ Place + Time)", "Students read books at home every night."],
+      ["and / but / so", "Nối 2 mệnh đề đơn cùng cấp", "It rained, so we stayed indoors."],
+      ["because + Clause", "Nêu lý do (KHÔNG thêm 'so'!)", "I like tea because it calms me."],
+      ["although + Clause", "Nhượng bộ (KHÔNG thêm 'but'!)", "Although it is hard, I will try."],
+      ["There is / There are", "Diễn đạt 'có...' (không dùng 'have'!)", "There are two parks near my flat."],
+      ["5W1H mở rộng ý", "Who · What · Where · When · Why · How", "Who did you go with, and why?"]
+    ],
+    "checks": [
+      {
+        "q": "Sửa câu sai: \"In my hometown have many trees.\"",
+        "opts": ["In my hometown has many trees.", "There are many trees in my hometown.", "My hometown are many trees."],
+        "a": 1,
+        "why": "Để diễn đạt sự tồn tại ('ở ... có ...'), dùng 'There is / There are', không dùng 'have'."
+      },
+      {
+        "q": "Câu nào nối ý ĐÚNG?",
+        "opts": ["Because I was tired, so I slept early.", "Because I was tired, I slept early.", "Although I was tired, but I studied."],
+        "a": 1,
+        "why": "Chỉ dùng 1 liên từ ('because' HOẶC 'so'; 'although' HOẶC 'but')."
+      }
+    ]
+  },
+  {
+    "title": "Bước 6: Nghe–Chép vỡ lòng cho Listening Part 1",
+    "titleEn": "Step 6: Survival Listening Part 1 (Letters, Numbers, Dates)",
+    "sub": "Luyện tai với những chi tiết ra thi 100% ở Part 1 (bấm 🔊 nghe!)",
+    "subEn": "Master spelling, numbers, dates & prices tested in every Part 1!",
+    "rows": [
+      ["Chữ cái hay nhầm", "A /eɪ/ · E /iː/ · I /aɪ/ · G /dʒiː/ · J /dʒeɪ/", "My surname is Miller: M-I-L-L-E-R."],
+      ["Số -teen vs -ty", "13 thirTEEN (nhấn cuối) ≠ 30 THIRty (nhấn đầu)", "The fee is thirteen pounds, not thirty."],
+      ["Số điện thoại", "double / oh (0 = oh/zero) · tách cụm 3–4 số", "Call me on zero seven eight, double four, nine two."],
+      ["Ngày tháng chuẩn", "14th March / March 14 · nghe rõ -th & tháng", "The class starts on the fourteenth of March."],
+      ["Giá tiền & Giờ", "£45.50 (forty-five fifty) · 7:45 (quarter to eight)", "It costs fifteen pounds fifty, starting at quarter to eight."],
+      ["Mã bưu chính (Postcode)", "Cặp chữ + số đặc trưng Anh: BA1 4HP", "The postcode is B-A-one, four-H-P."]
+    ],
+    "checks": [
+      {
+        "q": "Trong tiếng Anh, số '30' (THIRty) khác số '13' (thirTEEN) ở điểm nào rõ nhất khi nghe?",
+        "opts": ["Số 30 nhấn trọng âm đầu, số 13 nhấn trọng âm cuối (-TEEN)", "Số 30 đọc nhanh hơn gấp đôi", "Không có gì khác nhau"],
+        "a": 0,
+        "why": "Nghe trọng âm (-TEEN dài và mạnh) giúp bạn tránh mất điểm oan ở Part 1!"
+      },
+      {
+        "q": "Cụm 'quarter to eight' nghĩa là mấy giờ?",
+        "opts": ["8:15", "7:45", "8:45"],
+        "a": 1,
+        "why": "'quarter to eight' = 15 phút nữa tới 8 giờ = 7:45."
+      }
+    ]
+  },
+  {
+    "title": "Bước 7: 80+ Từ vựng nền tảng A1–A2 (8 chủ đề thiết yếu)",
+    "titleEn": "Step 7: Core A1–A2 Vocabulary (8 Essential Themes)",
+    "sub": "Đủ vốn từ giao tiếp & đọc hiểu câu ngắn cho Band 1.0 → 4.5",
+    "subEn": "Build practical words for everyday topics & Speaking Part 1",
+    "rows": [
+      ["Gia đình & Nhà ở", "parents, sibling, neighbour, flat, balcony, quiet, crowded, convenient, rent, move", "I live in a quiet flat near my parents."],
+      ["Học tập & Trường lớp", "subject, exam, library, degree, lecture, teacher, homework, pass, fail, improve", "I review notes in the library before exams."],
+      ["Công việc & Văn phòng", "job, salary, manager, colleague, office, shift, busy, useful, experience, apply", "My colleagues are friendly and helpful."],
+      ["Ẩm thực & Đời sống", "breakfast, meal, fresh, healthy, cook, restaurant, coffee, spicy, sweet, delicious", "I usually cook healthy meals at home."],
+      ["Di chuyển & Du lịch", "bus, train, traffic, ticket, airport, map, hotel, trip, delay, explore", "We took the train to avoid heavy traffic."],
+      ["Sức khỏe & Thể thao", "exercise, sleep, stress, doctor, habit, energy, run, swim, relax, balance", "Regular exercise helps me reduce stress."],
+      ["Công nghệ & Internet", "laptop, phone, app, password, message, search, online, screen, useful, update", "I use a learning app on my phone daily."],
+      ["Động từ đa năng", "help, learn, spend, visit, enjoy, prefer, start, finish, change, compare, choose", "I prefer to learn step by step every day."]
+    ],
+    "checks": [
+      {
+        "q": "Chọn từ phù hợp nhất: \"I prefer to ____ healthy meals at home.\"",
+        "opts": ["cook", "pass", "apply"],
+        "a": 0,
+        "why": "collocation tự nhiên: 'cook healthy meals' (nấu bữa ăn lành mạnh)."
+      },
+      {
+        "q": "Từ nào nghĩa là 'đồng nghiệp'?",
+        "opts": ["sibling", "colleague", "neighbour"],
+        "a": 1,
+        "why": "'sibling' = anh/chị/em ruột · 'neighbour' = hàng xóm · 'colleague' = đồng nghiệp."
+      }
+    ]
+  },
+  {
+    "title": "Bước 8: Lộ trình nối liền Band 1.0 → 9.0",
+    "titleEn": "Step 8: Complete Band 1.0 → 9.0 Roadmap",
+    "sub": "Học đúng thứ tự từng bậc để tiến bộ đều mà không nản!",
+    "subEn": "Follow this exact progression step by step!",
+    "rows": [
+      ["Band 1.0 – 4.0", "Hoàn thành 8 bước này + 5 thẻ từ SRS/ngày", "Mục tiêu: phát âm rõ, đặt câu SVO chuẩn, nghe số/chữ cái Part 1."],
+      ["Band 4.5 – 6.0", "Tab Đọc & Nghe + IELTS 101 + 1 Mini-Game/ngày", "Mục tiêu: nắm chắc cấu trúc thi & né các bẫy cơ bản."],
+      ["Band 6.5 – 7.5", "Tab Viết (Task 1–2) & Nói + Quét lỗi Vietlish", "Mục tiêu: Overview sắc, đoạn PEEL chặt, nói tự nhiên 2 phút."],
+      ["Band 8.0 – 9.0", "Hot 2026 + Đề Full Mock bấm giờ + Auto-Grader", "Mục tiêu: phản xạ nhanh, độ chính xác cao, kiểm soát thời gian."]
+    ]
+  }
+],
 
   moduleQuickChecks: {
     M01: {
